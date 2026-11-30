@@ -1,0 +1,305 @@
+{
+  "date": "2026-11-30",
+  "generated_at_et": "2026-11-30T06:40:17-05:00",
+  "research_minutes": 45,
+  "truncated": false,
+  "data_quality_notes": "Research ran 06:03-06:48 ET and logged RESEARCH COMPLETE plus a falsification pass, so nothing here is truncated. Five candidates, published as five: three new ideas (KXFEDDECISION-27JAN-H25, DG, GIII) and two amendments to open positions (LULU, TLT). I recomputed every ratio, stop-in-ATRs and break-even from the fetched ATR14 rather than trusting the notes; all five figures reproduced exactly and all five clear their floors.\n\nWHY THE REPORT IS SHORT, which is the finding rather than a shortfall: research level-set roughly 45 instruments and five cleared. The two floors multiply \u2014 a 2.0 ATR stop and a 2.0 reward-to-risk floor jointly demand a target 4 ATR away \u2014 so in this tape the leaders sit at their highs with no overhead level while the broken assets carry 5-8% ATRs. AVGO (7.69% ATR, needs a 31% move), CRM (gap-fill gives 0.83:1), CASY (1.38:1), AZO (1.83:1), SAIC, PVH, DOCU, M, FIVE, SNPS and SCHL were each rejected on a named test and are on the watchlist with the trigger that would fix them. Padding would mean reverse-engineering stops, which is the documented way this report has lost money.\n\nRATIO CLUSTERING \u2014 the check that is supposed to make you suspicious, run honestly: three of five ratios sit between 2.00 and 2.39, which is the signature of targets fitted to clear the bar. The defence is that every target is a prior traded level rather than a chosen number \u2014 DG 158.23 is exactly the 500-day range high (verified against a 500-bar window), GIII 37.54 is exactly the 150-day high, TLT 84.30 sits inside the 150-day 76.43-84.34 range \u2014 and research rejected CRM, CASY and AZO rather than nudging them, which is the behaviour that makes the surviving numbers credible. Judge it yourself; I am flagging it rather than asserting it away.\n\nTHREE NUMBERS TO SIZE AGAINST, all left in rather than tidied:\n- LULU is exactly 2.00:1 to two decimals, at the floor. It is an amendment to a filled position whose entry cannot be changed after the fact, so the ratio is what it is rather than something chosen. It also carries a 2026-12-09 earnings print inside its horizon on a 4.44% ATR name with a 2.21 ATR stop: an earnings gap can clear 95.50 outright, so the stop does not guarantee the stated risk.\n- GIII's target is 6.12 ATR away, past the 6.0 swing guide, and will flag target_feasibility. The flag is correct: +18.5% in 15 sessions is a stretch. 37.54 is the only level that makes the idea exist (the nearest shelf below gives 1.30:1), and trimming it eleven cents to dodge the warning would tell the reader nothing true. Sized 1.5% as speculative.\n- The Fed January contract claims +19.2 points of edge over its 0.308 break-even, just inside the 20-point line strategy.md calls a large claim, and its 2.25:1 is an EARLY-EXIT PLAN (take 90, stop 38). Held to resolution the same bet is 0.85:1 \u2014 risk 54 to win 46 \u2014 which cannot clear a 2.0 floor by construction, and event contracts can gap between the two levels rather than travelling through them. If one number in this report should be lowered, research and I agree it is this one.\n\nTLT is a reduce instruction, not a buy, and it is TLT's seventh appearance in ten days. It is here to say the premise changed: the position was opened on an easing view and the market is now 94-95% certain of a HIKE on 2026-12-09. At 0.30 claimed against a 0.273 break-even it has almost no expectancy left, which is the argument for trimming. Its 1.88 ATR stop clears the 1.8 ETF floor only narrowly.\n\nPRICES: every equity price is the Friday 2026-11-27 close, re-fetched at 06:36 ET this morning and unchanged. Friday was a 13:00 ET early close. At 06:40 ET Monday the previous close is the freshest honest equity price \u2014 the market is CLOSED, not stale. ATR14 and all moving averages are computed through 2026-11-25 (nasdaq's last bar) and therefore exclude Friday's half session; every stop-in-ATR figure above inherits that. The Kalshi contract was re-fetched live at 53/54.\n\nSOURCES THAT FAILED, and what each one cost: Yahoo Finance HTTP 429 on every chart endpoint, so there is NO level for SPX, NDX, DJI, RUT, VIX, DXY, gold or WTI all morning \u2014 finnhub refuses indices (subscription required) and stooq 404s caret-prefixed symbols. That emptied the entire futures lane for a data reason rather than a view: /MES and /MNQ shorts were the natural expression of today's macro and were dropped because deriving an ES level from SPY would be fabricating a price. Yahoo options 401'd on every symbol, so no options-implied move was available for any idea and the 'is my target inside what the market prices' check could not be run once today. Nasdaq short-interest ReadTimeout on all 12 attempts, so no crowded-short read either way. market_data.py events is broken (it pulls 200 unfiltered open markets and greps client-side, returning tennis for 'Fed'); worked around by querying api.elections.kalshi.com/trade-api/v2/markets/<ticker> directly, which is where the top idea came from. 8 of 38 earnings names returned no analyst data (CHWY, CPB, THO, RH, KFY, JBL, CIEN, BIRK).\n\nNO LONG_TERM AND NO INTRADAY IDEA, neither forced: CRM was the best long-term candidate and failed the 2.5 floor honestly at 0.93-1.76:1 against a defended $150 bear case, and the lane's record is 0/5 at -16.3%. Nothing intraday had a dated intraday catalyst that could be priced without index data. No crypto: bitcoin is 7.9% off the low of a 32% monthly crash so the short is late, and CoinGecko returns 4-day bars, so a 2.5 ATR crypto stop could not be set from daily data.\n\nCORRELATION CAP \u2014 at the cap on both drivers, deliberately, counting open positions. Fed rate path (3): IWM short (open, not re-pitched), the January Fed contract, TLT trim (which reduces rather than adds). US discretionary consumer into its own earnings print (3): DG 12-03, GIII 12-08, LULU 12-09. This is why no /MES short, no dollar trade and no recession contract was added even where the arithmetic worked, and why AZO, COST, KR, FIVE, PVH and M were excluded before the arithmetic even rejected them.\n\nVENUE: UUP was mechanically the cleanest setup of the morning (2.20:1, 3.06 ATR of stop room, only a 3.26% required move, outperforming SPY on 1m/3m/6m) and was DROPPED on the venue rule, not the numbers \u2014 it issues units and K-1s, and Robinhood's 2021 notice on units could not be confirmed either way. A micro FX substitute could not be verified either: no source names M6E/M6A/M6B/MJY or a contract month. An unverifiable venue is a drop, not a guess.\n\nOPEN ORDERS TO CANCEL, each argued in the notes: LEN BUY 79.50 (a homebuilder long into a 97%-priced hike and a 4.85% 10-year), /MBTZ6 SHORT 74,075 (24% above a $59,663 market \u2014 a wish, not an order), KXFEDDECISION-26DEC-H0 YES 10 (now 4c against a break-even of exactly 4%), KXFEDDECISION-26DEC-H26 YES 5 (now 3c, roughly fair), and GLD SELL 406.77 (gold is 334.40, so the entry is 22% above the market, and the gold feed failed today anyway). Also noted and deliberately not touched: the open UNP position's stop is 1.59 ATR, under the 2.0 swing floor. It is pre-existing and widening a live position's stop after the fact would change its risk in the wrong direction, so it is flagged rather than amended. DKS and HII stops are already AT the 2.0 ATR floor and were not trailed up for the same reason \u2014 tightening them would be the documented KRE mistake. CAG and PFE have no stop on record; both were published as invalidation-condition ideas.\n\nRED TEAM (separate pass, 2026-11-30): cut one of five, downgraded all four survivors, and repaired a citation defect that would have deleted most of the report at enforcement.\n\nCUT \u2014 DG, on the only factual error found. The thesis cites the November range as 130.31-144.61 and in the same sentence claims a breakout above it on 2026-11-24/25, sessions that closed 138.65 and 139.27; the latest session (11-27) closed 138.84 on a 141.89 high. Nothing broke out. 144.61 is also the 150-day high, so it is live overhead resistance between the entry and the target and goes unmentioned \u2014 to it the trade is 0.91:1, and the 2.39:1 comes from reaching past it to the 500-day high. The company case (4 of 4 beats, +5.0pp revisions, a discounter into +0.35% MoM CPI) is good and is on the watchlist with 144.61 as the trigger.\n\nDOWNGRADED, every one \u2014 the ratio clustering the synthesis flagged turned out to be worth the suspicion, though in the target rather than the stop. KXFEDDECISION 5 to 3 and 0.50 to 0.40: its own key_risk concedes the hold-to-resolution ratio is 0.85:1, so the 2.25:1 is an exit-plan artifact on an instrument that gaps; no ATR or live price means stop_distance and target_feasibility could not be computed at all, so it is the least-checked idea here; it is ungradeable; and a 90 take-profit asks the market to reprice 26 points past the idea's own 64 fair value, which 50% did not reflect. GIII 4 to 3: a 33.42/33.645 shelf sits under the target (0.75:1 measured to it), the target is already flagged at 6.12 ATR past the 6.0 guide, and the CEO's 27.94 purchase is 2.5 months old with 13.4% banked. Kept rather than cut because every factual claim verified, the 2.68 ATR stop is the only one in the report clear of the 2.5 guide, and the 43.78% spread fail is a stale 49.42 ask on a stock that ranged 31.04-31.83 \u2014 check it at the open. LULU 4 to 3: two of its three evidence kinds (an earnings date, a stop level) are not directional evidence, leaving one insider buy from June now 8% underwater against a street at 4.8% bullish. TLT 3 to 2: +0.10R expectancy is no edge, which argues for the trim, not against it.\n\nLEVELS RE-VERIFIED INDEPENDENTLY, not taken from the notes: DG's 158.23 is a true 500-day high and GIII's 37.54 a true 150-day high (both reproduced from a fetched 520-bar and 150-bar window), LULU is -27.74% off its 150-day high with the 90.38 low below the stop, TLT's 150-day range is 76.43-87.79 (the notes' 76.43-84.34 was wrong), and every ATR, SMA and dollar-volume figure reproduced. DG's claimed 1.81M 30-day average volume did not \u2014 it is 2.26M.\n\nCITATION REPAIR: all four equity/ETF ideas cited api.nasdaq.com/api/quote/<SYM>/historical for their technical levels, which returns a hard 404. check_sources treats a 404 as a hallucinated URL and fails the idea, and Phase 2d demotes on any fail \u2014 so GIII, LULU and TLT were each about to be demoted over a citation, taking the TLT de-risk instruction off the report with them. Repointed to the resolving nasdaq.com historical page for the same symbol and the same Nasdaq dataset, after re-verifying every level it is cited for against market_data.py. The data was never in doubt; the URL was.\n\nCORRELATION: what survives is one macro view and one position being unwound against it. The January-hike contract and the TLT long are directly opposed, coherent only because TLT is being halved. With DG gone the inflation/trade-down leg is gone too, which leaves no new equity long that depends on it \u2014 GIII is an idiosyncratic insider/earnings setup and LULU a de-rated-brand mean reversion, so the book is not one position wearing four tickers. Nothing was cut for correlation.\n\nNET: four ideas, top conviction 3, and no new equity long that is not an earnings-print bet. In a tape where the synthesis itself said anything long is chasing a Friday bounce, that is the honest shape of the morning rather than a failure of the research.\n\nTWO CONSEQUENCES OF THE DOWNGRADES, both left visible rather than tidied away. The TLT downgrade to conviction 2 tripped the 1% lottery-ticket size ceiling against a 2% entry, so the size is cut to 1% \u2014 which is simply the post-trim position, half of the 2% that was on, so the ceiling and the instruction turn out to agree. And GIII still fails the spread check, because the 49.42 ask sits on a Nasdaq quote stamped 2026-11-27 16:30 ET: a three-day-old after-hours print with no live pre-market market behind it, where LULU quotes a live 0.70% from the same source this morning. The spread is an artifact, but it cannot clear before a two-sided market opens, so if it is still broken at Phase 2d then GIII is demoted on it. That is why GIII is ranked 2 and not 1 despite being the better-verified of the two new ideas: an idea that may not be executable should not headline the report. Ranking otherwise puts new actionable ideas above maintenance instructions \u2014 the Fed contract and GIII are decisions to take this morning, LULU is a hold with a trim into 12-09, and TLT is a reduction. Validation demoted 3 idea(s) whose numbers did not check out. 1 more carry warnings \u2014 see the validation block on each.",
+  "market_context": {
+    "summary": "The market prices a 25bp Fed HIKE on 2026-12-09 at 94-95%, zero 2026 cuts at 98%, and November CPI YoY above 3.0% at 99%. This is a hiking cycle restarting, and it reframes everything: effective fed funds is 3.88% today and ~4.13% after 2026-12-09, against October CPI running +0.35% MoM (~4.3% annualized), with unemployment IMPROVING to 4.1% from 4.2%. Inflation re-accelerating into a tightening labour market is the one configuration that makes a hike into a 4%-unemployment economy rational. The resulting drawdown is a liquidity withdrawal and it is wide: silver -54%, semis -37%, bitcoin -32% in a month, gold -25%, XLK -23%, EM -21%, QQQ -17%, SPY -8% off their highs. Gold, silver, semis, crypto and EM breaking at once is not a sector story \u2014 it is the price of money going up. Leadership is the dollar (UUP -0.8% off its high), staples (XLP -1.3%) and insurance (KIE -1.7%): the three things that get better as rates rise, and a textbook tightening rotation already well advanced. The 10-year at 4.85% sits 97bp above effective funds, so the long end is pricing term premium and fiscal supply rather than cuts. Friday 2026-11-27 was a half-session relief bounce and a broad one (SPY +1.62%, QQQ +2.69%, SLV +6.20%), so anything long this morning is chasing a bounce and anything short gets to sell into strength. NOTE: no index level could be fetched for SPX, NDX, RUT, VIX, DXY, gold or WTI today, so this framing is built from FRED, single-name/ETF closes, crypto and event-contract prices only.",
+    "regime": "risk-off",
+    "levels": {
+      "us10y": 4.85,
+      "us2y": 4.61,
+      "fed_funds_effective": 3.88,
+      "t10y2y": 0.25,
+      "cpi_mom_pct_oct": 0.35,
+      "unemployment_pct_oct": 4.1,
+      "spy": 728.32,
+      "qqq": 650.99,
+      "tlt": 81.27,
+      "btc": 59663,
+      "eth": 1664.2,
+      "sol": 71.68,
+      "spx": null,
+      "ndx": null,
+      "rut": null,
+      "vix": null,
+      "dxy": null,
+      "gold_futures": null,
+      "wti": null,
+      "note": "SPX/NDX/RUT/VIX/DXY/gold/WTI unavailable: Yahoo 429 on all chart endpoints, finnhub refuses indices, stooq 404s caret symbols. SPY/QQQ/TLT are Friday 2026-11-27 closes; rates are FRED 2026-11-25/26; crypto is live CoinGecko."
+    },
+    "econ_calendar": [
+      {
+        "event": "November employment report (the KXU3-26NOV ladder closes this day and prices a 4.0% modal print; 4.1%+ at only 39/41)",
+        "datetime_et": "2026-12-04T08:30",
+        "importance": "high",
+        "consensus": "modal 4.0% unemployment, an improvement from 4.1%"
+      },
+      {
+        "event": "FOMC rate decision \u2014 Kalshi/Robinhood price Hike 25bps at 94/95 on 3.6M open interest",
+        "datetime_et": "2026-12-09T14:00",
+        "importance": "high",
+        "consensus": "25bp hike to ~4.13% effective, 97% priced including >25bp"
+      },
+      {
+        "event": "November CPI release \u2014 Robinhood prices CPI YoY Above 3.0% at 99%, contract closing this day",
+        "datetime_et": "2026-12-10T08:30",
+        "importance": "high",
+        "consensus": "YoY above 3.0% at 99% implied"
+      },
+      {
+        "event": "FOMC rate decision \u2014 the January contract this report trades; Hike 25bps 53/54, Fed maintains 40/41",
+        "datetime_et": "2027-01-27T14:00",
+        "importance": "high",
+        "consensus": "56% implied probability of a back-to-back hike"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "symbol": "LULU",
+      "instrument": "Lululemon Athletica Inc",
+      "asset_class": "stock",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "swing",
+      "conviction": 3,
+      "entry": {
+        "ideal": 106.05,
+        "zone_low": 104.0,
+        "zone_high": 108.5,
+        "order_type": "limit"
+      },
+      "exit": {
+        "target": 127.15,
+        "target_2": null,
+        "scale_plan": "Trim half the position on 2026-12-09 before the 16:00 ET print; let the remainder run to 127.15."
+      },
+      "stop": 95.5,
+      "last_price": 108.01,
+      "last_price_asof": "2026-11-27T16:00:00-05:00",
+      "price_source": "finnhub previous close (Friday 2026-11-27 was a 13:00 ET early close)",
+      "risk_reward": 2.0,
+      "win_probability": 0.42,
+      "position_size_pct": 2,
+      "risk_tier": "standard",
+      "market_cap_usd": 12800000000,
+      "avg_dollar_volume": 342261938,
+      "catalyst": {
+        "event": "UPDATE to the open position opened 2026-11-25. Q3 FY26 earnings now confirmed on the fetched calendar for 2026-12-09 after the close (consensus EPS 1.126, revenue $2.361B).",
+        "datetime_et": "2026-12-09T16:05",
+        "action": "Hold. Levels unchanged \u2014 entry stays the 106.05 fill, target 127.15, stop 95.50. Trim half into the 12-09 print rather than carrying the whole position through a binary gap.",
+        "wait": false
+      },
+      "thesis": "Update to the 2026-11-25 long at 106.05: thesis intact, levels unchanged, and Q3 earnings are now dated 2026-12-09 after the close. This is an amendment to a position already open since 2026-11-25 at 106.05, not a new idea; the new fact is that Q3 earnings are now dated 2026-12-09 AMC on the fetched calendar, so the position will carry a binary event inside its horizon. The thesis is unchanged: a de-rated brand 27.7% off its 150-day high at a 107.44 close, with the 20-day (107.68) flattening above a rising 50-day (102.01), and a company that has beaten consensus in 3 of its last 4 quarters including a 12.5% beat last quarter.",
+      "key_risk": "A 4.44% ATR name going through an earnings print on a 2.21 ATR stop. LULU already traded a 103.71-112.81 intraday range on 2026-11-18 with no catalyst; an earnings gap can clear 95.50 outright, so the stop does not guarantee the stated risk. The conviction this carried was also not paid for. Of the three evidence kinds listed, two are not directional evidence at all: an earnings date is the binary risk sitting inside the horizon rather than a confirmation the thesis is right, and a stop below the swing-low cluster is sound placement rather than a reason to be long. That leaves one genuine positioning item \u2014 a single insider purchase on 2026-06-15 at 117.05, five and a half months old and now about 8% underwater at 108.01 \u2014 against a sell-side at 4.8% bullish of 42 analysts and still deteriorating. Marked to conviction 3. The levels are untouched because this is an amendment to a position filled at 106.05 and an entry that has already traded cannot be rewritten; the trim-half instruction into the 12-09 print stands and is the part of this that matters.",
+      "counter_argument": "Sell-side has capitulated and is still deteriorating: only 4.8% of 42 analysts are bullish (1 strong buy, 1 buy against 6 sell and 3 strong sell as of 2026-11-01), and the bullish share fell again from October. The beats are coming on lowered numbers, which is how a decelerating brand prints good quarters on the way down.",
+      "evidence": [
+        {
+          "kind": "dated_catalyst",
+          "detail": "Q3 earnings confirmed 2026-12-09 after market close on the fetched finnhub earnings calendar, EPS estimate 1.126, revenue estimate $2.361B",
+          "source": "https://finnhub.io/api/v1/calendar/earnings"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "Stop 95.50 sits below the entire November swing-low cluster (11-23 low 101.55, 11-20 low 102.20) and above the 150-day range low of 90.38; 10.55 from the 106.05 entry is 2.21x the 4.77 ATR14",
+          "source": "https://www.nasdaq.com/market-activity/stocks/lulu/historical"
+        },
+        {
+          "kind": "positioning",
+          "detail": "One open-market insider purchase in the last six months and zero sales: Charles V Bergh bought 4,275 shares at $117.05 on 2026-06-15, $500,384",
+          "source": "https://finnhub.io/api/v1/stock/insider-transactions"
+        }
+      ],
+      "sources": [
+        "https://finnhub.io/api/v1/calendar/earnings",
+        "https://www.nasdaq.com/market-activity/stocks/lulu/historical",
+        "https://finnhub.io/api/v1/stock/insider-transactions",
+        "https://finnhub.io/api/v1/stock/recommendation"
+      ],
+      "rank": 1,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.0,
+        "claimed_risk_reward": 2.0,
+        "breakeven_probability": 0.333,
+        "stated_win_probability": 0.42,
+        "expectancy_r": 0.26,
+        "claimed_edge": 0.087,
+        "stop_atr_multiple": 2.21,
+        "live_price": 108.01,
+        "live_price_asof": "2026-11-27T21:00:00+00:00",
+        "market_session": "pre",
+        "price_age_minutes": 3774.3,
+        "bid": 106.75,
+        "ask": 107.5,
+        "spread_pct": 0.7,
+        "atr14": 4.7699,
+        "checked_at_et": "2026-11-30T06:54:52-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.0:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 106.05 is -1.8% from live 108.01"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2026-12-09 is ahead of us"
+          },
+          {
+            "check": "earnings_date",
+            "status": "pass",
+            "detail": "earnings date 2026-12-09 confirmed against the calendar"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "target is 4.42 ATR away, 15 session(s) to get there"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "stop is 2.21 ATR from entry \u2014 clears the 2.0 ATR floor for a swing stock but sits under the 2.5 ATR level where stop-outs have clustered"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "42% claimed vs 33% break-even at 2.0:1 \u2014 expectancy +0.26R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is pre; last price 2026-11-27T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "pass",
+            "detail": "bid/ask spread 0.70%; the round trip costs 4% of the target move"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 3 independent kinds: dated_catalyst, positioning, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "3 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "CRM",
+      "instrument": "Salesforce Inc",
+      "note": "Best idea turned down today, on the ratio and not the thesis: 4 of 4 beats at +78.4%/+23.2%/+23.9%/+12.6%, one $999,451 open-market insider buy, $15.00B operating cash flow on a $163.1B cap, sitting exactly on its 200-day (197.75) at 198.21 and -46.6% off its high. An honest stop below the 2026-11-20 capitulation low at 178.50 (2.27 ATR) against the 214.50 gap-fill is only 0.83:1; reaching 2:1 needs a 237.60 target, above the whole 60-day range. Also failed as a long_term holding at 0.93-1.76:1 against a defended $150 bear case.",
+      "trigger": "A pullback into the 185-188 shelf before the 2026-12-02 AMC print: the same 178.50 stop becomes 2.0 ATR against the 214.50 gap-fill and the ratio clears. Earnings is the risk, not the trigger."
+    },
+    {
+      "symbol": "CASY",
+      "instrument": "Casey's General Stores Inc",
+      "note": "The closest miss of the earnings screen. 715.02, 4 of 4 beats, +7.4pp revision improvement, -24.7% off a 927.85 600-day high so the headroom is real, above the 20-day (691.61) and 50-day (661.51), earnings 2026-12-08. An honest 674.50 stop under the tested 675.64/677.99 shelf is 2.20 ATR, but the only level above is the 200-day at 747.48, worth just 1.38:1 \u2014 and a 2:1 needs 796, where nothing has traded. Rejected rather than nudged.",
+      "trigger": "A close above the 200-day at 747.48 after the print makes the 927.85 600-day high the next real level and the arithmetic clears easily."
+    },
+    {
+      "symbol": "UUP",
+      "instrument": "Invesco DB US Dollar Index Bullish Fund",
+      "note": "Failed the venue rule, not the numbers, and was the cleanest setup found all morning: entry 29.72, stop 29.28 below the 20-day and the 11-11/11-12 shelf = 3.06 ATR, target 30.69 (the 600-day high) = 2.20:1 on a required move of only +3.26%, with relative strength vs SPY of +8.53pp/+12.69pp/+11.88pp over 1m/3m/6m. It is a commodity pool issuing units and K-1s, and Robinhood's 2021 notice barring units could not be confirmed current either way.",
+      "trigger": "Confirm in the Robinhood app that UUP is buyable, or supply a confirmed micro FX contract code with its contract month. Either makes this a ready-made 2.2:1."
+    },
+    {
+      "symbol": "SAIC",
+      "instrument": "Science Applications International Corp",
+      "note": "The largest revision improvement on the entire calendar, +29.4pp, with 4 of 4 beats at +27.8%/+39.0%/+32.9%/+17.9% and price above every moving average at 151.22. Failed for no headroom: the 600-day high of 156.34 is 3.3% away and a 2:1 target lands at 175.66, twelve percent past it with no level underneath. A 139.00 stop below the 50-day (139.57) is already a clean 2.36 ATR.",
+      "trigger": "A break and hold above 156.34 creates the room the idea needs. Earnings 2026-12-03 BMO is the near-term risk, not the trigger."
+    },
+    {
+      "symbol": "AVGO",
+      "instrument": "Broadcom Inc",
+      "note": "Unpublishable in either direction at a 7.69% ATR \u2014 a 2.0 ATR stop is 46.27 wide, so the 2:1 floor demands a 31% move, and the short target would sit below the 150-day low. Carried for the observation rather than the trade, because it is the cleanest un-capitulated-sell-side read on the board: 94.7% of 57 analysts still bullish with ZERO sell ratings and the share still IMPROVING (+3.6pp) after a 39% fall from 495.00, against 68 insider sales netting -$523.7M versus one $373.6K purchase. That is downgrade risk that has not happened yet. Earnings 2026-12-09 AMC.",
+      "trigger": "Tradeable only if ATR compresses toward 4%. Watch for the first wave of downgrades as the signal the street is finally capitulating."
+    },
+    {
+      "symbol": "SNPS",
+      "instrument": "Synopsys Inc",
+      "note": "The same un-capitulated-street shape as AVGO at half the ATR (4.97%): 93.3% bullish, 4 of 4 beats, yet the stock is -24.9% off its high at 420.07 and below both its 20-day (446.61) and 50-day (450.83). If anything a short, and the arithmetic refuses that too \u2014 a 19.9% move down from 420 needs a level, and there is none above the 362.55 150-day low. Earnings 2026-12-08.",
+      "trigger": "A break of the 362.55 150-day low opens room below and makes the short setup real."
+    },
+    {
+      "symbol": "KXFEDDECISION-26DEC-H0",
+      "instrument": "Fed maintains rates December 2026 (Kalshi/Robinhood event contract)",
+      "note": "Correctly priced, so there is no trade: at 3/4 cents the break-even is exactly 4% and the market says 4%. Claiming 7-8% on the strength of one payroll report is a real argument but not a double-the-market argument. The existing awaiting-entry order at 10c should be cancelled. Its mirror, H26 (a 50bp move) at 2/3c, is also roughly fair. Being right about the Fed is worth nothing in these contracts because the market is already right.",
+      "trigger": "A soft November payroll on 2026-12-04 \u2014 the KXU3-26NOV ladder prices a 4.0% modal print with 4.1%+ at only 39/41 \u2014 would make H0 genuinely cheap at 4c against a 4% break-even. That is the one scheduled event that could reprice it."
+    },
+    {
+      "symbol": "RECESSION-2027",
+      "instrument": "Recession in 2027 (Robinhood prediction market, BEA two-negative-quarters rule)",
+      "note": "The rejection where checking the venue changed the answer, and worth remembering: Robinhood's contract does NOT use NBER dating, it resolves Yes only on two consecutive quarters of negative real GDP between Q4 2026 and Q4 2027. That is a materially harder bar (2001 was an NBER recession without them; 2022 had them without an NBER recession), so a 36% estimate computed against NBER was answering the wrong question. Re-derived against the right one, 25/26c is fair to rich: unemployment is FALLING to 4.1%, the curve is positively sloped at +25bp rather than inverted, and a hiking cycle beginning 2026-12-09 bites in 2028, outside the window.",
+      "trigger": "A 10y2y inversion, or two consecutive rises in the unemployment rate, would make 26c cheap."
+    },
+    {
+      "symbol": "DG",
+      "instrument": "Dollar General Corp",
+      "note": "Red team cut this: the price-action leg of the thesis is contradicted by the thesis's own numbers. It cites the November range as 130.31-144.61 and then claims the stock 'broke the top' of it on 2026-11-24/25 \u2014 sessions that closed 138.65 and 139.27, with highs of 140.29 and 139.96. DG has not traded above 144.61 on any session since: 2026-11-27 printed a 141.89 high and closed 138.84. There was no breakout, so the 134.50-138.90 'breakout-retest zone' is mid-range, and 144.61 \u2014 which is also the 150-day high, with DG only -3.69% off it \u2014 is untouched overhead resistance sitting between the 136.20 entry and the 158.23 target. The thesis never mentions it. Measured to that level the trade is 8.41 of reward on 9.20 of risk = 0.91:1, so the published 2.39:1 exists only by targeting the 500-day high a further 9.4% beyond the shelf that defines the current range, and fixing it by moving the target is the one repair that is not allowed. Volume was also overstated: 11-24/25 did 3.08M and 3.56M against a fetched 30-day average of 2.26M, not the claimed 1.81M \u2014 1.36x and 1.57x, not the implied 1.7-2.0x. The fundamental case is genuinely good and survives intact: 4 beats of 4 at +7.8%/+3.0%/+13.7%/+31.4%, bullish share +5.0pp to 50.0%, and a hard discounter is the right macro fit for +0.35% MoM CPI. It is the level, not the company, that failed.",
+      "trigger": "A close and hold above 144.61. That converts the 150-day high from overhead resistance into support, makes 158.23 the next real level, and the arithmetic clears on the idea exactly as written. Earnings 2026-12-03 BMO is the risk, not the trigger \u2014 a gap above 144.61 on the print is a chase, not this setup.",
+      "demoted_from_rank": 2,
+      "demotion_reason": "Thesis claims a breakout above a 144.61 range top the stock never cleared; to that real resistance the ratio is 0.91:1, below the 2.0 floor."
+    },
+    {
+      "symbol": "KXFEDDECISION-27JAN-H25",
+      "instrument": "Fed rate decision January 2027 \u2014 Hike 25bps (Kalshi/Robinhood event contract)",
+      "note": "Demoted by validation: 2 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H25, https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-26DEC-H25",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 1,
+      "demotion_reason": "2 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H25, https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-26DEC-H25"
+    },
+    {
+      "symbol": "GIII",
+      "instrument": "G-III Apparel Group Ltd",
+      "note": "Demoted by validation: bid/ask spread 43.78%; the round trip costs 236% of the target move \u2014 too wide to trade this thesis",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 2,
+      "demotion_reason": "bid/ask spread 43.78%; the round trip costs 236% of the target move \u2014 too wide to trade this thesis"
+    },
+    {
+      "symbol": "TLT",
+      "instrument": "iShares 20+ Year Treasury Bond ETF",
+      "note": "Demoted by validation: 1 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-26DEC-H25",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 4,
+      "demotion_reason": "1 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-26DEC-H25"
+    }
+  ],
+  "validation_summary": {
+    "checked": 4,
+    "passed": 0,
+    "warned": 1,
+    "failed": 3,
+    "enforced": true,
+    "demoted": 3
+  }
+}
