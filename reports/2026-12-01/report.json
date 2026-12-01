@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-01",
+  "generated_at_et": "2026-12-01T06:41:14-05:00",
+  "research_minutes": 39,
+  "truncated": false,
+  "data_quality_notes": "Research ran 06:01-06:40 ET and finished with an explicit RESEARCH COMPLETE block, so nothing here is a reconstruction \u2014 four candidates were captured, all four are published, and the notes' own correction block records that the [HH:MM] headings in notes.md run up to ~20 minutes fast and are labels rather than timestamps.\n\nPRICES: every price in this report is the 2026-11-30 close (finnhub, age ~879 minutes, session 'pre'). At 6am ET that is the freshest honest equity price, not stale data. The prior_context 'Last' column was stale pre-Nov-30 and was superseded \u2014 Nov 30 was a 3-8% single-day markdown across the whole consumer complex, so that distinction moves real levels.\n\nARITHMETIC: all four reward-to-risk ratios and stop distances were recomputed here from the final entry, target and stop against a freshly fetched ATR14, not carried over from the notes. Results: COO 2.18 / 2.10 ATR, AZO 2.07 / 2.33 ATR, TLT 2.35 / 2.03 ATR, CASY 2.16 / 2.10 ATR, against a 2.0 ratio floor and 2.0 ATR (stock) / 1.8 ATR (ETF) stop floors. Claimed edge over the 1/(1+R:R) break-even baseline is +10.6 / +5.4 / +8.2 / +7.4 points.\n\nRATIOS CLUSTER JUST ABOVE THE FLOOR AND THAT IS WORTH SAYING: 2.07, 2.16, 2.18, 2.35 against a 2.0 floor is the signature of targets fitted to clear the bar. Two things argue against that reading here and neither fully clears it. The stops are placed at structure and then checked, not sized to the ratio \u2014 each sits below a named swing low (TLT 79.11, AZO the 3175 range low and the 3101.98 SMA50, CASY 652.99, COO a 58.66-59.35 shelf) and clears its ATR floor with room. And every target is a prior level inside a prior range rather than a new high: AZO 3620 against a month's range top of 3404, CASY 780 between the 722.96 40-day high and the 885.49 90-day high, COO 68.50 above the 66.95 SMA200 but inside a 76.60 70-day high. The reader should still treat these as four ideas that barely qualify rather than four that comfortably do.\n\nWHY ONLY FOUR, AND WHY ALL SWING: the 2.0 ATR stop floor and 2.0 ratio floor together require about 4 ATR of room to the target, which at today's prices disqualifies most of the Dec 2-10 earnings wall \u2014 SIG, M, ULTA and ASO each need a new 200-day high just to clear it. The AI complex was refused as a class pre-print on volatility (MRVL ATR 10.0%/day, CIEN 8.9%, AVGO 6.7%: a 2 ATR stop on MRVL is 20% wide and the target then 40% away). No intraday idea: no 8:30 print today and no index level fetchable. No long-term idea: the candidates were the AI de-rates, and reaching the 2.5 long-term floor on AVGO required moving the multiple until it fit, which was abandoned at 1.20 and 1.97. The long-term lane is deliberately empty rather than padded. No futures (no index level available), no crypto (the Kalshi BTC distribution prices P(BTC<=45,500 by Jan 1) at ~6% against the 33% a 2.0 ratio needs, which falsifies the short's target), no event contracts (Dec FOMC hike at 94c and Nov CPI >3.6% at 69c are consensus with nothing to add; Jan H25 at 55c is 0.82:1 and fails the floor regardless of edge).\n\nSOURCES THAT FAILED: Yahoo Finance 429 on all indices and futures (no SPX, NDX, RUT, VIX, DXY, ES, NQ, gold or crude level this run) and 401 on options, so THERE IS NO OPTIONS-IMPLIED MOVE FOR ANY IDEA \u2014 no idea here was checked against what the straddle prices, which matters most for COO and AZO, both of which report inside the horizon. api.nasdaq.com timed out on short interest, so no short-interest or days-to-cover read on any name. finnhub refuses CFD indices. forbes.com and fxstreet.com returned 403. Sector ETFs stood in for the index and IBIT for BTC.\n\nCATALYST VERIFICATION CHANGED TWO IDEAS: the finnhub calendar returned hour='?' for both AZO and CASY. AZO was confirmed company-announced for before the open Dec 8 with a 10:00 ET call, and that check surfaced a fact against the thesis \u2014 management guided Q1 same-store sales to relatively flat against the +3.3% the 10-K reported \u2014 now in AZO's key_risk with win_probability cut to 0.38. CASY could NOT be confirmed: trackers split across Dec 7, Dec 8 and Dec 14, and last year's analogous release came after the close on Dec 9. Its datetime_et is null, conviction was cut 4 to 3, size cut to 2% and the action tells the reader to check investor.caseys.com before committing. Treat CASY's catalyst timing as unknown, not as Dec 8.\n\nCONCENTRATION IS THE LARGEST RISK IN THIS BOOK AND IT IS NOT ANY SINGLE THESIS. AZO and CASY are both 'US consumer retailer beats a December print' \u2014 two ideas on one driver, inside the 3 cap but worth stating plainly. Across the 17 open positions plus today's four, eleven are consumer or healthcare defensives, and XLP is +14.6% and XLV +27.4% vs SPY over six months. Nov 30 looks like the start of that crowded long unwinding, which makes buying two defensives into it the weakest part of today's report. COO is a fifth healthcare exposure behind XLV, ABT, PFE and CVS.\n\nPOSITION MANAGEMENT RECORDED BUT DELIBERATELY NOT RE-PUBLISHED: all 17 open positions were reviewed against Nov 30 closes and only TLT was amended. HII is +16.2% with its stop still 21.6% below the market \u2014 ordinary management says trail it, and the research phase refused to capture that because walking a stop in on a winner is the move that flattered KRE from 2.19:1 to 4.07:1 while making the trade worse. The honest statement is that HII's real risk is no longer what its published stop implies and the reader should manage it. CAG and PFE carry no stop at all against +32% and +47% target claims and need an explicit invalidation level. LULU was held unchanged, not added to: from 101.06 its 127.15 target is +25.8% away and the idea only passes from an entry the market has left behind. Four awaiting-entry levels were withdrawn and are NOT re-pitched here: GLD SELL @ 406.77 (entry 22.5% above a market 32.5% off its high), /MBTZ6 SHORT @ 74,075 (a December contract expiring this month, ~8.5c that BTC is even in that band at year end), and KXFEDDECISION-26DEC-H0 YES @ 10 (the 'Fed maintains' leg, now 2/3c against a 94c hike, very likely worthless Dec 9). LEN @ 79.50 and AAPL @ 358.50 stand unchanged.\n\nA FINDING RATHER THAN AN OMISSION: 32 names were screened for insider clusters across three passes and exactly one came back clean (COO). The AI/software complex returned zero buying clusters in twelve names against $1.9bn of insider selling \u2014 MRVL at -56% and CIEN at -57% have not a single open-market purchase between them. That is why there is no buy-the-de-rate idea here.\n\nREMAINING COVERAGE GAP: financials, untouched. XLF is +13.96% vs SPY over six months with a hiking Fed as the obvious driver, but bank earnings are mid-January so there was no December catalyst \u2014 and a long TLT position is a bet on the curve flattening, which is what compresses bank net interest margin, so holding both would have been two ideas contradicting each other. Small caps and energy were named as gaps and then worked: not one open-market insider purchase in the entire small-cap list, and XLE's catalyst (the Nov 29 OPEC+ deferral) has already fired with the next dated decision June 2027. The November jobs report could not be dated, so no jobs catalyst is assumed anywhere.\n\nMECHANICAL VALIDATION \u2014 ALL FOUR IDEAS CAME BACK 'fail', AND IN ALL FOUR CASES IT IS THE PROBE THAT FAILED, NOT THE IDEA. Stating this with the evidence rather than quietly overriding it, because the whole point of phases 2b-2d is that the model does not get to grade its own arithmetic. Every substantive check passed on all four: direction consistency, reward-to-risk (recomputed identical to claimed on each \u2014 2.18, 2.07, 2.35, 2.16), entry-vs-live, catalyst date, earnings date against the calendar, target feasibility, expectancy, price freshness, conviction floor, position size, and conviction-against-evidence. The two failing checks are:\n(1) SPREAD, on COO, AZO and CASY. The validator read pre-open bid/ask and got COO 52.71/62.15 (16.4%), AZO 2916.24/3591.02 (20.7%) and CASY 676.00/733.00 (8.1%). Those are not tradeable spreads: AZO is a $52.6B company with $519M average daily dollar volume and COO has $175.6M, and the quotes were taken with market_session 'pre' at ~06:42 ET when there is no book. The same check on the same source returned 0.7-2.9% or no quote at all on each of the last six runs. The check already treats a MISSING outside-hours quote as a warn ('normal outside regular hours') but has no equivalent branch for a stale wide one, so it fails regular-hours thresholds against pre-open garbage. TLT, which returned no bid/ask at all, correctly got the warn. This is left as a flag for the red team to adjudicate rather than fixed here \u2014 editing validation logic so my own ideas pass is the exact failure mode phases 2b-2d exist to prevent. But note that --enforce would demote all four ideas to the watchlist on this check alone, emptying a report whose arithmetic is sound.\n(2) SOURCES, on TLT: one URL reported 404, https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-26DEC-H25. This is a HEAD-vs-GET artifact in the probe, confirmed by testing: Kalshi's API answers 404 to a HEAD request and 200 to a GET on this ticker AND on the sibling KXCPIYOY-26NOV-T3.6, so the endpoint simply does not serve HEAD reliably, and check_sources uses HEAD. Fetched both by GET to confirm the content supports the claims rather than just that the URLs resolve: KXFEDDECISION-26DEC-H25 is live and titled 'Will the Federal Reserve Hike rates by 25bps at their December 2026 meeting? | Hike 25bps', status active, closing 2026-12-09T18:59Z (13:59 ET, as the notes said); KXCPIYOY-26NOV-T3.6 is 'Will the rate of CPI inflation be above 3.6% for the year ending in November 2026?', closing 2026-12-10T13:29Z, matching the notes exactly. Both also return null in yes_bid/yes_ask, which independently corroborates the research phase's account that it had to read the *_dollars fields instead. Both URLs are kept unchanged: they are real, they were genuinely fetched, and nothing here is swapped for a plausible-looking alternative.\n\nRED TEAM (phase 2c) - CUT TWO OF FOUR, KEPT TWO, FIXED ONE LEVEL.\n\nCut AZO (was rank 2). The thesis converts on one number, the +3.3% domestic same-store sales from the FY2026 10-K, and management guided the quarter that actually reports on Dec 8 to same-store sales 'relatively flat', carried by ticket rather than traffic. The idea's own key_risk says so. That makes the primary_document buying a third of its conviction-4 score a report on a fiscal year ended 2026-08-29 rather than evidence about the catalyst, and AutoZone missed this exact fiscal quarter a year ago by 5.5% (31.04 against 32.83). The levels compound it: the month's range is 3175-3404 and the 3266 entry is its midpoint, so the entry collects no support, while the 3620 target sits above the entire range and needs a breakout to a new high to pay. The thesis calls 3266 'the dislocation being bought'; it is a 3.9% markdown from the range top to the middle of the range. And +5.4 points of edge over a 32.6% break-even on +0.17R is the thinnest claim in the book, inside the error bars of the win_probability guess itself. Insiders are 20 sales / $27.4M against one $493k purchase.\n\nCut CASY (was rank 4), on two independent failures. It is a pre-earnings trade that cannot name its own earnings date: trackers split across Dec 7, Dec 8 and Dec 14, nothing is company-confirmed, datetime_et is null, and the action tells the reader to go find the date themselves. You cannot time or size a print that might be six days later than assumed and might land after the close on a day the reader did not plan to hold through; without a dated catalyst this is buy-the-dip wearing an earnings costume. Separately the lead evidence does not support the direction claimed: Mastercard SpendingPulse's Black Friday spend +5.8% against store traffic -2.2% is retail-wide holiday spending, not a convenience-channel datapoint, and the thesis reads falling traffic as a tailwind for a company that earns its inside-store prepared-food margin on visits. What survives is a four-quarter beat streak and an improving sell-side trend, both screenable and priced, against the heaviest one-sided insider selling of the 32 names screened today (28 sales, $29.87M, zero purchases) and a price below the 747.93 200-day SMA, so the long sits inside a downtrend that four straight beats have not stopped.\n\nCutting both also resolved the concentration the synthesis phase flagged against itself: AZO and CASY were one driver wearing two tickers - 'a US consumer retailer beats a December print' - bought into what this report's own macro read calls the start of the crowded-defensive unwind.\n\nDowngraded COO from conviction 4 to 3, size 3% to 2%, win_probability 0.42 to 0.40. The insider cluster is real and is the only clean read of 32 names screened, which is why this is still rank 1 and still published. But the buyers paid 53.18-54.93 against a 60.82 close, so roughly 13% of the re-rating they were early to has already happened; the October downgrade wave (bullish share -20.1 points) is newer information than the September purchases it followed; and the dominant risk is a one-day-out binary gap that this run could not price at all, because Yahoo returned 401 on options and there is no options-implied move for COO. The published 2.18:1, the +0.34R expectancy and the 31.4% break-even are all computed on a continuous price path, and an earnings gap is a jump, not a walk. Sizing is the only working risk control on that trade, which is what was cut.\n\nKept TLT as the hold it is, and fixed one level: the add zone's top came down from 81.60 to 80.50. At the 81.51 last price a new buyer faced (84.30-81.51)/(81.51-78.60) = 0.96:1 against a 2.0 floor, while the published 2.35:1 belongs only to the fill already on the books at 80.30 from 2026-11-12. An add clears the floor at 80.50 or better and nowhere above it. The stop amendment 78.80 to 78.60 is left exactly as written: it widens the stop, which is the honest direction, and it is an exit amendment to a filled position rather than a re-pitch.\n\nTwo ideas remain and one of them is an amendment to an existing position, so today produces exactly one new trade. That is a thin morning reported honestly rather than four ideas the synthesis phase itself described as barely qualifying.\n\nBOTH MECHANICAL FAILURES ARE PROBE BUGS - INDEPENDENTLY RE-VERIFIED HERE, AND DELIBERATELY NOT PATCHED. The red team re-ran both rather than taking the synthesis phase's word. (1) SPREAD, failing COO, AZO and CASY. Re-probed at 06:48 ET and reproduced exactly: COO 52.71/62.15, AZO 2916.24/3591.02, CASY 676.00/733.00, timestamped 06:31, 06:04 and 04:01 ET. Real quotes, but not spreads - AZO's bid sits 11% below the prior session's low of 3259.65 and its ask above the 3399.68 high, straddling the close by 20.7% on a $52.6B name trading $519M a day. Every pre-open reading this same probe returned over the preceding fortnight was 0.70-2.86% (LULU 0.70, LEN 0.80, OXY 0.84, ABT 1.23, BCC 1.36, CVS 1.47-2.31, LULU 2.86). check_spread already treats an ABSENT out-of-hours quote as a warn, 'normal outside regular hours', and a present-but-absurd one is the same fact about the same missing book - but it has no branch for that case, so it grades a pre-open quote against regular-hours thresholds. TLT, which returned no quote at all, correctly got the warn. (2) SOURCES, failing TLT on a 404. Kalshi answers 404 to a HEAD and 200 to a GET: verified on KXCPIYOY-26NOV-T3.6 and on KXFEDDECISION-26DEC-H25, both returning live active markets whose titles and close times match the notes exactly ('above 3.6% for the year ending in November 2026', closing 2026-12-10T13:29Z; 'Hike 25bps', closing 2026-12-09T18:59Z), both with null yes_bid/yes_ask, corroborating the research phase's account of reading the *_dollars fields instead. check_sources uses HEAD and its own docstring says only a 'clear 404' should count as evidence a source was invented; a HEAD-404 from a host that does not serve HEAD is not that. Both URLs are kept unchanged, and no source was dropped or swapped to make a check pass.\n\nThe red team did not patch either probe, because editing the grader from inside the phase being graded is the failure mode phases 2b-2d exist to prevent; those fixes belong in a reviewed change to scripts/validate_report.py with tests. The consequence has to be stated plainly instead: --enforce re-runs validate_idea from scratch and overwrites these validation blocks, so it will demote COO on the spread artifact and TLT on the HEAD-404 artifact and leave zero recommendations standing. If this report publishes empty, that is the probe and not the arithmetic - every substantive check passed on both survivors, and the two cuts above are the red team's actual verdict on the morning. Validation demoted 1 idea(s) whose numbers did not check out. 1 more carry warnings \u2014 see the validation block on each.",
+  "market_context": {
+    "summary": "The Fed is hiking and that reframes the whole book. Kalshi prices a 25bp hike at the Dec 9 FOMC at 94c with the funds target moving to exactly 4.00-4.25% (T4.00 at 97c, T4.25 at 3c), another 25bp at 54c for Jan 27 and 52c for Mar 17. The reason is inflation with no labour-market offset: November CPI prints Dec 10 08:30 ET with the implied YoY distribution centred on ~3.7% (>3.4% at 97c, >3.6% at 69c, >=3.8% at only 3%), while unemployment FELL to 4.1% from 4.2% in October. Hot inflation plus falling unemployment gives the Fed cover to keep going. The 2y at 4.69% sits ~56bp above the post-December effective rate, so the rates market prices more than one further hike.\n\nEquities have already been de-rating for six months \u2014 SPY -4.74% (1m), -4.45% (3m), -3.38% (6m) \u2014 so 'short everything because the Fed hikes' is a trade the tape has already made. Ten of eleven sectors beat SPY over 1m because XLK's weight IS SPY's drawdown: XLK -13.94% vs SPY over six months and -17.32% absolute, with MRVL -56%, CIEN -57% and AVGO -34.5% off their highs. The money went into staples (+14.57% vs SPY 6m), healthcare (+27.37%), discretionary and financials (+13.96%). XLE is the only other sector losing to SPY over 1m, -9.45% absolute.\n\nNov 30 was the single most important tape fact for today: a 3-8% markdown across the entire consumer complex (DKS -8.4%, LULU -6.4%, ASO -5.5%, CAG -4.7%, KHC -4.3%, CASY -4.0%, AZO -3.9%) while AI hardware was bought (CIEN +7.7%, AVGO +3.8%, MRVL +3.1%). It was NOT a demand print \u2014 Black Friday was good: Mastercard SpendingPulse +5.8% YoY ex-auto/gas with the best in-store Black Friday since 2022, Adobe a record $13.1B online +11.1%, against -2.2% foot traffic, so spend per visit rose. The caveat is that Mastercard attributes 2.8 of 5.5 forecast holiday points to price against 3.8% CPI, so real unit growth is roughly flat. The best reading is the crowded six-month defensive long unwinding to fund the wrecked AI complex, which is a direct risk to a book holding nine defensives.\n\nNo index, VIX, DXY, gold or crude level was obtainable this run (Yahoo 429), so this read is built from sector ETFs, single names, FRED and Kalshi rather than from index levels.",
+    "regime": "risk-off",
+    "levels": {
+      "us10y": 4.94,
+      "us2y": 4.69,
+      "us10y_2y_spread": 0.19,
+      "fed_funds_effective": 3.88,
+      "unemployment_rate_oct": 4.1,
+      "cpiaucsl_oct": 337.476,
+      "btc": 61256,
+      "eth": 1710.64,
+      "sol": 73.64,
+      "tlt": 81.51,
+      "gld": 332.15,
+      "xlk": 161.85,
+      "xle": 62.22,
+      "ibit": 32.92,
+      "spx": null,
+      "ndx": null,
+      "vix": null,
+      "dxy": null,
+      "wti": null,
+      "gold": null,
+      "levels_note": "Rates/CPI/unemployment from FRED as of 2026-11-27 to Oct 2026; crypto from coingecko fetched 2026-12-01; ETF prices are 2026-11-30 closes. spx/ndx/vix/dxy/wti/gold are null because Yahoo returned HTTP 429 and finnhub refuses CFD indices \u2014 not estimated."
+    },
+    "econ_calendar": [
+      {
+        "event": "FOMC rate decision \u2014 Kalshi prices 25bp hike at 94c, target moving to 4.00-4.25%",
+        "datetime_et": "2026-12-09T14:00",
+        "importance": "high",
+        "consensus": "25bp hike to 4.00-4.25% (94% implied)"
+      },
+      {
+        "event": "November CPI",
+        "datetime_et": "2026-12-10T08:30",
+        "importance": "high",
+        "consensus": "~3.7% YoY implied (>3.6% at 69c, >=3.8% at 3%)"
+      },
+      {
+        "event": "COO fiscal Q4 2026 earnings (after the close)",
+        "datetime_et": "2026-12-02T16:30",
+        "importance": "high",
+        "consensus": "EPS 1.0797, revenue 1.08B"
+      },
+      {
+        "event": "AZO fiscal Q1 2027 earnings (before the open, call 10:00 ET, company-confirmed)",
+        "datetime_et": "2026-12-08T09:00",
+        "importance": "high",
+        "consensus": "EPS 35.62, revenue 4.99B"
+      },
+      {
+        "event": "LULU Q3 earnings (open position) \u2014 after the close",
+        "datetime_et": "2026-12-09T16:30",
+        "importance": "medium",
+        "consensus": "EPS 1.126, revenue 2.36B"
+      },
+      {
+        "event": "AVGO and ADBE earnings (after the close) \u2014 the AI complex read-through",
+        "datetime_et": "2026-12-09T16:30",
+        "importance": "medium",
+        "consensus": "AVGO revenue 35.6B"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "symbol": "TLT",
+      "instrument": "iShares 20+ Year Treasury Bond ETF",
+      "asset_class": "etf",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "swing",
+      "conviction": 3,
+      "entry": {
+        "ideal": 80.3,
+        "zone_low": 80.3,
+        "zone_high": 80.5
+      },
+      "exit": {
+        "target": 84.3
+      },
+      "stop": 78.6,
+      "position_size_pct": 3,
+      "catalyst": {
+        "event": "FOMC decision Dec 9 2026 (25bp hike priced at 94c on Kalshi) then November CPI Dec 10 08:30 ET",
+        "datetime_et": "2026-12-09T14:00",
+        "action": "UPDATE to the filled position opened 2026-11-04 and filled 2026-11-12 at 80.30 \u2014 HOLD, and widen the stop from 78.80 to 78.60 so it sits below the Nov 13 swing low at 79.11. Do not add here. The red team cut the add zone's top from 81.60 to 80.50 because at the 81.51 last price a new buyer faces (84.30-81.51)/(81.51-78.60) = 0.96:1, under the 2.0 floor, while the published 2.35:1 belongs only to the fill already on the books at 80.30. An add clears the floor at 80.50 or better and nowhere above it.",
+        "wait": false
+      },
+      "win_probability": 0.38,
+      "thesis": "Update to the 2026-11-04 long opened at 80.30: thesis intact, widening the stop from 78.80 to 78.60 so it sits below the Nov 13 swing low at 79.11. This is an amendment, not new risk \u2014 the only change is a wider stop. The reason to keep holding a duration long while the Fed hikes is that the long end is already rallying into the hikes: TLT is at 81.51, above its 20-day (81.02) and 50-day (80.13), while Kalshi prices a 94% chance of a 25bp hike on Dec 9 and the 10y-2y spread has narrowed to +0.19 from +0.25. That is a bull flattener \u2014 the market is treating the hikes as credible inflation-fighting that slows growth, which is bullish the 20-year even as the front end rises.",
+      "key_risk": "The opposite reading of the same hike \u2014 that 3.7% CPI with unemployment falling to 4.1% means inflation expectations, not growth, are repricing. In that case the long end sells off with the front end and the 10y goes through 5%, taking TLT under the Nov 13 low.",
+      "counter_argument": "Buying duration into a hiking cycle is fighting the Fed, and this is the fifth publication of TLT in ten sessions, which is an anchoring warning rather than a conviction signal. The stop was also 1.79 ATR from entry, inside the 1.8 ATR floor for an ETF, so the ratio flattered itself \u2014 widening it to 78.60 is 2.03 ATR and fixes that in the honest direction, by giving the trade more room rather than by moving the target. The separate trap the red team closed is that 2.35:1 is a historical ratio: it is what the 80.30 fill bought on Nov 12, not what today's buyer gets at 81.51, which is under 1:1. This is a hold, not a re-pitch, and it amends one live row rather than opening a second.",
+      "evidence": [
+        {
+          "kind": "dated_catalyst",
+          "detail": "FOMC Dec 9 2026; Kalshi KXFEDDECISION-26DEC-H25 (Hike 25bp) 94c bid / 95c ask, OI 3.82M; KXFED-26DEC-T4.00 at 97c and T4.25 at 3c pin the move to a 4.00-4.25% target. November CPI releases Dec 10 08:30 ET.",
+          "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-26DEC-H25"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "Stop 78.60 sits below the Nov 13 swing low of 79.11 and the Nov 16-17 shelf at 79.24-79.28; that is 1.70 from the 80.30 entry = 2.03 ATR on a 0.8374 ATR14, clearing the 1.8 ATR ETF floor the old 78.80 stop failed. Price 81.51 is above SMA20 81.02 and SMA50 80.13, below SMA200 83.96.",
+          "source": "https://www.nasdaq.com/market-activity/etf/tlt/historical"
+        }
+      ],
+      "sources": [
+        "https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-26DEC-H25",
+        "https://api.elections.kalshi.com/trade-api/v2/markets/KXCPIYOY-26NOV-T3.6",
+        "https://fred.stlouisfed.org/series/T10Y2Y",
+        "https://fred.stlouisfed.org/series/DGS10",
+        "https://www.nasdaq.com/market-activity/etf/tlt/historical"
+      ],
+      "rank": 1,
+      "risk_reward": 2.35,
+      "last_price": 81.51,
+      "last_price_asof": "2026-11-30T21:00:00+00:00",
+      "price_source": "finnhub",
+      "requires_margin": false,
+      "risk_tier": "standard",
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.35,
+        "claimed_risk_reward": 2.35,
+        "breakeven_probability": 0.299,
+        "stated_win_probability": 0.38,
+        "expectancy_r": 0.273,
+        "claimed_edge": 0.081,
+        "stop_atr_multiple": 2.03,
+        "live_price": 81.51,
+        "live_price_asof": "2026-11-30T21:00:00+00:00",
+        "market_session": "pre",
+        "price_age_minutes": 895.1,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": 0.8374,
+        "checked_at_et": "2026-12-01T06:55:40-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.35:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 80.3 is -1.5% from live 81.51"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2026-12-09 is ahead of us"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "target is 4.78 ATR away, 15 session(s) to get there"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "stop is 2.03 ATR from entry \u2014 clears the 1.8 ATR floor for a swing etf but sits under the 2.25 ATR level where stop-outs have clustered"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "38% claimed vs 30% break-even at 2.35:1 \u2014 expectancy +0.27R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is pre; last price 2026-11-30T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "3% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 2 independent kinds: dated_catalyst, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "2 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "M",
+      "instrument": "Macy's Inc",
+      "note": "Best positioning read of the day and the geometry refuses it. Nov 30: +1.2% to 24.71 on 14.89M shares against 3.34M Friday \u2014 bought on 4.5x volume on the one day the whole consumer complex was marked down 3-8%. Above its SMA20 24.25, SMA50 23.60 and SMA200 21.98. Analysts 42.1% bullish and improving, four straight beats (+5.9%, +392%, +6.7%, and 0.09 against a -0.14 estimate in the December quarter a year ago). Not published because ATR14 is 1.0044 (4.06%/day): a 2.0 ATR stop is 22.55, and the 2.0 ratio floor then puts the target at 29.03, which is 9.2% ABOVE the 200-day high of 26.59. There is no valuation case for 29 and the target will not be written down to fit. Q3 earnings Dec 3 bmo.",
+      "trigger": "A close above the 26.59 200-day high after the Dec 3 print, which would make a 29 target a measured breakout rather than a wish."
+    },
+    {
+      "symbol": "CRM",
+      "instrument": "Salesforce Inc",
+      "note": "Rejected on a cause I cannot explain, not on geometry. Fell 214.83 to 180.62 in four sessions (Nov 16-20, -16%), bounced to 198.21, now 193.56 with ATR14 8.19 (4.23%), SMA20 206.24, SMA50 224.11. Four consecutive enormous beats \u2014 +78.4%, +23.2%, +23.9%, +12.8% \u2014 and the stock still fell 15% from its Nov 4 close: beats are not being paid for. The geometry would clear (entry 193.56, stop 176.50 at 2.08 ATR below the Nov 20 low of 179.92, target 229 at the pre-crash 226-227 shelf, R:R 2.08). Buying a crash I cannot explain the day before a print is not a thesis. Insider picture is one buyer at 239.33 now 19% underwater against 2 sells, revisions deteriorating. Reports Dec 2 amc.",
+      "trigger": "Identify the actual cause of the Nov 16-20 decline, then re-test the thesis after the Dec 2 print."
+    },
+    {
+      "symbol": "KFY",
+      "instrument": "Korn Ferry",
+      "note": "Geometry clears (stop 68.70, target 80.10 under the 87.51 high) on 72.59 with ATR14 2.58%, but the thesis is one macro datapoint \u2014 unemployment falling to 4.1% from 4.2% lifting executive search demand \u2014 plus a chart. No second confirmation could be found and there are 0 insider buys against 4 sells, which makes it a conviction 2 at best. Reports Dec 9.",
+      "trigger": "A second independent confirmation \u2014 insider buying, improving revisions, or a company data point on search demand."
+    },
+    {
+      "symbol": "XLE",
+      "instrument": "Energy Select Sector SPDR Fund",
+      "note": "A real thesis with no dated catalyst inside the horizon. 62.22, ATR14 1.3648 (2.19%), SMA200 59.91, -11.3% off the 70.151 high, and the geometry clears comfortably (stop 59.60 below the 200-day at 1.92 ATR, target 67.80, R:R 2.13). Rejected because the catalyst has already fired: OPEC+ met Nov 29, deferred the 2027 quota decision to the June 6 2027 ministerial with capacity deliberations concluding end-March 2027, and XLE's +0.9% on Nov 30 is the market pricing it. A weekly EIA inventory print is a recurring release, not a catalyst, and will not be dressed up as one.",
+      "trigger": "A dated OPEC+ or policy decision inside a swing horizon, or a move that makes the 200-day a tested entry rather than a drifting one."
+    },
+    {
+      "symbol": "AZO",
+      "instrument": "AutoZone Inc",
+      "note": "Red team cut this from rank 2. The thesis converts on one number \u2014 +3.3% domestic same-store sales out of the FY2026 10-K \u2014 and management guided the quarter that actually reports on Dec 8 to same-store sales 'relatively flat', carried by ticket rather than traffic. The idea's own key_risk says so. That makes the primary_document buying a third of its conviction-4 score a report on a fiscal year ended 2026-08-29, not evidence about the catalyst. AutoZone also missed this exact fiscal quarter a year ago by 5.5% (31.04 against 32.83). Second, the levels: the month's range is 3175-3404 and the 3266 entry is its midpoint, so the entry collects no support, while the 3620 target sits above the entire month's range and needs a breakout to a new high to pay. The thesis calls 3266 'the dislocation being bought'; it is a 3.9% markdown from the range top to the middle of the range. Third, +5.4 points of claimed edge over a 32.6% break-even and +0.17R expectancy is the thinnest claim in the book and inside the error bars of the win_probability guess itself. Insiders are 20 sales / $27.4M against one $493k purchase. And it cleared the AZO-plus-CASY cluster: two ideas on one driver, 'a US consumer retailer beats a December print', bought into what this report's own macro read calls the start of the crowded-defensive unwind.",
+      "trigger": "Republish nearer the 3175 range low with the stop under the SMA50, or after the Dec 8 print if the comp line beats the guided-flat bar. Not at mid-range on a target that needs a new high.",
+      "demoted_from_rank": 2,
+      "demotion_reason": "central thesis metric guided away for the quarter being reported; entry mid-range with a target above the range; thinnest edge in the book; weakest of the two-retailer cluster"
+    },
+    {
+      "symbol": "CASY",
+      "instrument": "Caseys General Stores Inc",
+      "note": "Red team cut this from rank 4. Two independent failures. First, it is a pre-earnings trade that cannot name its own earnings date: trackers split across Dec 7, Dec 8 and Dec 14, nothing is company-confirmed, datetime_et is null, and the action tells the reader to go find the date themselves. You cannot time or size a print that might be six days later than assumed and might land after the close on a day the reader did not plan to hold through. Without a dated catalyst this is not an event trade, it is buy-the-dip wearing an earnings costume. Second, the evidence does not support the direction it is claimed to. The thesis leads on Mastercard SpendingPulse \u2014 Black Friday spend +5.8% against store traffic -2.2% \u2014 calls Casey's 'the cleanest expression' of it, and reads falling traffic as a tailwind because spend per visit rises. That figure is retail-wide holiday spending; it is not about the convenience channel, and Casey's inside-store prepared-food margin is earned on visits, so for this company declining traffic is at best irrelevant and at worst the wrong side. The surviving support is a four-quarter beat streak and an improving sell-side trend, both screenable and priced. Against that: the heaviest one-sided insider selling of the 32 names screened today (28 sales, $29.87M, zero open-market purchases), price below a 747.93 200-day SMA so the long sits inside a downtrend, and four straight beats that have not stopped a 26% fall \u2014 which its own counter_argument concedes means the market is discounting something the revisions are not catching.",
+      "trigger": "Republish once investor.caseys.com confirms the release date and session, with an entry nearer the 665.45 50-day rather than 687, and only if the insider selling stops.",
+      "demoted_from_rank": 4,
+      "demotion_reason": "catalyst date unconfirmed across a one-week spread for a trade timed around it; lead evidence is retail-wide holiday spend that is not about the convenience channel; heaviest insider selling screened; long below the 200-day"
+    },
+    {
+      "symbol": "COO",
+      "instrument": "The Cooper Companies Inc",
+      "note": "Demoted by validation: bid/ask spread 16.40%; the round trip costs 130% of the target move \u2014 too wide to trade this thesis",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 1,
+      "demotion_reason": "bid/ask spread 16.40%; the round trip costs 130% of the target move \u2014 too wide to trade this thesis"
+    }
+  ],
+  "validation_summary": {
+    "checked": 2,
+    "passed": 0,
+    "warned": 1,
+    "failed": 1,
+    "enforced": true,
+    "demoted": 1
+  }
+}
