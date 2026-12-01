@@ -1,6 +1,6 @@
 # Odd-lot tender screener — 2026-12-01
 
-Run 2026-12-01 05:31 ET (premarket slot). 8 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
+Run 2026-12-01 18:32 ET (evening slot). 8 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
 
 **No Tier A opportunities today.** That is the ordinary result — an odd-lot tender with a 3%+ spread and a clean condition set is rare, and the thresholds below are not moved to produce one.
 
@@ -25,7 +25,7 @@ _None._
 | — | SC TO-I | 2026-11-19 | no ticker for CIK 0002031750 in the filing or the SEC company list — cannot price the trade |
 | — | SC TO-I | 2026-11-19 | no ticker for CIK 0001918712 in the filing or the SEC company list — cannot price the trade |
 | — | SC TO-I | 2026-11-13 | no 'fewer than 100 shares' odd-lot threshold in the document; odd lots mentioned but no acceptance-before-proration language |
-| MYPS | SC TO-I | 2026-11-12 | spread -15.69% below the 1.5% floor |
+| MYPS | SC TO-I | 2026-11-12 | spread -16.67% below the 1.5% floor |
 | XFLT | SC TO-I | 2026-09-18 | no 'fewer than 100 shares' odd-lot threshold in the document; odd lots mentioned but no acceptance-before-proration language; an exchange offer for other securities, not cash; no expiration date could be read from the document |
 | — | EX-99 | 2026-09-01 | odd lots mentioned but no acceptance-before-proration language; no cash consideration stated in the document; subject security is not common equity (unidentified security); no expiration date could be read from the document |
 
@@ -34,7 +34,7 @@ _None._
 A screener that finds nothing reads exactly like one that is broken. This is the difference.
 
 - **96** full-text queries over `2026-09-17..2026-12-01` returned **135** document hit(s) across **23** filing(s) (**46** exhibits kept as candidates)
-- searched as **4** date slice(s), **96** result page(s) read
+- searched as **4** date slice(s), **95** result page(s) read
 - **8** offers open, **34** archived
 
 | Turned away for | Count |
@@ -46,6 +46,10 @@ A screener that finds nothing reads exactly like one that is broken. This is the
 | not common equity | 1 |
 | an exchange offer, not cash | 1 |
 | spread too thin | 1 |
+
+> ⚠ **1 of 96 queries failed**, so this sweep is thinner than it looks. EFTS returns 500s; a failed slice is retried on the next run rather than losing the pass.
+
+> - `SC 13E4F/A "odd lots" 2026-10-12..2026-11-05: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lots%22&forms=SC+13E4F%2FA&dateRange=custom&startdt=2026-10-12&enddt=2026-11-05`
 
 ## Thresholds in force
 
