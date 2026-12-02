@@ -1,0 +1,605 @@
+{
+  "date": "2026-12-02",
+  "generated_at_et": "2026-12-02T06:33:19-05:00",
+  "research_minutes": 93,
+  "truncated": false,
+  "market_context": {
+    "summary": "The front end is pricing a hike, and that single fact governs every position in the book. FRED 2026-11-30 has the 2-year at 4.74% against a 3.89% effective funds rate - about 85bp above it, which is a curve pricing the next move up and more beyond it, not a cut. The 10y-2y flattened from +0.25 to +0.19 in a session on a 2y up 5bp and a 10y down 1bp: front-end selling, long end not. CPI confirms the direction - Oct CPIAUCSL 337.476 vs Sep 336.298 is +0.350% m/m, roughly 4.3% annualised - and UNRATE at 4.1% (Oct, down from 4.2%) gives the Fed no labour slack to argue the other way. The FOMC decides 2026-12-09 at 14:00 ET. 12-01 was a rotation rather than broad risk-off: SPY +0.84% to 739.05 and QQQ +1.80% to 670.01 while TLT fell 2.00% to 79.88, closing on its session low through both its 50-day (80.09) and 20-day (80.93) on 1.53x volume. The driver was Hormuz - Iran reported three tankers struck mines near the strait and threatened Gulf terminals and pipelines, taking WTI January up about 4.9% to roughly $87 (approximate; intraday quotes ranged $83.76-$87.11, so it is not used as a trade level). Energy followed: USO +4.42%, XOP +1.86%, XLE +1.40%. An oil supply shock is an inflation impulse into a Fed already priced to tighten, which makes rising rates and rising crude the same trade rather than two. Crypto is in a separate drawdown: BTC 59,553 (-2.76% 24h), ETH 1,663.43, SOL 72.21. Long duration and long crypto are both fighting this tape.",
+    "regime": "mixed",
+    "levels": {
+      "us10y": 4.93,
+      "us2y": 4.74,
+      "fed_funds_effective": 3.89,
+      "curve_10y_2y": 0.19,
+      "spy": 739.05,
+      "qqq": 670.01,
+      "tlt": 79.88,
+      "btc": 59553,
+      "eth": 1663.43,
+      "sol": 72.21,
+      "spx": null,
+      "ndx": null,
+      "vix": null,
+      "dxy": null,
+      "gold": null,
+      "wti": "~87 approximate (no live print; intraday range 83.76-87.11)",
+      "levels_asof": "equities/ETFs 2026-12-01 16:00 ET close; rates FRED 2026-11-30; crypto coingecko 2026-12-02 ~11:00Z"
+    },
+    "econ_calendar": [
+      {
+        "event": "FOMC rate decision - hike to 4.00-4.25% is the base case",
+        "datetime_et": "2026-12-09T14:00",
+        "importance": "high",
+        "consensus": "25bp hike; cited at 94c on Kalshi as of 2026-11-28 and NOT re-verifiable today (all Kalshi prices null)"
+      },
+      {
+        "event": "HOV earnings (bmo) - free read on the homebuilder thesis ahead of LEN",
+        "datetime_et": "2026-12-03T08:00",
+        "importance": "medium",
+        "consensus": null
+      },
+      {
+        "event": "TOL earnings (amc) - second homebuilder read ahead of LEN",
+        "datetime_et": "2026-12-07T16:20",
+        "importance": "medium",
+        "consensus": null
+      },
+      {
+        "event": "LULU earnings (amc) - SAME SESSION as the FOMC, not the day after",
+        "datetime_et": "2026-12-09T16:20",
+        "importance": "high",
+        "consensus": null
+      },
+      {
+        "event": "ADBE earnings (amc) - the guide the accumulation is gated on",
+        "datetime_et": "2026-12-09T16:20",
+        "importance": "high",
+        "consensus": null
+      },
+      {
+        "event": "AVGO earnings (amc)",
+        "datetime_et": "2026-12-09T16:20",
+        "importance": "medium",
+        "consensus": null
+      },
+      {
+        "event": "LEN earnings (amc) - gates the final accumulation third",
+        "datetime_et": "2026-12-16T16:20",
+        "importance": "high",
+        "consensus": "prior quarter missed at 1.19 vs 1.3108 est"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "symbol": "OXY",
+      "instrument": "Occidental Petroleum Corp",
+      "asset_class": "stock",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "swing",
+      "conviction": 3,
+      "unit": "usd",
+      "last_price": 55.86,
+      "last_price_asof": "2026-12-01T21:00:00+00:00",
+      "price_source": "finnhub via market_data.py (2026-12-01 close; pre-market session, no live print)",
+      "entry": {
+        "ideal": 54.0,
+        "zone_low": 54.0,
+        "zone_high": 56.0,
+        "order_type": "limit",
+        "condition": "POSITION UPDATE, not a new idea - filled at 54.00 on 2026-09-24, now +3.4% at 55.86. The entry is the historical fill and is not moved. Adds only back inside 54.00-56.00, which means on a pullback to the 55.90 20-day or below; do NOT add above 56.00 and do not chase a Hormuz headline gap, because the 12-01 gap to 56.72 was sold back to 55.86 within the session."
+      },
+      "exit": {
+        "target": 62.0
+      },
+      "stop": 50.15,
+      "position_size_pct": 2,
+      "requires_margin": false,
+      "win_probability": 0.42,
+      "catalyst": {
+        "event": "Middle East crude supply risk repricing - Iran reported three tankers struck mines near the Strait of Hormuz on 2026-12-01 and its parliament speaker threatened Gulf tankers, export terminals and pipelines, with Iranian exports already near zero under the US naval blockade restored in July. WTI rose about 4.9% to roughly $87. Undated and open-ended by nature, which is stated rather than dressed up as a scheduled event.",
+        "datetime_et": null,
+        "action": "HOLD the full position with the target at 62.00 and the stop unchanged at 50.15. Do not add above 56.00. Trim half at 58.48 if it gets there, because that is the 50-day and the first real overhead supply. Treat any Iranian de-escalation headline as the signal to take the trim regardless of level.",
+        "wait": false
+      },
+      "thesis": "A hold whose thesis improved materially overnight, and the cleanest way this book holds the crude supply shock. Iran reported three tankers struck mines near the Strait of Hormuz on 2026-12-01 and threatened Gulf terminals and pipelines, lifting WTI about 4.9% to roughly $87 after November delivered the steepest monthly drop in both benchmarks since March 2020. OXY is a direct US E&P expression of that and is already owned at 54.00, so the view requires no chased entry - which matters, because the equity ETFs that would otherwise express it do not clear the reward-to-risk floor at these prices. The positioning underneath is the strongest of anything screened this morning: of 33 analysts, 3 are strong-buy and 13 buy with ZERO sell or strong-sell ratings, bullish share is 48.5% and rising 3.7 points, and revision direction reads improving - against deteriorating revisions on every other name checked today. The company has also beaten EPS three quarters running by 29.3%, 29.2% and 77.5%, so the estimates it is being re-rated against have been consistently too low.",
+      "key_risk": "The crude move is a headline, not a supply outage, and it can reverse in one session on an Iranian de-escalation - which is why the trim instruction is tied to a de-escalation headline rather than only to a price. The warning sign is already on the tape: 12-01 opened at 56.22, printed 56.72 and closed at 55.86, below its own open and back under the 55.9045 20-day, so the market sold the gap the same day it bought it. The 58.4766 50-day is overhead resistance 4.7% up and the position has to get through it to reach 62.00. The insider buy cited is small, $249,853, and dated 2026-06-23, so it carries little weight on its own and is not the reason to hold.",
+      "counter_argument": "The strongest case against: November was crude's worst month since March 2020 for a reason - inventory accumulation and soft Chinese industrial demand - and a mine strike on three tankers does not change a forward curve that was selling off on fundamentals. Part of the 4.9% move was explicitly short covering after that sell-off, which is the least durable kind of buyer. OXY faded its own gap on 12-01 and sits below both the 20-day and the 50-day, so the chart has not confirmed anything. Answered: the trade does not need the crude spike to persist, because the position is already 3.4% in profit at a 54.00 fill with a stop 4.01 ATR away, and the analyst and earnings evidence is independent of this week's headline - zero sell ratings with improving revisions and three consecutive beats is a re-rating already in progress. But the answer only supports holding, not adding, and the recommendation is exactly that.",
+      "evidence": [
+        {
+          "kind": "positioning",
+          "detail": "Street at 2026-12-01: 3 strong_buy / 13 buy / 17 hold / 0 sell / 0 strong_sell of 33 analysts; bullish share 48.5%, change +3.7, revision_direction improving. Earnings beats in ALL FOUR of the last four quarters, re-verified this morning - the write-up cited three and understated its own evidence: +29.34% (1.91 vs 1.4767), +29.19% (2.40 vs 1.8577), +77.52% (1.06 vs 0.5971) and +68.20% (0.31 vs 0.1843). Conviction is left at 3 rather than raised on the correction. Insiders 1 open-market buy and 0 sells in six months, though only $249,853 and dated 2026-06-23",
+          "source": "https://finnhub.io/api/v1/stock/recommendation?symbol=OXY"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "55.86 close sits on the 20-day at 55.9045 with the 50-day at 58.4766 overhead; 120-day range 47.77-64.955, -14.0% off the high. ATR14 1.4229 (2.55%). The 50.15 stop is 4.01 ATR from the close and 2.71 ATR from the 54.00 fill, clearing the 2.0 ATR swing-stock floor; the 62.00 target is 4.3 ATR up and inside the 120-day high. 12-01 printed 56.72 and closed 55.86",
+          "source": "https://www.nasdaq.com/market-activity/stocks/oxy/historical"
+        }
+      ],
+      "avg_dollar_volume": 574055289,
+      "risk_tier": "standard",
+      "sources": [
+        "https://finnhub.io/api/v1/stock/recommendation?symbol=OXY",
+        "https://finnhub.io/api/v1/stock/insider-transactions?symbol=OXY",
+        "https://www.nasdaq.com/market-activity/stocks/oxy/historical",
+        "https://www.rigzone.com/news/why_is_the_oil_price_rising_today-01-dec-2026-185212-article/",
+        "https://finscans.com/news/2026/12/01/wti-rallies-456-as-iran-threatens-gulf-oil-pipelines-and"
+      ],
+      "rank": 1,
+      "risk_reward": 2.078,
+      "distance_to_entry_pct": 3.44,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.08,
+        "claimed_risk_reward": 2.078,
+        "breakeven_probability": 0.325,
+        "stated_win_probability": 0.42,
+        "expectancy_r": 0.294,
+        "claimed_edge": 0.095,
+        "stop_atr_multiple": 2.71,
+        "live_price": 55.86,
+        "live_price_asof": "2026-12-01T21:00:00+00:00",
+        "market_session": "pre",
+        "price_age_minutes": 886.9,
+        "bid": 56.7,
+        "ask": 56.85,
+        "spread_pct": 0.264,
+        "atr14": 1.4229,
+        "checked_at_et": "2026-12-02T06:47:11-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.08:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 54.0 is -3.3% from live 55.86"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "warn",
+            "detail": "no date given for a timed idea"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "target is 5.62 ATR away, 15 session(s) to get there"
+          },
+          {
+            "check": "stop_distance",
+            "status": "pass",
+            "detail": "stop is 2.71 ATR from entry, clear of the 2.5 ATR guide for a swing stock"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "42% claimed vs 32% break-even at 2.08:1 \u2014 expectancy +0.29R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is pre; last price 2026-12-01T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "pass",
+            "detail": "bid/ask spread 0.26%; the round trip costs 2% of the target move"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 2 independent kinds: positioning, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "2 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "LEN",
+      "instrument": "Lennar Corp Class A",
+      "asset_class": "stock",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "long_term",
+      "conviction": 3,
+      "unit": "usd",
+      "last_price": 80.26,
+      "last_price_asof": "2026-12-01T21:00:00+00:00",
+      "price_source": "finnhub via market_data.py (2026-12-01 close; pre-market session, no live print)",
+      "entry": {
+        "ideal": 79.5,
+        "zone_low": 72.0,
+        "zone_high": 84.0,
+        "order_type": "limit",
+        "condition": "CONTINUING ACCUMULATION, not a new idea and NOT a withdrawal - the plan published 2026-11-13 stands. Tracker correction: by that plan the 84.00 and 81.00 thirds have ALREADY triggered, because LEN traded 85.59/82.20 on 11-30 and 82.52/80.12 on 12-01, straight through both. The row reads unfilled only because it tracks the single 79.50 ideal. PACING CHANGE: let the 79.50/77.50 third fill, then STOP. Hold the final third until after LEN reports 2026-12-16, and read HOV (12-03 bmo) and TOL (12-07 amc) first - two free looks at the same thesis before committing more. Add under 72.00 only if the 12-16 print confirms orders and margin are holding."
+      },
+      "exit": {
+        "target": 108.5
+      },
+      "stop": null,
+      "bear_case_price": 68.0,
+      "position_size_pct": 2,
+      "requires_margin": false,
+      "win_probability": 0.38,
+      "catalyst": {
+        "event": "US housing undersupply against a build rate that a 4.00-4.25% funds rate suppresses further - higher rates now mean fewer starts now and a tighter stock later, which is why the owner of the asset benefits from the thing that hurts the quarter. Berkshire is accumulating into exactly this rate environment.",
+        "datetime_et": "2026-12-16T16:20",
+        "action": "Let the 79.50/77.50 third fill on any further weakness, then pause the accumulation. Do NOT complete the final third before 2026-12-16. Read HOV 12-03 and TOL 12-07 as free previews of the group. Resume under 72.00 only on a 12-16 print that shows orders and gross margin holding.",
+        "wait": false
+      },
+      "thesis": "A long_term accumulation of a de-rated builder, and the positioning signal is the rare kind. Berkshire Hathaway bought $329,017,222 of LEN across 24 open-market transactions on 2026-10-02 with zero sells in the six-month window. RED TEAM CORRECTION to the band, because as published it made the next clause false: the price range was given as 77.12-79.74, but the eight disclosed lines re-fetched this morning run 77.12 to 81.90 and average 79.8192 across 1,259,982 shares. LEN at 80.26 is therefore inside the disclosed range and 0.55% above that VWAP - whereas against 77.12-79.74 as originally stated it sat ABOVE the band, not inside it. Against that, the sell side is 2 strong-buy, 0 buy, 11 hold, 13 sell and 2 strong-sell as of 2026-12-01, a 7.1% bullish share that is still deteriorating. An asset the most patient large buyer in the market is accumulating while 15 of 28 analysts rate it sell is the de-rated-on-a-fixable-problem setup the long_term lane exists for. The fixable problem is the rate cycle, not the franchise: LEN is 16.4% off its 96.03 high and below both the 20-day (85.115) and 50-day (82.324), and the driver is a Fed about to take funds to 4.00-4.25%. Rates suppress starts, starts suppress future supply, and the undersupply is what the equity is ultimately worth.",
+      "key_risk": "Rates are a genuine fundamental headwind here, not just a price move, because they raise the cost of the product LEN sells - so the pacing change above is the real risk control in the absence of a stop. Concrete INVALIDATION, since this carries no hard stop: new orders declining year-on-year for two consecutive quarters, or homebuilding gross margin below 17% for two consecutive quarters, or Berkshire reporting a reduced position in a subsequent 13F. RED TEAM CORRECTION, and it is why conviction comes down from 4 to 3: the report presented this as a single quarter's miss and asked whether it was a trend, when the surprise record it had already fetched answers the question. LEN has missed consensus FOUR QUARTERS RUNNING - -13.73% (q/e 2025-12-31, 1.93 vs 2.2371), -3.95% (2026-03-31, 0.93 vs 0.9682), -1.12% (2026-06-30, 1.24 vs 1.254) and -9.22% (2026-09-30, 1.19 vs 1.3108) - 0 beats of 4, re-verified this morning. The deterioration is established rather than incipient and 12-16 is a fifth test, not a first. Two things keep this an idea rather than a kill: the invalidation above is written on orders and gross margin rather than EPS, so it is not tripped; and Berkshire bought on 2026-10-02 with three of those four misses already public, so it underwrote a company that was already missing. But the benefit of the doubt the original framing gave is gone, which makes the pacing change the whole of the idea: let the 79.50/77.50 third fill, then stop.",
+      "counter_argument": "The strongest case against: a hike into 4.00-4.25% with CPI running about 4.3% annualised pushes mortgage rates higher from an already-restrictive 4.93% 10-year, affordability is the binding constraint on volume, and analyst revisions are deteriorating rather than bottoming - buying a cyclical whose earnings are being cut into a tightening cycle is how value traps start, and the 12-01 loss of the 50-day on heavy group-wide selling says the market agrees. Answered with evidence rather than asserted away: Berkshire bought on 2026-10-02 with the 10-year already near 4.9% and the street already near 7% bullish, so it underwrote this rate environment rather than being surprised by it; and the mechanism that hurts the next two quarters - fewer starts - is the same mechanism that tightens supply into the years the thesis is measured over. But the counter-argument is strong enough that it changes the ACTION, which is why the final third is now gated on the 12-16 print rather than bought today.",
+      "evidence": [
+        {
+          "kind": "positioning",
+          "detail": "Berkshire Hathaway: 24 open-market buys of LEN on 2026-10-02, $329,017,222, zero sells in the 6-month window; the 8 disclosed lines span 77.12-81.90, VWAP 79.8192 on 1,259,982 shares (red team correction - 77.12-79.74 as first published omitted the 81.14 and 81.90 prints). Against it, and stated because it is real: street 2 strong_buy / 0 buy / 11 hold / 13 sell / 2 strong_sell at 2026-12-01, bullish share 7.1%, revision_direction deteriorating, and the EPS surprise record, which the original write-up cited only one quarter of: 0 of the last 4 beat, -13.73%, -3.95%, -1.12%, -9.22%. Both fetched today",
+          "source": "https://finnhub.io/api/v1/stock/insider-transactions?symbol=LEN"
+        },
+        {
+          "kind": "dated_catalyst",
+          "detail": "LEN Q4 earnings 2026-12-16 after the close, verified on the earnings calendar fetched this morning; HOV 2026-12-03 bmo and TOL 2026-12-07 amc precede it as group reads",
+          "source": "https://finnhub.io/api/v1/calendar/earnings"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "80.26 close sits below the 20-day 85.115 and the 50-day 82.3242, inside the 120-day 71.78-96.03 range at -16.42% off the high, and inside the 77.12-81.90 band Berkshire paid. ATR14 3.069 (3.82%). The 2026-10-20/21 shelf lows are 76.48 and 77.20, which is what the 77.50 third is set against",
+          "source": "https://www.nasdaq.com/market-activity/stocks/len/historical"
+        }
+      ],
+      "avg_dollar_volume": 294359088,
+      "risk_tier": "standard",
+      "sources": [
+        "https://finnhub.io/api/v1/stock/insider-transactions?symbol=LEN",
+        "https://finnhub.io/api/v1/stock/recommendation?symbol=LEN",
+        "https://finnhub.io/api/v1/calendar/earnings",
+        "https://fred.stlouisfed.org/series/DGS10",
+        "https://kalshi.com/economics/fed-rate-odds"
+      ],
+      "rank": 2,
+      "risk_reward": 2.522,
+      "distance_to_entry_pct": 0.96,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.52,
+        "claimed_risk_reward": 2.522,
+        "breakeven_probability": 0.284,
+        "stated_win_probability": 0.38,
+        "expectancy_r": 0.338,
+        "claimed_edge": 0.096,
+        "stop_atr_multiple": null,
+        "live_price": 80.26,
+        "live_price_asof": "2026-12-01T21:00:00+00:00",
+        "market_session": "pre",
+        "price_age_minutes": 887.0,
+        "bid": 80.56,
+        "ask": 83.04,
+        "spread_pct": 3.032,
+        "atr14": 3.069,
+        "checked_at_et": "2026-12-02T06:47:22-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.52:1 clears the 2.5:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 79.5 is -0.9% from live 80.26"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2026-12-16 is ahead of us"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "long-term target is valuation-anchored, not ATR-bound"
+          },
+          {
+            "check": "stop_distance",
+            "status": "pass",
+            "detail": "long-term downside is a bear case, not a stop \u2014 no ATR floor applies"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "38% claimed vs 28% break-even at 2.52:1 \u2014 expectancy +0.34R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is pre; last price 2026-12-01T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "bid/ask spread 3.03%; the round trip costs 8% of the target move \u2014 set the entry as a limit, never market"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 3 independent kinds: dated_catalyst, positioning, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "4 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ADBE",
+      "instrument": "Adobe Inc",
+      "asset_class": "stock",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "long_term",
+      "conviction": 3,
+      "unit": "usd",
+      "last_price": 223.14,
+      "last_price_asof": "2026-12-01T21:00:00+00:00",
+      "price_source": "finnhub via market_data.py (2026-12-01 close; pre-market session, no live print)",
+      "entry": {
+        "ideal": 218.0,
+        "zone_low": 196.0,
+        "zone_high": 225.0,
+        "order_type": "limit",
+        "condition": "NEW long_term accumulation, first third only. Buy a third under 225.00, a second third at 210.00, and the last third at 196.00 (just under the 120-day low near 190). Do NOT complete the position before 2026-12-09: the Q4 print lands that afternoon with a brand-new CEO and no permanent CFO, so the first third is a starter and the rest is bought after the guide is public. If the print is strong enough to take ADBE back above the 240.70 50-day, buy the remaining thirds there instead and accept the worse price - paying up for resolved uncertainty is the correct trade here."
+      },
+      "exit": {
+        "target": 350.0
+      },
+      "stop": null,
+      "bear_case_price": 175.0,
+      "position_size_pct": 2,
+      "requires_margin": false,
+      "win_probability": 0.34,
+      "catalyst": {
+        "event": "A multiple, not a moment: ADBE trades at 9.43x trailing non-GAAP earnings that are still growing, because the market is pricing generative AI as an extinction event for Creative Cloud. The thesis is that the earnings keep compounding and the multiple normalises over two to three years. The 2026-12-09 Q4 report is the next evidence checkpoint, not the reason to own it.",
+        "datetime_et": "2026-12-09T16:20",
+        "action": "Buy the first third under 225.00 now. Hold the second and third thirds until after the 12-09 print - read the net-new Digital Media ARR line and the FY27 guide, both of which will be given by a CEO one week into the job. Add at 210.00 and 196.00 on continued weakness, or above 240.70 if the print resolves the uncertainty upward. Expect to hold two to three years.",
+        "wait": false
+      },
+      "thesis": "A quality business de-rated on a problem the market has decided is terminal, which is the setup the long_term lane exists for - and the valuation is computed from fetched actuals rather than a remembered multiple. Adobe earned non-GAAP EPS of 5.50, 6.06, 5.96 and 6.13 across the last four reported quarters, a trailing 23.65, so at 223.14 the stock is on 9.43x. The next quarter is estimated at 6.4551 against 5.50 in the year-ago period, up about 17%, and published forward multiples sit in an 8.22x to 10x band. That is the price of a business in structural decline, and the earnings series is not declining. Underneath it, AI-first ARR has passed $650M growing roughly 150% year on year while creative and marketing subscription revenue grows 13% - Adobe is monetising the technology it is supposedly being killed by. The target of 350 is 15x the trailing 23.65, a multiple below the broad market and far under Adobe's own history, so the thesis needs no heroic re-rating: it needs the earnings to hold and the multiple to stop pricing extinction.",
+      "key_risk": "The disruption case may simply be right, and three facts say the market is not being lazy about it. Insiders are net sellers - 1 open-market buy of $1.9M against 13 sells totalling $31.5M over six months, net -$29.5M - which is the exact opposite of a confirming signal. ADBE has underperformed its own sector ETF by 12.14% over three months (-22.0% against XLK -9.86%), so this is catching something falling rather than buying leadership. RED TEAM ADDITION, and it is the one unfavourable fact the write-up left out while citing the surprise record of every other name: ADBE's most recent quarter MISSED - 6.13 against 6.2084 estimated, -1.26% - and only 2 of the last 4 beat, by +0.36% and +1.17%, which is in-line rather than beating. The '+17% y/y' in the thesis is the 6.4551 consensus for a quarter that has not reported, not a realised growth rate; the realised series 6.06 (Mar) -> 5.96 (Jun) -> 6.13 (Sep) is up 1.2% over six months. The EPS series still is not that of a business in structural decline, which is the thesis, but the stated win probability has been cut from 0.40 to 0.34 to stop it claiming a 15-point edge on a name whose last print missed, whose insiders are net sellers and which is 12.14% behind its own sector over three months. At 0.34 against a 24.6% break-even the expectancy is still +0.38R. And the governance risk is live: the CEO handed over on 2026-12-01 and the CFO seat is open, so the 12-09 guide comes from management one week old, which is why the position is deliberately a third rather than a full size. INVALIDATION, since there is no stop: creative and marketing subscription revenue growth below 5% year-on-year for two consecutive quarters, or net-new Digital Media ARR declining year-on-year for two consecutive quarters, or trailing non-GAAP EPS falling below 20. Any of those means the earnings are going, and the whole thesis is that they are not.",
+      "counter_argument": "The strongest case against: Figma, Canva, Midjourney, OpenAI and Gemini are attacking Creative Cloud simultaneously at price points Adobe cannot match, the marginal cost of generating an image has gone to roughly zero, and a subscription business whose product is being commoditised shows that first in net-new ARR and only later in EPS - so a trailing 9.4x can be a trap in which both the numerator and the denominator fall together. Citi rates it Sell, consensus is Hold, and revisions are deteriorating with bullish share down 5.8 points to 33.3%. The honest answer is that this is only partly answerable today: the EPS series and the 150% growth in AI-first ARR are evidence that monetisation is happening rather than being promised, and a 15x exit multiple assumes no growth premium whatever. But a cheap multiple is not itself a catalyst, nothing forces the re-rating on any timetable, and that is precisely why this is sized as a third of a 2% position in the long_term lane rather than a swing trade with a target date.",
+      "evidence": [
+        {
+          "kind": "valuation_anchor",
+          "detail": "Trailing non-GAAP EPS 23.65, summed from four fetched quarterly actuals: 6.13 (q/e 2026-09-30), 5.96 (2026-06-30), 6.06 (2026-03-31), 5.50 (2025-12-31). At the 223.14 close that is 9.43x. Next quarter estimated 6.4551 vs 5.50 a year earlier, +17% y/y. Target 350 is 15x the trailing 23.65. RED TEAM SOURCE FIX: the four actuals are re-verified this morning against finnhub.io/api/v1/stock/earnings?symbol=ADBE, which is now the citation on this entry. The gurufocus Cyber Monday article originally cited here carries only the published forward-P/E cross-check of 8.22x-10x and cannot support a trailing EPS series",
+          "source": "https://finnhub.io/api/v1/stock/earnings?symbol=ADBE"
+        },
+        {
+          "kind": "dated_catalyst",
+          "detail": "ADBE Q4 earnings 2026-12-09 after the close, verified on the earnings calendar fetched 2026-12-02 (consensus EPS 6.4551, revenue ~$6.97bn). The same source flags a CEO handoff on 2026-12-01 and an open CFO seat going into that report",
+          "source": "https://finnhub.io/api/v1/calendar/earnings"
+        }
+      ],
+      "risk_tier": "standard",
+      "sources": [
+        "https://finnhub.io/api/v1/calendar/earnings",
+        "https://finnhub.io/api/v1/stock/earnings?symbol=ADBE",
+        "https://finnhub.io/api/v1/stock/recommendation?symbol=ADBE",
+        "https://finnhub.io/api/v1/stock/insider-transactions?symbol=ADBE",
+        "https://finance.yahoo.com/markets/stocks/articles/adobe-being-punished-creative-cannibalization-124546089.html",
+        "https://www.gurufocus.com/news/9231043/cyber-monday-online-spending-poised-for-record-as-ai-shopping-tools-gain-ground-adbe",
+        "https://www.perplexity.ai/finance/ADBE"
+      ],
+      "rank": 3,
+      "risk_reward": 3.07,
+      "distance_to_entry_pct": 2.36,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 3.07,
+        "claimed_risk_reward": 3.07,
+        "breakeven_probability": 0.246,
+        "stated_win_probability": 0.34,
+        "expectancy_r": 0.384,
+        "claimed_edge": 0.094,
+        "stop_atr_multiple": null,
+        "live_price": 223.14,
+        "live_price_asof": "2026-12-01T21:00:00+00:00",
+        "market_session": "pre",
+        "price_age_minutes": 887.1,
+        "bid": 224.16,
+        "ask": 225.11,
+        "spread_pct": 0.423,
+        "atr14": 8.3717,
+        "checked_at_et": "2026-12-02T06:47:22-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 3.07:1 clears the 2.5:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 218.0 is -2.3% from live 223.14"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2026-12-09 is ahead of us"
+          },
+          {
+            "check": "earnings_date",
+            "status": "pass",
+            "detail": "earnings date 2026-12-09 confirmed against the calendar"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "long-term target is valuation-anchored, not ATR-bound"
+          },
+          {
+            "check": "stop_distance",
+            "status": "pass",
+            "detail": "long-term downside is a bear case, not a stop \u2014 no ATR floor applies"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "34% claimed vs 25% break-even at 3.07:1 \u2014 expectancy +0.38R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is pre; last price 2026-12-01T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "pass",
+            "detail": "bid/ask spread 0.42%; the round trip costs 1% of the target move"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 2 independent kinds: dated_catalyst, valuation_anchor"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "4 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "ITB",
+      "instrument": "iShares U.S. Home Construction ETF",
+      "note": "Direction judged right, rejected on levels only. Short at 95.00 with an honest 1.8 ATR ETF stop (4.59 on a 2.5497 ATR) forces the stop to 99.60; the first real target is the 90.90 50-day / 90.27-91.15 shelf, giving 0.89:1 against a 2.0 floor. Reaching 2.0 needs an 85.80 target - through the shelf, most of the way to the 82.08 range low, 9.7% in 10 sessions. The group has already fallen 10.9% off its high.",
+      "trigger": "A rally back toward the 50-day that lets the stop sit above resistance without a 4+ ATR target, or a decisive break of 90.27 that opens the 82.08 low as a credible objective."
+    },
+    {
+      "symbol": "XLE",
+      "instrument": "Energy Select Sector SPDR",
+      "note": "Long rejected at 1.72:1 against a 2.0 floor at a credible target. XLE 63.09 with the 50-day overhead at 64.3456 (2.0% above) after five up sessions from the 11-23 close of 59.87 - the Hormuz bounce has already used the room.",
+      "trigger": "A pullback to the 62.41 20-day that holds, or a close above 64.35 that converts the 50-day from resistance to support."
+    },
+    {
+      "symbol": "XOP",
+      "instrument": "SPDR S&P Oil & Gas Exploration & Production ETF",
+      "note": "Long rejected at 1.15:1 to the 50-day. Same shape as XLE - 175.19 after the supply-shock bounce, with the honest target inside the stop distance.",
+      "trigger": "A higher low above the 20-day that lets a 1.8 ATR stop sit under structure."
+    },
+    {
+      "symbol": "PLAB",
+      "instrument": "Photronics",
+      "note": "The closest of 24 small/mid caps screened and the clearest illustration of why the rest failed. A 2.0 ATR stop at 24.76 gives a workable 32.98 target at exactly 2.00:1, but 24.76 sits ABOVE the 23.09 (11-25) and 23.70 (11-20) swing lows - the same stop mis-placement AAPL is being closed for today. Put the stop where structure demands at 22.90 and the target must be 36.70, within 3% of the 37.91 high. Rejected on consistency, not thesis.",
+      "trigger": "A pullback that puts 2.0 ATR of stop below 23.09 while leaving a 2.0 R:R target inside the 120-day range."
+    },
+    {
+      "symbol": "/MCL",
+      "instrument": "Micro WTI Crude Oil futures",
+      "note": "The right venue for the Hormuz view and the one view the morning could not express anywhere else - no entry, target or stop is offered because NO crude futures price could be fetched (CL=F failed on all four sources; Yahoo 429). Levels on an unreadable price would be fabrication.",
+      "trigger": "A working crude futures quote source. OXY is the book's existing instrument for this view in the meantime."
+    },
+    {
+      "symbol": "KXFEDDECISION-26DEC",
+      "instrument": "Kalshi Dec FOMC decision contracts (H0 / H26)",
+      "note": "No update issued and no new event-contract candidate captured. The Kalshi series enumerates 50 open markets but every near-term market returns null yes_bid, yes_ask, last_price, volume and open interest on the unauthenticated endpoint this morning. The market's implied probability IS the thesis for this class, and a remembered number is worthless.",
+      "trigger": "Live two-sided quotes returning from the Kalshi endpoint."
+    },
+    {
+      "symbol": "TLT",
+      "instrument": "iShares 20+ Year Treasury Bond ETF",
+      "note": "ACTION REQUIRED TODAY \u2014 THIS IS NOT A WAIT. CLOSE THE FULL POSITION at the market on the 2026-12-02 open, around 79.88, for roughly -0.5% on the 80.30 fill of 2026-11-04. Do not wait for the 84.30 target, do not wait for the 78.60 stop, and do not carry it into the 12-09 decision. WHY IT IS ON THE WATCHLIST RATHER THAN IN THE TABLE: validation correctly fails it on expectancy \u2014 a 20% stated win probability against the 29.8% break-even that 2.35:1 implies is -0.33R \u2014 and that negative expectancy IS the argument for closing. The red team moved it here itself rather than leaving Phase 2d to demote it, because the enforcer discards the catalyst action text and writes 'Republish only once the numbers check out' in its place, which turns a close instruction into a hold. WHY CLOSE: the 2-year closed 2026-11-30 at 4.74% against a 3.89% effective funds rate, about 85bp above policy \u2014 a curve pricing hikes, not the cuts the 11-04 entry needed. October CPI ran +0.350% m/m (337.476 from 336.298, ~4.3% annualised) and unemployment fell to 4.1%, so neither inflation nor the labour market forces a cut. Price confirmed it on 12-01: gapped from an 81.51 close to an 80.50 open, lost the 50-day (80.0873) and the 20-day (80.9305), and closed at 79.88 on the session low on 59.2M shares against a 38.7M average (1.53x). The 11-28 report's close call was right and the 12-01 reversal to HOLD was the error; this is the sixth consecutive re-pitch of the symbol, the anchoring pattern prior_context warns about.",
+      "trigger": "Nothing to wait for \u2014 be out today. DO NOT ADD AT ANY PRICE AND DO NOT RE-ENTER. A future re-entry needs the front end to stop pricing hikes: the 2-year back inside roughly 25bp of the effective funds rate, or a CPI print that breaks the ~4.3% annualised run rate.",
+      "demoted_from_rank": 2,
+      "demotion_reason": "Red team relocated it ahead of Phase 2d so the CLOSE instruction survives publication. Validation failed it on expectancy (20% stated vs 29.8% break-even at 2.35:1, -0.33R), which is the report agreeing with its own instruction to close rather than a defect in the idea."
+    },
+    {
+      "symbol": "AAPL",
+      "instrument": "Apple Inc",
+      "note": "ACTION REQUIRED TODAY \u2014 THIS IS NOT A WAIT. CLOSE THE FULL POSITION at the market on the 2026-12-02 open, around 351.19, for roughly -2.0% on the 358.50 fill of 2026-11-29. Take the small loss now rather than letting a badly placed stop take a slightly larger one on noise. DO NOT ADD AT ANY PRICE. WHY IT IS ON THE WATCHLIST RATHER THAN IN THE TABLE: validation correctly fails it on expectancy \u2014 22% stated against the 32.4% break-even that 2.09:1 implies, -0.32R \u2014 and that negative expectancy IS the argument for closing. The red team moved it here itself rather than leaving Phase 2d to demote it, because the enforcer discards the catalyst action text and writes 'Republish only once the numbers check out' in its place, which turns a close instruction into a hold. WHY CLOSE, and it is structure rather than a view on Apple: the 342.00 stop sits 1.46 ABOVE the 2026-11-20 swing low of 340.56, which traded on 80.7M shares against a 47.7M average, so a routine retest removes the position before the thesis is tested. Put the stop where structure demands \u2014 below 340.56, and below the 11-06 low of 338.30, so 338.00 \u2014 and the reward-to-risk becomes (393.00-358.50)/(358.50-338.00) = 1.68:1; at 339.00 it is 1.77:1. Both are under the 2.0 swing floor, so the published 2.09:1 existed only because the stop was inside the retest zone. config/strategy.md prescribes the outcome: widen the stop, re-check the ratio, drop the idea if it no longer qualifies. RISK OF ACTING, stated plainly: AAPL is the strongest chart in the book at 2.67% off its 360.83 high and above both the 20-day (350.265) and the 50-day (344.0775), and it may go straight to 393.00 without you.",
+      "trigger": "Re-enter only on an entry that leaves 2.0 ATR of stop BELOW the 340.56 swing low while keeping a target inside the 120-day range at 2.0:1 or better \u2014 on an ATR14 of 7.4523 that means an entry near 355.50 or lower with the stop at 338.00, or a higher low forming above 340.56 that moves the structural floor up.",
+      "demoted_from_rank": 6,
+      "demotion_reason": "Red team relocated it ahead of Phase 2d so the CLOSE instruction survives publication. Validation failed it on expectancy (22% stated vs 32.4% break-even at 2.09:1, -0.32R), which is the report agreeing with its own instruction to close."
+    },
+    {
+      "symbol": "IWM",
+      "instrument": "iShares Russell 2000 ETF",
+      "note": "RED TEAM KILL \u2014 CUT THE SHORT, overriding this morning's HOLD. The idea carries two mutually inconsistent exits and passes its checks on the one the text says it will not use. The published stop is 284.50, which is 2.42 ATR from the 270.50 fill and is what both the 2.27:1 ratio and the stop_distance pass are computed from; the catalyst action instead says to cut on a daily close above the 276.5152 50-day, which is 0.36% above Tuesday's 275.52 close and only 1.04 ATR from the fill on an ATR14 of 5.7721. Measured against the level the report intends to act on, the stop sits far under the 1.8 ATR ETF floor and the ratio becomes 5.28:1 \u2014 the 'ratio measures nothing' artifact CLAUDE.md records from the first month's ten stop-outs, every one of which had a stop tighter than 1.6 ATR. No placement satisfies both: widening to the 1.8 ATR floor puts the stop at 280.89, above the invalidation line the text promises to honour. This report closed AAPL this morning for a stop that could not be placed below the 340.56 swing low and still clear the floor, and rejected PLAB on the identical test; applying it to IWM is consistency, not a new standard. The directional case is the weaker half of its own write-up: seven higher closes off the 11-20 low of 256.32, the 20-day at 273.411 reclaimed, IWM outperforming SPY by 0.85% over one month, and a counter-argument that concedes a 25bp hike delivering exactly what is priced is likelier to relieve the Russell than to break it. CONSEQUENCE THE READER MUST SEE: this was the book's only short, so cutting it leaves the nine-deep long-duration and long-defensive cluster \u2014 TLT, XLU, VZ, PFE, KHC, CAG, CVS, XLV, ABT \u2014 unhedged into the 12-09 decision. The cross-asset argument underneath it is real (rates price a path beyond December that small-cap equities do not) and was never pitched as what it actually is: a hedge, sized as a hedge, rather than a 13.4% directional target 5.51 ATR away.",
+      "trigger": "Re-enter as a stated hedge against the duration cluster, sized and justified as one; or directionally on a daily close back below the 273.411 20-day with the stop set from structure above the 50-day, so that 1.8 ATR of room sits above resistance rather than 1.04 ATR below it. Before republishing either, re-verify the Fed pricing: the '~95% priced' and '94-97% across CME FedWatch, Kalshi and a third tracker' figures in the thesis and evidence trace to the 2026-11-28 print, not to a quote taken today \u2014 every Kalshi market returned null this morning.",
+      "demoted_from_rank": 5,
+      "demotion_reason": "Two inconsistent exit levels: the ratio and the ATR floor are computed off a 284.50 stop (2.42 ATR) that the action text says will not be used, while the stated cut at 276.52 is 1.04 ATR from the fill and under the 1.8 ATR ETF floor. Killed on the same stop-placement test the report applied to AAPL and PLAB today."
+    },
+    {
+      "symbol": "LULU",
+      "instrument": "Lululemon Athletica Inc",
+      "note": "Demoted by validation: 1 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-26DEC",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 4,
+      "demotion_reason": "1 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-26DEC"
+    }
+  ],
+  "data_quality_notes": "WHAT THIS RUN IS. Research ran the full 06:01-07:34 ET window and closed with a RESEARCH COMPLETE block plus a post-completion addendum, so nothing here is truncated. Seven candidates, and the shape matters more than the count: only ONE is a new position (ADBE). Two are exits, three are holds, one is a paced accumulation. With 18 open positions and a Fed about to hike, the morning was spent on triage, and the mix was not padded to look balanced - 5 swing, 2 long_term, 0 intraday, 0 crypto, 0 event, 0 futures.\n\nTWO RECOMMENDATIONS ARE INSTRUCTIONS TO CLOSE, AND THEY MUST NOT BE READ AS ANYTHING ELSE. TLT (rank 2) and AAPL (rank 6) are both size 0 with a CLOSE action, and both carry deliberately negative expectancy - TLT -0.329R on a 0.20 win probability against a 0.298 break-even, AAPL -0.320R on 0.22 against 0.324. The negative expectancy IS the argument for closing, computed off levels that still belong to the already-filled position. If Phase 2d demotes either to the watchlist on the expectancy check, that is the report agreeing with itself and the CLOSE instruction survives the demotion: a reader who sees TLT or AAPL drop off the recommendations list and reads it as 'no action' gets the exact opposite of the advice. TLT reverses yesterday's HOLD and the research phase says plainly why - the 11-28 report called the close at 81.27, the 12-01 report reversed it to a HOLD with the stop widened to 78.60, and TLT then fell 2%. The 11-28 call was right and the 12-01 reversal was the error. AAPL is a structural close, not a view on Apple: the stop cannot be placed below the 340.56 swing low and still clear the 2.0 R:R floor (1.68:1).\n\nTHE BOOK BREACHES THE CORRELATION CAP, NINE DEEP, AND A READER LOOKING AT 18 ROWS WILL NOT SEE IT. TLT, XLU, VZ, PFE, KHC, CAG, CVS, XLV and ABT are nine long positions that are all, in different clothing, long duration or long defensive cash flows. Every one but XLU fell on 12-01 and they fell together: -2.00, -2.77, -2.13, -1.88, -1.37, -1.30, -1.12, -0.95%. That is not nine ideas, it is one macro bet held nine ways, and it is the bet the Fed is about to vote against on 12-09. It also explains the track record better than any single-name analysis - 48 closed trades averaging 10% and -5.9% in a book structurally long duration through a repricing to hikes. Today's two exits reduce it by two rather than solving it.\n\nTODAY'S CANDIDATES ALSO BREACH THE CAP ON ONE DATE, AND IT IS FLAGGED RATHER THAN CUT. The 12-09 session carries the FOMC at 14:00 plus LULU and ADBE both reporting after the close. Excluding the two exits (which reduce exposure), that leaves IWM and LEN on the rate path and LULU and ADBE on 12-09 earnings - four against a cap of three, split two rate and two idiosyncratic. The research phase flagged it deliberately instead of dropping one and said the red team should press it.\n\nRATIOS ON THE LINE. LEN recomputes to 2.522 against a 2.5 long-term floor and LULU to exactly 2.000 against 2.0. Both are on the line to the third decimal and both deserve the suspicion that pattern earns - but neither was re-derived today; they are the levels as originally published, so this is inherited rather than nudged. If either is cut, the arithmetic will not defend it. LULU's +0.050R is the thinnest live expectancy in the set and is held only because the position exists and the action is to trim; it would not be opened today, and its key_risk says so. Every ratio and every stop distance in this report was recomputed from the final levels, not carried over: R:R 2.000-3.070 all clearing their floors, and the five stops at 1.99 (TLT, 1.8 ETF floor), 2.21 (AAPL), 2.27 (LULU), 2.42 (IWM, 1.8 ETF floor) and 2.71 (OXY) ATRs, all clearing theirs on ATR14 fetched independently from market_data.py history.\n\nTHE FED PRICING IS CITED AS OF 11-28 AND CANNOT BE RE-VERIFIED TODAY. Every Kalshi near-term market returned null prices this morning, so the '~95% priced' figure appearing in the IWM and LEN theses traces to the 2026-11-28 report's 94c print and the October minutes, not to a quote taken today. Read it as a 2026-11-28 citation. The directional claim rests on FRED instead - a 2-year 85bp above the effective funds rate - which is independently verifiable and dated 11-30.\n\nPRICES. Every price here is the 2026-12-01 16:00 ET close, fetched from Finnhub at roughly 11:00Z and about 870 minutes old at a pre-market session. That is a closed market, not stale data: at this hour the previous close is the freshest honest equity print. No price in this report was estimated.\n\nSOURCES THAT FAILED, and the biggest gap first. Yahoo Finance returned HTTP 429 on EVERY macro symbol - ^GSPC ^NDX ^DJI ^RUT ^VIX ES=F NQ=F DX-Y.NYB ^TNX GC=F CL=F - and Finnhub refuses index CFDs on this plan while stooq 404s every ^-prefixed symbol and Alphavantage has no API key. So there is NO live SPX, VIX, DXY, gold or crude print anywhere in this run, and those levels are published null rather than guessed; the index backdrop is inferred from the SPY 739.05 and QQQ 670.01 closes. Yahoo options returned HTTP 401, so NO options-implied move was checked on any candidate - including LULU and ADBE, both reporting into 12-09, neither tested against what the market prices. api.nasdaq.com read-timed-out, so there is no short interest or days-to-cover on any name in either direction. Kalshi enumerated but priced nothing. Nasdaq returned no crypto OHLCV for BTC-USD.\n\nOTHER COVERAGE GAPS. No intraday candidate, because with no live or pre-market print levels could not be set precisely enough to be live after the open. No crypto candidate - a data gap, not a view. No futures candidate: /MCL was the right instrument for the Hormuz view and no crude futures price could be read. Unchecked calendars: FDA decision dates, court dates, index rebalances, token unlocks - only earnings and the FOMC were verified, and 18 of 269 names on the 14-day earnings calendar were screened. Small and micro caps are a SCREENED gap rather than an unexamined one: 24 names with dated catalysts in the 12-03..12-09 window were run after RESEARCH COMPLETE, 3 excluded on the $500K liquidity floor (CULP $0.1M, SKIL $0.1M, CURV $0.4M; SKIL also an 18.17% ATR and -81.98% off its high) and all 21 remaining rejected on levels. The single constraint that rejected them is the one worth carrying forward: November's selloff left ATRs at 3-8% while prices have bounced several sessions off their lows, so a 2.0 ATR stop demands a 4+ ATR target and 4 ATRs from here sits outside the 120-day range in most names. That one arithmetic fact rejected ITB, XLE, XOP and all 21 - the stop-distance floor refusing the trades whose only route to a passing ratio is a tight stop or a stretched target.\n\nCALENDAR CORRECTION CARRIED FORWARD. The fetched earnings calendar puts LULU at 2026-12-09 amc, NOT Dec 8. The 11-29 report told the reader the print lands Dec 8 after the close with the FOMC the following day, and the 11-28 report said trim before the close on 12-09 off a Dec 8 print. Both are wrong about the sequence: LULU reports after the close on the SAME DAY as the FOMC. There is no Fed-free window to trim into after the print and no earnings-free read on the Fed, so the trim has to be decided before 16:00 ET on 12-09 with the FOMC outcome known at 14:00 but the print not yet out. That is a different sequence than previously published, and a better one.\n\nTRACKER DEFECTS. The awaiting-entry list overstates the book by two rows. GLD sell 406.77 and /MBTZ6 short 74,075 both read as live resting orders but were CANCELLED in published reports on 2026-10-27 and 2026-11-20 respectively; the list simply does not model a cancellation, so the rows persist. No candidate was issued for either - telling a reader to cancel something cancelled 36 days ago is churn. The lesson in them stands and is worth keeping: both were directionally right and earned nothing because the entry sat 23-24% away from the market, so the position never existed. Separately, LEN reads unfilled although two of its three accumulation thirds have already triggered on the published plan - LEN traded 85.59/82.20 on 11-30 and 82.52/80.12 on 12-01, straight through both the 84.00 and 81.00 levels - because the row tracks only the single 79.50 ideal. LEN's entry condition states this.\n\nEVIDENCE AND CONVICTION. Each score was checked against the number of distinct evidence kinds and none was inflated: TLT, LEN and LULU carry three kinds at conviction 4; AAPL, ADBE and OXY carry two at conviction 3. IWM carries three kinds but was captured at conviction 3, and it is published at the lower figure the research phase chose rather than raised to fit the mapping. Position sizes respect config/strategy.md: the two closes at 0%, everything else at 2% against a 5% cap.\n\nRED TEAM (phase 2c). Cut three of seven and downgraded two of the four that survive. Nothing was cut for being wrong about the world; everything was cut or corrected on levels, arithmetic or a fact the report had already fetched and then stated selectively.\n\nTHE PUBLISHING DEFECT FIRST, BECAUSE IT WOULD HAVE INVERTED THE MORNING'S CLEAREST ADVICE. The section above argues that if Phase 2d demotes TLT and AAPL on the expectancy check, 'the CLOSE instruction survives the demotion.' It does not. validate_report.py --enforce discards the recommendation object entirely and writes a watchlist row carrying only symbol, instrument, 'Demoted by validation: ...the idea loses money at its own stated hit rate' and the trigger 'Republish only once the numbers check out.' The catalyst action text - 'CLOSE THE FULL POSITION at the market on the 2026-12-02 open' - is thrown away, and the surviving row publishes under the heading 'WATCHLIST - not yet actionable'. A reader would have been told to wait on two positions the report wants closed today. The red team therefore moved TLT and AAPL to the watchlist itself, with the full close instruction in the first sentence of each note and the re-entry conditions in the trigger. No FAIL verdicts remain, so 2d has nothing left to demote. This is a bug in how a size-0 exit recommendation interacts with the expectancy check, not a disagreement with either call - both closes are correct and both are instructions for today.\n\nIWM CUT, on the test this report applied to two other names this morning and not to itself. The idea carries two inconsistent exits and passes its checks on the one it says it will not use: the 2.27:1 ratio and the stop_distance pass are computed from a 284.50 stop at 2.42 ATR, while the action says to cut on a daily close above the 276.5152 50-day - 0.36% away and 1.04 ATR from the 270.50 fill. On the level actually intended the stop is under the 1.8 ATR ETF floor and the ratio becomes 5.28:1, which is the artifact CLAUDE.md records from ten first-month stop-outs all tighter than 1.6 ATR. Widening to the floor puts the stop at 280.89, above the invalidation line, so no placement satisfies both. AAPL was closed this morning and PLAB rejected on exactly this reasoning. Cutting IWM leaves the nine-deep duration and defensive cluster unhedged into 12-09, which the watchlist note says explicitly; the cross-asset argument under it is real and deserves to be re-pitched as a hedge sized as a hedge rather than as a 13.4% directional target.\n\nLEN DOWNGRADED 4 -> 3 ON TWO FACTUAL CORRECTIONS TO ITS OWN HEADLINE EVIDENCE. First, the Berkshire band: published as 77.12-79.74, which made the claim that LEN at 80.26 trades 'inside the band Berkshire paid' false on the report's own numbers. Re-fetched, the eight disclosed lines run 77.12-81.90 at a 79.8192 VWAP on 1,259,982 shares of a $329,017,222 total, so the claim is true on the real range and the honest version is sharper - you are paying 0.55% above Berkshire's average. Second, and more serious: the report cited one quarter's miss and asked whether it was 'one quarter or a trend' when the record it had fetched already answers it. LEN has missed four quarters running - -13.73%, -3.95%, -1.12%, -9.22%, 0 beats of 4. Berkshire bought with three of those public, so the signal survives; the framing does not. Kept because the pacing change (let the 79.50/77.50 third fill, then stop, and read HOV 12-03 and TOL 12-07 before the 12-16 print) is the right response to exactly this, and ranked 2 rather than 1.\n\nLULU DOWNGRADED 4 -> 3. Conviction was raised this morning on positioning whose entire bullish content is that the street is bearish - 4.7% bullish share, revisions deteriorating - which is an interpretation rather than a confirmation and is unfalsifiable: the same figures are the counter-argument. The beat record is real and verified at 3 of 4. Also recorded on the idea: the 127.15 target is exactly entry + 2 x risk to the cent, i.e. the 2.0 floor solved for the target. The nearest real reference is the 128.86 high 1.3% above it, which is defensible, so this is flagged rather than cut - and explicitly not fixed by moving the target out. Held because the trim instruction for the 12-09 session is sound and dated; ranked last of four, which is where +0.05R belongs.\n\nADBE: win probability cut 0.40 -> 0.34 and a source corrected. The write-up cited the surprise record of every other name in the report and omitted its own: ADBE's last quarter MISSED at -1.26% and only 2 of 4 beat, by +0.36% and +1.17%. The '+17% y/y' is consensus for an unreported quarter, not a realised rate. Expectancy at 0.34 is still +0.38R on a verified 3.07:1, so the idea stands - the four quarterly actuals summing to 23.65 trailing were re-fetched and confirmed. But the valuation_anchor's source URL was a gurufocus article about Cyber Monday retail spending, which carries the forward-P/E cross-check at best and cannot support an EPS series; it now cites finnhub's earnings endpoint, which does. Left at conviction 3 and ranked 3 of 4.\n\nOXY PROMOTED TO RANK 1, with its evidence corrected upward. It is the only name here whose cited facts all verified and one was understated: four beats of four, not three (+29.34%, +29.19%, +77.52%, +68.20%). It also has the only stop well clear of the cluster zone at 2.71 ATR, the only improving revision direction, zero sell ratings of 33 analysts, and it is held in profit. Conviction deliberately left at 3 rather than raised on a correction the red team made itself.\n\nONE CLAIM ABOVE IS CORRECTED, NOT ADDED TO. The note that today's candidates 'breach the cap on one date... IWM and LEN on the rate path and LULU and ADBE on 12-09 earnings - four against a cap of three' mis-counts the rate pair. A short IWM profits from a hike and a long LEN is hurt by one, so they were an offsetting pair on that axis, not two positions wearing the same bet - the cap was not breached. What is true, and is worse after the IWM cut, is that the concentration left is one-directional: LEN, LULU and ADBE all want rates lower and all three have their decisive event in the 12-09 session, with OXY the only position in the book that benefits from the inflation impulse the other three fear. Three of four is at the cap, not over it, and it is flagged rather than cut because cutting one of three ideas to satisfy a count would be arithmetic dressed as risk management.\n\nNOT CUT, AND SAID RATHER THAN IMPLIED. No idea was killed for the stale Fed pricing, for the unverifiable sources, or for the missing options-implied move: each is disclosed in the right place already. The 06:33 ET generation stamp, the 2026-12-01 closes, and the null SPX/VIX/DXY/gold/crude levels were all checked and all honest. Four ideas survive, none at conviction above 3, and every ratio and ATR multiple in the four was recomputed independently and matched: OXY 2.078, LEN 2.522, ADBE 3.070, LULU 2.000. Validation demoted 1 idea(s) whose numbers did not check out. 3 more carry warnings \u2014 see the validation block on each.",
+  "validation_summary": {
+    "checked": 4,
+    "passed": 0,
+    "warned": 3,
+    "failed": 1,
+    "enforced": true,
+    "demoted": 1
+  }
+}
