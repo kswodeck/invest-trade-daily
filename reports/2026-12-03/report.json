@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-03",
+  "generated_at_et": "2026-12-03T06:34:23-05:00",
+  "research_minutes": 75,
+  "truncated": false,
+  "data_quality_notes": "Research ran 06:03-07:18 ET and closed with an explicit RESEARCH COMPLETE block plus a post-completion addendum and an arithmetic self-check, so nothing here is a reconstruction. Six candidates were captured and all six are published; every level, price and ATR below was re-fetched during synthesis and matched the captured file exactly (ARKK 3.475, TLT 0.8419, HII 9.2642, IWM 5.7643, ADBE 8.3335, LULU 4.534). \n\nTHE SHAPE OF TODAY: only ONE of the six is new risk (ARKK short). The other five are position-management actions on an open book of 18 that was 17 longs into a hiking Fed \u2014 two closes (TLT, IWM), one stop raise (HII), one hold-and-trim (LULU) and one block-the-fill (ADBE). Research specified and then refused ~25 names (ITB, LEN, TOL, ORCL, GD, LMT, NOC, LHX, AVAV, AZO, COST, GIS, MRK, RH, CHWY, C, GM, F, PYPL, SCHW, CSCO, SNPS, ASO, CPB, CASY, CIEN, OLLI, CNM, THO, plus crypto), for two structural reasons rather than a thin pass: realised volatility is elevated everywhere, so the mandated 2.0 ATR stop is expensive and most targets then became undefendable; and mid-December is an earnings lull, with the cluster on 12-08/12-09 and then nothing until ORCL on 12-14. The low idea count is the floors working, not a gap. \n\nTWO RECOMMENDATIONS DELIBERATELY FAIL THE GATES, AND THE FAILING NUMBERS ARE THE ARGUMENT. TLT (1.14:1, stop 1.25 ATR) and IWM (0.00:1 \u2014 the cover level IS the entry) are CLOSE-IN-FULL instructions for open positions, not entries. Their ratios and stop distances cannot be fixed, because widening either stop would re-open the position the recommendation exists to close. If phase 2d demotes them to the watchlist, the instruction still stands and is recorded here: CLOSE TLT IN FULL and COVER IWM IN FULL before the Dec 9 FOMC. Do not read a demotion as 'hold'. \n\nHONEST FLAGS ON THE SURVIVING NUMBERS: (1) ADBE and LULU both compute to EXACTLY 2.00:1, which is the signature CLAUDE.md warns about \u2014 targets fitted to the floor. Mitigating, and checkable: both are standing levels from earlier publications (LULU 11-25, ADBE 12-02), neither moved today, both stops clear the ATR floor with margin (2.33 and 2.64 ATR), and both targets are valuation-anchored at 11.2x and 11.1x trailing earnings computed from fetched quarterly actuals rather than derived from the ratio. Treat the exactness as a reason to size down, not as proof of fitting. (2) HII carries risk_reward: null on purpose \u2014 its 283.00 stop sits ABOVE its 262.00 entry, so entry-minus-stop is locked profit and any ratio from it measures nothing; validation will compute 2.99:1 and that number should be ignored. Its target also sits 6.78 ATR from the unamendable entry and will warn, though it is only 1.97 ATR from the 306.52 market. (3) ARKK's entry needs a further ~5% bounce from the 74.79 close to fill, so it may simply expire unfilled; that is deliberate (selling strength, not chasing weakness) but it means the one new idea today may produce no position at all. \n\nCORRELATION: three ideas key off the Dec 9 rate path (ARKK, TLT, IWM) \u2014 exactly at the cap of 3, and two of the three REDUCE exposure to it. ARKK is the only new rates-driven risk. ADBE and LULU both report 12-09 amc, two names on one earnings session. \n\nSOURCES THAT FAILED, and what each cost: Yahoo chart API 429 on every index and commodity (^GSPC ^NDX ^DJI ^RUT ^VIX, DXY, gold, WTI) and finnhub refuses indices, so there are NO index or commodity levels this run and ETF proxies stood in throughout. Yahoo options API 401, so no options-implied move was available and NO target here was tested against what the straddle prices \u2014 the check that would most have sharpened ARKK, ADBE and LULU. Kalshi event search returned count: 0 for every macro topic and null prices for the rest, so no event-contract idea was captured and the two open KXFEDDECISION legs could not be re-priced; an implied probability was not invented to fill the gap. No BTC/ETH/SOL OHLCV from any source, so despite BTC -11.27% overnight being the day's largest move there is no ATR and no honest stop, and no crypto idea. Nasdaq short interest timed out, so the ARKK squeeze risk named in its key_risk is unquantified. sma200 returned null for every name, so every trend read here is 20/50-day only. alphavantage and twelvedata have no API key. \n\nPRICES: every last_price is the 2026-12-02 close, taken pre-open at ~07:30 ET with US equities shut. That is the freshest honest equity price at this hour, not a stale quote. \n\nTRACK RECORD CONTEXT the reader should weigh: 5/48 closed trades hit target (10%), average -5.9%. TLT has now been recommended 5x in ten days and LULU 5x \u2014 the anchoring pattern prior_context flags. Both appear again today only because they are open positions requiring a decision; TLT's is to close, and LULU is sized down to 1.5% for exactly this reason.\n\nRED TEAM (phase 2c) \u2014 six ideas in, three recommendations and three exit instructions out. Cut nothing for being wrong; every price, level, SMA, 150-day range and position in this report was re-fetched independently and matched. The 12-02 closes verified exactly from Nasdaq (LULU 103.91, ADBE 222.81, ARKK 74.79, TLT 79.80, IWM 276.97, HII 306.52), all twelve SMA20/SMA50 figures matched to the cent, and all five open positions were confirmed live in state/open_positions.json at the entries claimed (HII 262.00 stop 238.50, TLT 80.30, IWM 270.50, LULU 106.05, ADBE pending 218.00). Independently recomputed ATR14s came in slightly different from the report's (LULU 4.45 vs 4.53, ADBE 8.13 vs 8.33, ARKK 3.36 vs 3.48, IWM 5.35 vs 5.76, HII 9.67 vs 9.26) \u2014 seed-dependent, and every stop still clears its floor on either number, so no stop distance here is an artifact. The research phase is honest; what follows is about claims, not data.\n\nCONVICTION CUT ON ALL THREE SURVIVORS, because the kinds-count rule was inflating it. Conviction is a count of distinct confirmations, but the count cannot see whether a confirmation actually points the way the idea does \u2014 and the self-check that raised three rows to match the rule ran straight into that. One rule applied uniformly: a dated catalyst that the report itself calls already-priced, or that it gives as the reason to trim or not to enter, is not a confirmation of the direction. ARKK 4 to 3 (the Dec hike is conceded in its own counter_argument to have been ~95% priced for a month, and the thesis's 'highest-crypto-beta basket' mechanism had no holdings source behind it \u2014 the CoinDesk and Coincall pages show bitcoin fell, not what ARKK owns; that leg is removed and the idea now rests on measured relative strength and the 50-day). LULU 5 to 3 (see below). ADBE 5 to 2 (two of its four counted kinds argue AGAINST the long and are cited in its own thesis as reasons to wait; only valuation stands behind the direction). Note that LULU, TLT and IWM were all published at conviction 3-4 on earlier runs and re-published higher today, two of them while being closed.\n\nTHE ONE EVIDENCE KILL: LULU's insider purchase. It was the load-bearing new fact \u2014 'the only name checked this morning with net positive insider activity', and the stated reason the position was kept at conviction 5 was that 'the insider and valuation evidence is new'. Re-fetched from finnhub, that purchase is one director buying 4,275 shares on 2026-06-15 at $117.05: 5.5 months old, 12.6% ABOVE the current 103.91, made five months before this position was opened on 11-25, and it drops out of the six-month window on 2026-12-15, after which LULU has no net-positive insider reading at all. The source says materially less than the thesis claimed. Valuation was already known at entry, so nothing about this position is new, and the conviction went to 3. The hold-and-trim action stands: it is a live position and the 9.2x trailing multiple is verified.\n\nTWO LEVELS FIXED, BOTH THE SAME DEFECT \u2014 a published entry zone whose far end fails the floor the ideal clears. ARKK zone_low 76.00 to 78.00 (a fill at 76.00 is 1.33:1; only 78.00 and above clears 2.0 against the unchanged 85.00 stop and 64.00 target). ADBE zone_high 220.00 to 218.00 (a fill at 220.00 is 1.75:1; only 218.00 and below clears). No target was moved and no stop was tightened to achieve either \u2014 the zones were narrowed toward the ideal, which is the direction that makes the trade better. ARKK's catalyst.action also still carried the pre-revision 75.5-79.5 zone, below its own published zone_low and worth 1.21:1 at the low end; corrected to 78.00-80.50.\n\nTHREE IDEAS MOVED TO THE WATCHLIST, NONE OF THEM REJECTED, AND THE REASON MATTERS. TLT (close in full), IWM (cover in full) and HII (raise the stop 238.50 to 283.00) are position-management instructions on open positions, and all three were certain to fail phase 2d: an exit instruction cannot clear an entry-based reward-to-risk floor, and a profit-protecting stop above the entry always fails direction_consistency. Automatic demotion replaces the entire idea with 'Demoted by validation: <reason>', which would have deleted CLOSE TLT IN FULL, COVER IWM IN FULL and RAISE THE HII STOP and left three arithmetic complaints in their place. They were moved here deliberately instead, with the instruction in the note, which is where a reader will look. A watchlist placement on any of the three is NOT 'hold'.\n\nOPERATIONAL WARNING, and it is the most consequential thing in this report: NONE of those three instructions can be executed by this pipeline, and neither can ADBE's. positions_from_report() reads only report['recommendations'] and skips anything with wait: true, so (a) a watchlisted row sends no amendment to the tracker, and (b) TLT and IWM carried wait: true, which means their tightened exit levels would not have been applied even had they stayed on the recommendation list. The practical effect: unless a human places the orders today, TLT keeps being graded against its old 84.30 target and 78.60 stop, IWM against a 238.69 target that sits 17.63 points below its own 150-day low, and HII against a 238.50 stop 7.0 ATR below the market. ADBE is worse: its standing pending row carries a 350.00 target and NO STOP, the 262.00/196.00 levels published here do not reach it while wait is true, and its 218.00 limit sits 2.2% under the 222.81 close \u2014 if that order is left live and fills before the 12-09 print, the position is unprotected. Four manual brokerage actions. The report cannot take them.\n\nTWO VALIDATION FIGURES ON HII ARE ARTIFACTS AND THE RED TEAM IS OVERRULING THEM, which is the one place a 'never trust the model's own arithmetic' rule cuts the other way \u2014 these were computed by the validator, from an entry that cannot be amended. Its 2.99:1 and +1.20R both divide by entry-minus-stop, which on a stop raise is locked profit, not risk. Measured from the 306.52 market the remainder is 18.29 up against 23.52 down, 0.78:1, which a driftless walk wins about 56% of the time against the 55% claimed. The stop raise is still correct \u2014 it is pure risk reduction \u2014 but the remaining upside is not an edge, and HII's two evidence entries are the same price series read twice, so its conviction rested on one confirmation counted as two. Its 10.98% 'spread' is likewise a one-sided 06:36 pre-market book, not a tradeable spread.\n\nCORRELATION, one cluster the report did not name: ADBE and LULU are the same trade in two tickers \u2014 deep-value capitulation longs at 9.4x and 9.2x trailing, both ~25% off their highs, both with deteriorating revisions, both reporting 12-09 after the close. Sector diversification is not thesis diversification. It is already half-mitigated, since ADBE is blocked from filling and LULU is being halved, but if ADBE is entered on 12-10 while LULU is still held, size the pair as one position. The rates cluster the report did name (ARKK, TLT, IWM) resolves itself: two of the three are now exits, leaving ARKK as the only rates-driven risk on the book.\n\nSOURCE URLS CORRECTED, not cosmetically. Four ideas cited https://api.nasdaq.com/api/quote/<SYM>/historical, which 404s \u2014 the endpoint requires assetclass and date parameters, and CLAUDE.md is explicit that a dead URL is worse than a null. Replaced with the parameterised URL the data actually came from, verified to return 124 rows per symbol with the 12-02 closes matching every last_price above. Worth recording that api.nasdaq.com answers HEAD inconsistently (the same URL returned 404 then 200 seconds apart while GET returned 200 throughout), so a sources failure on this host is weak evidence. Left alone: finnhub 401s and kalshi 429s without a key, which is bot-blocking, not a bad URL.\n\nCUT NOTHING ELSE. The two deliberate gate failures were real arguments, not sloppiness; the watchlist's own rejections (ORCL both ways, C on the repetition check, ITB on relative strength, SCHW on range, LEN's stale limit, the unreachable GLD and /MBTZ6 shorts) are better reasoned than most of what gets published, and the refusal to invent a crypto level or a Kalshi implied probability with no data behind it was the right call. Three recommendations survive: ARKK short (the only new risk, conviction 3), LULU hold-and-trim (conviction 3), ADBE do-not-fill (conviction 2). Validation demoted 1 idea(s) whose numbers did not check out. 2 more carry warnings \u2014 see the validation block on each.",
+  "market_context": {
+    "summary": "The dominant fact is a bear steepening with the 10-year back through 5%: DGS10 5.06% on 2026-12-01 against 4.93% the day before, a 13bp one-day jump, with DGS2 4.84% and the 10y-2y spread +0.21 \u2014 the long end leading. The driver is strong US jobs and factory data, and unemployment fell to 4.1% in October from 4.2%, so there is no cut urgency. The FOMC meets Dec 8-9 and fed funds futures price ~96% odds of a +25bp HIKE to a 4.00-4.25% target range (Kalshi 93-95%); those odds have been above 79% since Nov 3, so the hike is not the surprise \u2014 the 2027 dots are. Risk assets are unwinding on the same trade: BTC $52,859 is -11.27% over 24h and that move happened OVERNIGHT after the US close (Dec 2 close was ~$59.4-59.7K), with spot BTC ETFs on 10 consecutive days of net outflows exceeding $4B and a record $6.2B for the month; ETH $1,520 -8.62%, SOL $64.54 -10.62%. Dec 2 equities were a defensive rotation rather than a selloff: the S&P closed roughly flat near 7,400-7,418 with NVDA -3.2% and tech soft, while XLV, XLU and XLRE outperformed. Measured relative strength confirms it \u2014 XLV +9.74% vs SPY on 3m, XLU +7.73%, XLRE +3.58%, and even ITB +5.34%, while ARKK lags on every window. Index and commodity levels are unavailable this run (Yahoo 429, finnhub refuses indices), so the SPX figure is from a tape recap rather than a quote and VIX, DXY, gold and WTI are unknown. For an open book that is 17 longs out of 18, this regime invalidates the duration and rate-cut theses it was built on, which is why today's work is mostly position management.",
+    "regime": "risk-off",
+    "levels": {
+      "us10y": 5.06,
+      "us2y": 4.84,
+      "t10y2y": 0.21,
+      "fed_funds_effective": 3.89,
+      "unemployment_rate": 4.1,
+      "cpi_index_oct": 337.476,
+      "btc": 52859,
+      "eth": 1520.31,
+      "sol": 64.54,
+      "spy_proxy_tlt": 79.8,
+      "spx": "~7,400-7,418 on 2026-12-02 per tape recap, not a fetched quote (Yahoo 429 on all indices)",
+      "vix": null,
+      "dxy": null,
+      "gold": null,
+      "wti": null
+    },
+    "econ_calendar": [
+      {
+        "event": "FOMC decision \u2014 ~96% priced for +25bp to a 4.00-4.25% target range; the 2027 dots are the unknown",
+        "datetime_et": "2026-12-09T14:00",
+        "importance": "high",
+        "consensus": "+25bp hike (fed funds futures ~96%, Kalshi 93-95%)"
+      },
+      {
+        "event": "ADBE Q4 FY2026 earnings (after the close)",
+        "datetime_et": "2026-12-09T16:20",
+        "importance": "high",
+        "consensus": "EPS 6.4551, revenue ~$6.97B"
+      },
+      {
+        "event": "LULU Q3 earnings (after the close)",
+        "datetime_et": "2026-12-09T16:20",
+        "importance": "high",
+        "consensus": "EPS 1.1296, revenue ~$2.36B"
+      },
+      {
+        "event": "AVGO earnings (after the close)",
+        "datetime_et": "2026-12-09T16:20",
+        "importance": "high",
+        "consensus": "revenue ~$35.59B"
+      },
+      {
+        "event": "AZO (bmo) and SNPS, CASY, AVAV (amc) earnings",
+        "datetime_et": "2026-12-08T09:00",
+        "importance": "medium",
+        "consensus": "AZO revenue ~$4.99B, SNPS ~$2.61B"
+      },
+      {
+        "event": "COST earnings",
+        "datetime_et": "2026-12-10T16:15",
+        "importance": "medium",
+        "consensus": "revenue ~$75.98B"
+      },
+      {
+        "event": "ORCL earnings \u2014 the next large-cap catalyst after the 12-09 cluster",
+        "datetime_et": "2026-12-14T16:05",
+        "importance": "high",
+        "consensus": "revenue ~$21.75B"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "symbol": "ARKK",
+      "instrument": "ARK Innovation ETF",
+      "asset_class": "etf",
+      "venue": "Robinhood Stocks",
+      "direction": "sell_short",
+      "horizon": "swing",
+      "conviction": 3,
+      "unit": "usd",
+      "last_price": 74.79,
+      "last_price_asof": "2026-12-02 close (prior session; US equities shut at 06:00 ET)",
+      "price_source": "nasdaq via market_data.py history",
+      "entry": {
+        "ideal": 78.5,
+        "zone_low": 78.0,
+        "zone_high": 78.7,
+        "order_type": "limit",
+        "condition": "sell into the bounce toward the 50-day at 80.87, but the workable window is NARROW: 78.00-78.70 only. RED TEAM REPLACED THE PUBLISHED 76.00-80.50 ZONE, which failed a floor at each end against the fixed 85.00 stop and 64.00 target \u2014 a fill at 76.00 is 1.33:1 against the 2.0 reward-to-risk floor, and a fill at 80.50 leaves only 1.34 ATR of stop against the 1.8 ATR floor for a swing ETF, inside the noise on a basket that just moved 16.5% in eight sessions. Both floors hold only between 78.00 and roughly 78.75, which is where the 78.50 ideal already sat. The practical consequence is that the original 'scale in across the zone' plan does not exist here: with the stop pinned above the 50-day and the target on a traded low, this is effectively a single-price entry. Take 78.00-78.70 in one or two clips, do not short below 78.00, do not short above 78.70, and do not chase a gap-down open."
+      },
+      "exit": {
+        "target": 64.0,
+        "target_2": 62.8,
+        "scale_plan": "cover half at 64.00 (the 11-20 swing low was 64.22), trail the rest toward the 150-day low 62.69",
+        "time_stop": "2026-12-31"
+      },
+      "stop": 85.0,
+      "risk_reward": 2.23,
+      "win_probability": 0.44,
+      "position_size_pct": 2.5,
+      "requires_margin": true,
+      "risk_tier": "standard",
+      "avg_dollar_volume": 475213042,
+      "catalyst": {
+        "event": "FOMC decision Dec 9 \u2014 a 25bp HIKE is ~96% priced by fed funds futures, taking the target range to 4.00-4.25%",
+        "datetime_et": "2026-12-09T14:00",
+        "action": "place the short at 78.00-78.70 before Dec 9 \u2014 not the 75.5-79.5 zone this field carried before the red team, which was the pre-revision level, sat below the published zone_low and was worth 1.21:1 at its low end; do not add after the statement, the hike itself is priced and the dots are the unknown",
+        "wait": false
+      },
+      "thesis": "ARKK is the highest-duration growth basket available on Robinhood, and it is the one rate-sensitive vehicle whose weakness relative strength actually confirms: it lags SPY on every window measured (-3.52% 1m, -6.87% 3m, -2.27% 6m) while XLRE, XLU, XLV and even ITB all outperform. The Fed is hiking into 5.06% 10-year yields on strong jobs and factory data, which is a de-rating of exactly the long-duration cash flows this fund holds. The entry sells a counter-trend rip: ARKK has rallied 16.5% in eight sessions from 64.22 to 74.79 and is now above its 20-day (72.77) but still well below its 50-day (80.87), so 78.00-80.50 is strength being sold inside a downtrend rather than a reflex discount. RED TEAM REMOVED one leg of the original thesis: it also claimed ARKK was the 'highest-crypto-beta' basket on the platform, and no holdings source was fetched this run to support that \u2014 the cited CoinDesk and Coincall pages establish that bitcoin fell, not what ARKK owns. The idea now stands on the two legs that are sourced, measured relative strength and the 50-day structure, which is also why conviction came down to 3.",
+      "key_risk": "Violent short squeezes are the native behaviour of speculative growth, and ARKK has just shown one - 16.5% in eight sessions. A 16.5% squeeze from the 78.50 entry reaches 91.4, far through the 85.00 stop, and the short interest that would tell you how crowded the trade is could not be fetched (Nasdaq short interest timed out), so this risk is named but unquantified. A dovish set of 2027 dots on Dec 9, or any bitcoin stabilisation, can add 10% fast. The entry also requires a ~5% bounce from the 74.79 close to fill, so this may never trigger - deliberate, since selling strength is the only honest way to short a name already 21% off its high, but it means the one new idea today may produce no position at all. Shorting requires margin and the borrow can be recalled.",
+      "counter_argument": "The strongest case against is that this is a late short: ARKK is already 21% off its high, the Dec hike has been ~95% priced for a month so it is not news, and the 10-year traded higher than today (5.19% in September, 5.34% peak) without ARKK making a new low. On that reading the de-rating is done and the eight-session bounce is a genuine base off 62.69. I am not fully answering the squeeze half of that \u2014 the outflow evidence addresses whether selling has finished, not whether a squeeze happens first, which is why this is conviction 4 and sized at 2.5% rather than larger.",
+      "evidence": [
+        {
+          "kind": "dated_catalyst",
+          "detail": "FOMC Dec 8-9 2026, decision Dec 9; fed funds futures price ~96% odds of a +25bp hike and 4% of more than 25bp, Kalshi 93-95%. Verified against fetched rate-odds pages, not memory.",
+          "source": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
+        },
+        {
+          "kind": "positioning",
+          "detail": "Computed relative strength: ARKK lags SPY on 1m (-3.52%), 3m (-6.87%) and 6m (-2.27%) \u2014 the only basket checked today that lags on every window. XLRE (+3.58% 3m), XLU (+7.73% 3m), XLV (+9.74% 3m) and ITB (+5.34% 3m) all outperform, so this is not a generic short-the-market idea.",
+          "source": "https://finnhub.io/api/v1/quote"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "From fetched 150-day history: close 74.79, ATR14 3.475 (4.65%), SMA20 72.77, SMA50 80.87, 150-day low 62.685, high 94.82 (-21.1% off high). The 85.00 stop sits decisively above the 50-day, so the invalidation is a reclaim of the 50-day rather than a price wiggle: 1.87 ATR of stop clears the 1.8 ATR ETF swing floor with margin, and the 64.00 target is the 11-20 swing low (64.22), a level actually traded three weeks ago rather than a number derived from the ratio. Stop set first, target second.",
+          "source": "https://api.nasdaq.com/api/quote/ARKK/historical?assetclass=etf&fromdate=2026-06-06&todate=2026-12-03&limit=9999"
+        }
+      ],
+      "sources": [
+        "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec",
+        "https://www.frenzycap.com/fedwatch/2026-12-09",
+        "https://fred.stlouisfed.org/series/DGS10",
+        "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
+        "https://support.coincall.com/hc/en-us/articles/64954935872793-December-2-2026-Bitcoin-Rebounds-Above-61K-After-Record-6-2B-Monthly-ETF-Outflows"
+      ],
+      "rank": 1,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.23,
+        "claimed_risk_reward": 2.23,
+        "breakeven_probability": 0.31,
+        "stated_win_probability": 0.44,
+        "expectancy_r": 0.421,
+        "claimed_edge": 0.13,
+        "stop_atr_multiple": 1.87,
+        "live_price": 74.79,
+        "live_price_asof": "2026-12-02T21:00:00+00:00",
+        "market_session": "pre",
+        "price_age_minutes": 888.3,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": 3.475,
+        "checked_at_et": "2026-12-03T06:48:43-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.23:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 78.5 is +5.0% from live 74.79"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2026-12-09 is ahead of us"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "target is 4.17 ATR away, 15 session(s) to get there"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "stop is 1.87 ATR from entry \u2014 clears the 1.8 ATR floor for a swing etf but sits under the 2.25 ATR level where stop-outs have clustered"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "44% claimed vs 31% break-even at 2.23:1 \u2014 expectancy +0.42R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is pre; last price 2026-12-02T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2.5% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 3 independent kinds: dated_catalyst, positioning, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "3 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "LULU",
+      "instrument": "Lululemon Athletica \u2014 AMENDMENT TO OPEN POSITION: HOLD, TRIM HALF INTO THE DEC 9 PRINT",
+      "asset_class": "stock",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "swing",
+      "conviction": 3,
+      "unit": "usd",
+      "last_price": 103.91,
+      "last_price_asof": "2026-12-02 close (prior session; US equities shut at 06:00 ET)",
+      "price_source": "nasdaq via market_data.py history",
+      "entry": {
+        "ideal": 106.05,
+        "order_type": "limit",
+        "condition": "Position already filled 2026-11-25 at 106.05. Entry shown unchanged because a filled position cannot have its entry amended. LEVELS ARE UNCHANGED; the change is the trim instruction below."
+      },
+      "exit": {
+        "target": 127.15,
+        "target_2": 136.0,
+        "scale_plan": "TRIM HALF before the close on 2026-12-09, ahead of the print. Hold the remaining half to 127.15, then trail toward 136.",
+        "time_stop": "2027-01-30"
+      },
+      "stop": 95.5,
+      "risk_reward": 2.0,
+      "win_probability": 0.38,
+      "position_size_pct": 1.5,
+      "risk_tier": "standard",
+      "avg_dollar_volume": 323482533,
+      "catalyst": {
+        "event": "Lululemon Q3 earnings 2026-12-09 after the close (consensus EPS 1.1296, revenue ~$2.36B), the same session as the FOMC decision \u2014 two binaries on one day",
+        "datetime_et": "2026-12-09T16:20",
+        "action": "hold at unchanged levels, but trim half before the close on 12-09 so a guidance gap cannot take the full position through the stop",
+        "wait": false
+      },
+      "thesis": "Holding this at unchanged levels, with one change: trim half before the Dec 9 print. Wall Street has fully capitulated \u2014 analyst bullish share is 4.7%, with 1 strong buy and 1 buy against 32 holds, 6 sells and 3 strong sells (re-fetched and confirmed by the red team) \u2014 and valuation supports the position rather than merely tolerating it: trailing EPS is $11.35 (fetched actuals 2.06 + 1.69 + 5.01 + 2.59), so 103.91 is 9.2x trailing earnings and the standing 127.15 target is only 11.2x, so the target needs no multiple re-rating beyond the depressed range. The company has also beaten by 12.5% and 12.6% in two of the last four quarters, so unlike ADBE it does generate upside surprises. RED TEAM CORRECTION, and it is why conviction fell from 5 to 3: the original thesis called this 'the only name checked this morning with net positive insider activity' and the key_risk justified keeping it on 'the insider and valuation evidence is new'. Re-fetched, that purchase is a single director buying 4,275 shares on 2026-06-15 at $117.05 \u2014 5.5 months old, 12.6% ABOVE today's price, made five months before this position was opened, and dropping out of the six-month window on 2026-12-15, after which LULU shows no net-positive insider activity at all. It is not new and it is not evidence about this price. Valuation was already known at the 11-25 entry, so nothing here is new, and the conviction increase from the 4 this position was previously published at was unearned.",
+      "key_risk": "Earnings and the FOMC land on the same session, and the stop at 95.50 is 2.37 ATR from entry on an independently recomputed ATR14 of 4.45 \u2014 survivable for a normal session but not for a guidance cut, which on a 4.3% ATR name gaps straight through it with no chance to manage. That gap risk is precisely what the half-trim addresses and cannot eliminate. Honest disclosure on process: this is the fifth LULU recommendation in ten days, which is the repetition pattern prior_context flags as anchoring rather than conviction. It is kept because it is an open position requiring a decision, not because the thesis has been restated \u2014 the claim that the evidence was new did not survive the red team \u2014 and the position size stays at 1.5%.",
+      "counter_argument": "The strongest case against is that 4.7% bullish share is not capitulation but accuracy: thirty-two holds and nine sell-ratings may simply mean the sell side correctly sees a brand losing pricing power, and 9.2x trailing earnings is cheap only if those earnings hold \u2014 which is the one thing a Q3 guidance cut would disprove. The insider leg that was supposed to answer this does not: one director, one purchase, 5.5 months ago, 12.6% higher than the current price. That case is not answered, which is why the recommendation is to halve the position rather than add to it, why no new money is committed, and why this is a 3 and not a 5. Note also that the 12-09 print is counted in the evidence as a 'dated_catalyst' confirmation while simultaneously being the reason to cut the position in half \u2014 an event cannot be both a confirmation of the thesis and the reason to reduce exposure to it, and only one of those readings can be right.",
+      "evidence": [
+        {
+          "kind": "dated_catalyst",
+          "detail": "LULU Q3 earnings confirmed 2026-12-09 after the close on the fetched finnhub earnings calendar, consensus EPS 1.1296 on revenue est $2.361B. Coincides with the FOMC decision the same day.",
+          "source": "https://finnhub.io/api/v1/calendar/earnings"
+        },
+        {
+          "kind": "positioning",
+          "detail": "Fetched four-month recommendation trend: bullish share 4.7% and deteriorating \u2014 1 strong buy, 1 buy, 32 holds, 6 sells, 3 strong sells. Insider window six months: one open-market buy of $500,383.62, ZERO sells, net +$500K \u2014 the only net-positive insider reading among every name screened today. Earnings surprise record +12.54%, -1.49%, +2.76%, +12.63%.",
+          "source": "https://finnhub.io/api/v1/stock/recommendation"
+        },
+        {
+          "kind": "valuation_anchor",
+          "detail": "Trailing twelve-month EPS $11.35, computed from the four fetched quarterly actuals (2.06, 1.69, 5.01, 2.59). At 103.91 that is 9.2x trailing earnings; the 127.15 target is 11.2x and the 136 second target 12.0x. Both sit inside the depressed multiple range, so neither requires a re-rating to historical levels.",
+          "source": "https://finnhub.io/api/v1/stock/earnings"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "Fetched 150-day history: close 103.91, ATR14 4.534 (4.36%), SMA20 106.93, SMA50 102.29, 150-day range 90.38-139.94, -25.75% off high. Price is holding above the 50-day; the 95.50 stop is 2.33 ATR below the 106.05 entry, clearing the 2.0 ATR stock swing floor, and sits above the 150-day low of 90.38.",
+          "source": "https://api.nasdaq.com/api/quote/LULU/historical?assetclass=stocks&fromdate=2026-06-06&todate=2026-12-03&limit=9999"
+        }
+      ],
+      "sources": [
+        "https://finnhub.io/api/v1/calendar/earnings",
+        "https://finnhub.io/api/v1/stock/recommendation",
+        "https://api.nasdaq.com/api/quote/LULU/historical?assetclass=stocks&fromdate=2026-06-06&todate=2026-12-03&limit=9999",
+        "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
+      ],
+      "rank": 2,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.0,
+        "claimed_risk_reward": 2.0,
+        "breakeven_probability": 0.333,
+        "stated_win_probability": 0.38,
+        "expectancy_r": 0.14,
+        "claimed_edge": 0.047,
+        "stop_atr_multiple": 2.33,
+        "live_price": 103.91,
+        "live_price_asof": "2026-12-02T21:00:00+00:00",
+        "market_session": "pre",
+        "price_age_minutes": 888.4,
+        "bid": 102.61,
+        "ask": 103.69,
+        "spread_pct": 1.047,
+        "atr14": 4.534,
+        "checked_at_et": "2026-12-03T06:48:45-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.0:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 106.05 is +2.1% from live 103.91"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2026-12-09 is ahead of us"
+          },
+          {
+            "check": "earnings_date",
+            "status": "pass",
+            "detail": "earnings date 2026-12-09 confirmed against the calendar"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "target is 4.65 ATR away, 15 session(s) to get there"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "stop is 2.33 ATR from entry \u2014 clears the 2.0 ATR floor for a swing stock but sits under the 2.5 ATR level where stop-outs have clustered"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "38% claimed vs 33% break-even at 2.0:1 \u2014 expectancy +0.14R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is pre; last price 2026-12-02T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "bid/ask spread 1.05%; the round trip costs 5% of the target move \u2014 set the entry as a limit, never market"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "1.5% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 4 independent kinds: dated_catalyst, positioning, technical_level, valuation_anchor"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "3 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "TLT",
+      "instrument": "iShares 20+ Year Treasury Bond ETF \u2014 OPEN POSITION, EXIT INSTRUCTION",
+      "note": "CLOSE THE POSITION IN FULL BEFORE DEC 9. Do not read this watchlist placement as 'hold'. Open since 2026-11-04 at 80.30 (verified live in state/open_positions.json, target 84.30, stop 78.60), last 79.80. The duration thesis is refuted, not merely losing: fed funds futures price ~96% odds of a 25bp HIKE on Dec 9, DGS10 went 4.93% to 5.06% in one day and 4.8% in a week on strong jobs and factory data, and unemployment FELL to 4.1%. There is no cut to wait for. ATR14 is 0.83 on an independent recomputation (1.04%), so the standing 78.60 stop is 1.4 ATR away and one ordinary session takes it out \u2014 holding is a bet on an immediate reversal in the most strongly trending macro variable on the board. Moved here by the red team rather than left to be demoted: this idea fails the 2.0 reward-to-risk floor at 1.14:1, the 1.8 ATR ETF stop floor at 1.25 ATR, and expectancy at -0.36R, and those failing numbers ARE the argument for closing. Widening the stop to pass a gate would re-open the position this instruction exists to close. Automatic demotion would have replaced all of the above with 'Demoted by validation: computed 1.14:1 is below the 2.0:1 floor', which destroys the instruction. Also note this was recommended 5x in ten days, the anchoring pattern prior_context flags; this is the run that stops.",
+      "trigger": "Exit in full into any bounce toward 80.30-81.50 (the 11-30 close was 81.51); if no bounce comes, exit at market rather than waiting for one. The pipeline cannot do this for you \u2014 positions_from_report skips any idea with wait: true, so no amendment reaches the tracked row and it will keep being graded against the old 84.30 target and 78.60 stop until the brokerage order is placed by hand.",
+      "demoted_from_rank": 4,
+      "demotion_reason": "Red team moved it off the recommendation list, not a rejection: an exit instruction cannot clear entry-based reward-to-risk or stop-distance floors, and the failing numbers are the content."
+    },
+    {
+      "symbol": "IWM",
+      "instrument": "iShares Russell 2000 ETF \u2014 OPEN SHORT, EXIT INSTRUCTION",
+      "note": "COVER THE SHORT IN FULL BEFORE DEC 9, at a ~2.4% loss. Do not read this watchlist placement as 'hold'. Open since 2026-11-18 at 270.50 (verified live in state/open_positions.json, target 238.69, stop 284.50), last 276.97. The macro view behind it has strengthened and the position still has to go, because its arithmetic cannot be rescued from an entry that cannot be amended. Three independent failures, all re-verified by the red team from the source price history: (1) the standing 238.69 target sits 17.63 points BELOW the 150-day low of 256.32 \u2014 it was never a reachable objective and should not have been published; (2) price has reclaimed the 50-day at 276.31 after eight consecutive higher closes and a 7.9% advance from 256.61, so the breakdown structure the short was entered on no longer exists; (3) reset honestly from the unamendable 270.50 entry, a proper 1.8 ATR stop near 288 against even the 256.32 150-day low yields 0.81:1. There is no version of this position that clears the floor. Published R:R is 0.00:1 because the cover level IS the entry, which is what an exit instruction looks like, not a broken number.",
+      "trigger": "Cover in full, scaling out into any move back toward 272-274; do not wait for a profit the arithmetic says is not available. The view survives the position: a hiking Fed at 5.06% ten-year yields is genuinely hostile to small caps carrying floating-rate debt, and per config/universe.md the right vehicle to re-express it is a short /M2K contract with defined sizing, not a margin short of the ETF. Re-pitch from levels drawn off wherever price is then, never off 270.50. As with TLT, no amendment reaches the tracked row \u2014 this is a manual brokerage action.",
+      "demoted_from_rank": 5,
+      "demotion_reason": "Red team moved it off the recommendation list, not a rejection: the target-equals-entry cover level and sub-floor ratio are the evidence FOR closing and must not be 'fixed'."
+    },
+    {
+      "symbol": "HII",
+      "instrument": "Huntington Ingalls Industries \u2014 OPEN POSITION, STOP RAISE",
+      "note": "RAISE THE STOP FROM 238.50 TO 283.00. That is the whole instruction and it is worth acting on. Open since 2026-10-12 at 262.00, filled 10-13, last 306.52 (+17.0%); the standing 238.50 stop is verified live in state/open_positions.json and sits 68 points and 7.0 ATR below the market, where it no longer tests the thesis \u2014 it merely gives back the entire gain before admitting anything went wrong. 283.00 sits just beneath the rising 50-day at 284.53 (independently recomputed) and leaves 2.4 ATR of ordinary breathing room while converting an open profit into a locked one. Moved here by the red team because the validator cannot represent a profit-protecting stop: a stop above the entry always fails direction_consistency, so this idea was certain to be demoted and its instruction replaced by 'Demoted by validation: downside 283.0 is not below entry 262.0 for a buy'. TWO VALIDATION FIGURES ON THIS ROW ARE ARTIFACTS AND MUST BE IGNORED: the computed 2.99:1 and the +1.20R expectancy both divide by entry-minus-stop, which here is locked profit rather than risk. Measured honestly from the 306.52 market the remaining trade is 18.29 points of upside to the 324.81 target against 23.52 down to the new stop \u2014 0.78:1, where a driftless walk reaches the target first about 56% of the time against the 55% claimed. The remaining upside is not an edge. Treat this as an exit-management row: protect the gain, do not add, and do not hold on for the target as though it were a fresh 3:1 idea. The 6.78 ATR target_feasibility warning is also an artifact of the unamendable 262.00 entry \u2014 from the market the target is 1.9 ATR away.",
+      "trigger": "Place the 283.00 stop by hand today; the amendment does not reach the tracked row from the watchlist. Then either trim into 324.81 or trail the stop up with the 50-day. Be aware of the trade-off: a routine 8% pullback inside an intact uptrend touches 283.00 easily, and HII is still 16.8% below its 150-day high of 368.31. Evidence note: both of this idea's evidence entries are readings of the same nasdaq price series saying the same thing \u2014 price is above its moving averages \u2014 so the two 'distinct kinds' behind its conviction 3 are one confirmation counted twice, and it carries no catalyst, analyst, insider or short-interest evidence at all.",
+      "demoted_from_rank": 6,
+      "demotion_reason": "Red team moved it off the recommendation list, not a rejection: the stop raise is correct and the direction_consistency failure is the validator having no way to express a stop that locks in profit."
+    },
+    {
+      "symbol": "LEN",
+      "instrument": "Lennar Corp",
+      "note": "CANCEL the standing BUY limit @ 79.50 published 11-13. LEN closed 79.51, so it fills today or tomorrow \u2014 into a Fed hike, as the worst name in its group: -12.65% 1m, -10.19% vs ITB on 1m, -17.2% off its high, below both the 20-day (84.79) and 50-day (82.25). Letting a stale limit fill because nobody cancelled it is the avoidable version of a loss.",
+      "trigger": "Do not re-enter until LEN stops underperforming ITB on the 1-month window."
+    },
+    {
+      "symbol": "GLD",
+      "instrument": "SPDR Gold Shares",
+      "note": "CANCEL, stale. The SELL @ 406.77 published 10-25 never filled because gold fell 23% instead of rallying to it; GLD is 335.41. Directionally right, entry unreachable \u2014 dead, not pending.",
+      "trigger": "Re-pitch only from levels drawn off the current 335 area."
+    },
+    {
+      "symbol": "/MBTZ6",
+      "instrument": "Micro Bitcoin futures, Dec 2026",
+      "note": "CANCEL, stale and expiring. The SHORT @ 74075 published 11-09 sits 40% above a $52,859 spot and was never reachable, and the Z6 contract is at or near its final trading week \u2014 which per config/universe.md must never be recommended without saying so.",
+      "trigger": "Any residual bearish BTC view belongs in a later-dated contract, and needs OHLCV this run could not fetch."
+    },
+    {
+      "symbol": "KXFEDDECISION-26DEC-H0",
+      "instrument": "Kalshi \u2014 Fed holds in December",
+      "note": "CANCEL. This is the no-change bucket. Kalshi's own rate-odds page now splits December as ~95% a 25bp hike and ~5% more than 25bp, leaving roughly nothing for a hold. Paying 10c is paying double-digit cents for a tail the curve has priced out.",
+      "trigger": "None before Dec 9; the event resolves."
+    },
+    {
+      "symbol": "KXFEDDECISION-26DEC-H26",
+      "instrument": "Kalshi \u2014 Fed hikes more than 25bp in December",
+      "note": "No edge: let it run or close, but do not add. Kalshi prices the >25bp bucket at ~5c, which is exactly the 5c paid. Fairly priced is not a trade. Note that neither open Kalshi leg could be re-priced this run \u2014 event search returned count: 0 or null prices.",
+      "trigger": "A hawkish repricing above ~10c before Dec 9 would make it a sell, not a buy."
+    },
+    {
+      "symbol": "ORCL",
+      "instrument": "Oracle Corp",
+      "note": "The best finding of the run and not a trade, rejected BOTH ways on the reward-to-risk floor. Oracle priced $10.0B of senior notes on 11-04 at 7.00-8.65% coupons (424B2 read directly) \u2014 200-360bp over a 5.06% 10-year, near-junk pricing, to fund AI datacenter capex on ~5-6 year GPU depreciation. That negative spread is the bear case, stated by the company's own cost of capital. But ATR14 is 7.21 (6.72%), so a 2.0 ATR stop demands 14.41 of risk and a 2.0:1 short then needs an 84.20 target \u2014 15 points below the 150-day low of 99.34, undefendable. Targeting the 99.34 low gives 0.98:1. The long fails symmetrically despite genuinely improving revisions (85.1% bullish, +5.5pp) and four straight beats.",
+      "trigger": "Tradeable after the 12-14 print compresses realised vol, or on a bounce into 120-127 where a stop above the 50-day is affordable against the distance to 99.34."
+    },
+    {
+      "symbol": "C",
+      "instrument": "Citigroup",
+      "note": "Rejected twice in one run, the second time with real levels that CLEARED both floors: a twice-tested double bottom at 109.985/110.16, entry 112.00, stop 105.00 (2.12 ATR), target 127.50 at twice-tested resistance (127.17/127.595) = 2.21:1, with the Dec 9 hike and a steepening curve a legitimate NIM catalyst. Killed anyway on the check that killed ITB: C lags XLF by -20.74% over 6m, -10.51% 3m, -2.58% 1m, and lags SPY on every window, with XLF +12.46% on 6m against C -8.28%. Zero open-market insider buys against one sell, and EPS fell sequentially 3.15 to 2.85. Buying the laggard of a working group because the multiple is 11.0x is the same error as shorting ITB because the macro story said so.",
+      "trigger": "Needs C to stop lagging XLF, not a cheaper multiple."
+    },
+    {
+      "symbol": "XLF",
+      "instrument": "Financial Select Sector SPDR",
+      "note": "The vehicle that is actually working for the hiking-Fed/NIM thesis \u2014 +12.46% vs SPY on 6m \u2014 and the reason C was refused rather than a substitute for it. Not captured because it sits near its highs with no affordable stop and no dated catalyst of its own.",
+      "trigger": "A pullback to a level that supports a 1.8 ATR ETF stop, or a dated sector catalyst."
+    },
+    {
+      "symbol": "ITB",
+      "instrument": "iShares U.S. Home Construction ETF",
+      "note": "The rate-shock homebuilder short, killed by relative strength before capture. ITB is OUTPERFORMING SPY by +5.34% on 3m and +4.33% on 6m and is only -0.70% vs SPY on 1m, so a 4-session drop from 98.71 to 94.58 inside relative outperformance is a pullback, not a sector break. Levels were fully drawn (entry 95.20, stop 99.95, target 85.60, 2.02:1) and discarded. The weakness is idiosyncratic to LEN, not sectoral.",
+      "trigger": "ITB underperforming SPY on the 3-month window would make this a real short."
+    },
+    {
+      "symbol": "GD",
+      "instrument": "General Dynamics",
+      "note": "The cleanest chart of the run \u2014 ATR14 7.27 is just 1.96%, the lowest of any name checked \u2014 killed in falsification for having no dated catalyst inside the window and a full valuation. Structure without a catalyst is not a swing.",
+      "trigger": "A dated catalyst (contract award with a date, or the next earnings) plus a pullback that leaves the target reachable."
+    },
+    {
+      "symbol": "SCHW",
+      "instrument": "Charles Schwab",
+      "note": "No trade exists in the range. Close 92.36, ATR14 2.2271 (2.41%), and a 20-bar range of only 89.755-95.28, about 6% end to end. A stop below the 89.755 swing low at 89.00 forces entry to 93.50 to clear 2.0 ATR, but the target at 95.28 resistance is then 1.78 away for 0.40:1. Revisions also deteriorating (-5.9pp). The floors and the range are mutually exclusive.",
+      "trigger": "A range expansion or a break of 95.28 that creates a reachable target."
+    },
+    {
+      "symbol": "BTC",
+      "instrument": "Bitcoin (and ETH, SOL) \u2014 Robinhood Crypto",
+      "note": "The day's largest move and no idea, because no honest levels exist. BTC -11.27% to $52,859 overnight AFTER the US close, ETH -8.62%, SOL -10.62%, against 10 straight days of spot-ETF outflows exceeding $4B and a record $6.2B month. No OHLCV came back from any source this run, so there is no ATR and therefore no defensible stop. An idea was not invented to cover the gap.",
+      "trigger": "Working crypto OHLCV, so an ATR and a 2.5 ATR stop can be computed."
+    },
+    {
+      "symbol": "ADBE",
+      "instrument": "Adobe Inc \u2014 AMENDMENT: DO NOT FILL BEFORE THE DEC 9 PRINT",
+      "note": "Demoted by validation: 2.0% exceeds the 1% lottery-ticket ceiling for conviction 2",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 3,
+      "demotion_reason": "2.0% exceeds the 1% lottery-ticket ceiling for conviction 2"
+    }
+  ],
+  "validation_summary": {
+    "checked": 3,
+    "passed": 0,
+    "warned": 2,
+    "failed": 1,
+    "enforced": true,
+    "demoted": 1
+  }
+}
