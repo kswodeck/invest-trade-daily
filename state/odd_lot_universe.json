@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T05:31:03-05:00",
-  "last_run_at": "2026-12-04T05:31:03-05:00",
+  "updated_at": "2026-12-04T18:33:56-05:00",
+  "last_run_at": "2026-12-04T18:33:56-05:00",
   "discovery_error": null,
   "open": [
     {
@@ -170,7 +170,7 @@
       "status": "rejected",
       "tier": null,
       "rejections": [
-        "spread -17.62% below the 1.5% floor"
+        "spread -17.47% below the 1.5% floor"
       ],
       "risk_flags": [
         "market_price_above_offer",
@@ -218,14 +218,14 @@
       "withdrawal_deadline": "2026-12-10",
       "withdrawal_basis": "expiration_date",
       "max_shares_sought": null,
-      "market_price": 5.22,
-      "price_asof": "2026-12-03T21:00:00+00:00",
+      "market_price": 5.21,
+      "price_asof": "2026-12-04T21:00:00+00:00",
       "price_source": "finnhub",
-      "spread_pct": -0.176245,
-      "capital": 516.78,
+      "spread_pct": -0.174664,
+      "capital": 515.79,
       "days_to_expiry": 6,
-      "annualized": -10.721584,
-      "gross_profit": -91.08,
+      "annualized": -10.6254,
+      "gross_profit": -90.09,
       "avg_volume_30d": 105675
     },
     {
@@ -2899,14 +2899,17 @@
   ],
   "funnel": {
     "queries": 96,
-    "pages": 96,
-    "raw_hits": 133,
+    "pages": 94,
+    "raw_hits": 115,
     "filings": 22,
     "documents": 45,
     "window": "2026-09-20..2026-12-04",
     "slices": 4,
-    "failed_queries": 0,
-    "failures": [],
+    "failed_queries": 2,
+    "failures": [
+      "SC TO-T/A \"odd lots\" 2026-12-04..2026-12-04: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lots%22&forms=SC+TO-T%2FA&dateRange=custom&startdt=2026-12-04&enddt=2026-12-04",
+      "SC TO-I \"odd-lot\" 2026-11-09..2026-12-03: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd-lot%22&forms=SC+TO-I&dateRange=custom&startdt=2026-11-09&enddt=2026-12-03"
+    ],
     "rejected_by": {
       "no odd-lot language": 5,
       "no ticker": 5,
