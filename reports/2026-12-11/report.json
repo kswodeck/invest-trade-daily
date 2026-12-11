@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-11",
+  "generated_at_et": "2026-12-11T06:23:50-05:00",
+  "research_minutes": 59,
+  "truncated": false,
+  "data_quality_notes": "RESEARCH WAS NOT TRUNCATED. The research phase logged a RESEARCH COMPLETE block at 07:00 ET after running 06:01-07:00 (~59 minutes), so the four ideas below are the whole of what cleared the bar, not a trimmed selection.\n\nSHAPE OF TODAY, AND THE WARNING THAT GOES WITH IT. Only ONE of these four is a new idea (UUP). The other three are position management on a book of 19 open positions that the 2026-12-09 FOMC reframed: an exit (LEN), a reaffirmation (ITB), and a risk amendment that supplies a stop to a position carrying none (CAG). That is where the value was today and it is not an apology for the count.\n\nCORRELATION \u2014 THIS REPORT IS ONE MACRO BET WORN THREE WAYS. UUP long (the rate differential), the LEN exit (the rate path hitting mortgages) and the ITB short (the same, one level up) all trace to a single driver: the Dec 9 hike and the 2027 dot path. That is AT the 3-idea correlation cap, and OVER it across the whole book, where the live IWM short and TLT long are the same trade again. If the Dec 9 hawkishness is walked back in January \u2014 and it might be: RBC called the projections \"benign\", one member saw two cuts, and Chair Warsh submitted no dot at all \u2014 four or five positions go wrong together. Size accordingly. CAG is the only idea here on an unrelated driver (GLP-1 volume loss and private-label share in packaged food).\n\nPRICES. Every price in this report is the 2026-12-10 regular-session close, asof 2026-12-10T21:00Z, ~860 minutes old, session `pre`. At 06:00 ET that is the freshest HONEST equity price available \u2014 a closed market, not stale data. Re-quoted at synthesis and unchanged from research. No futures or options-implied price was obtainable at all (see failed sources).\n\nREWARD-TO-RISK CLUSTERING \u2014 FLAGGED, WITH THE DISTINCTION THAT MATTERS. UUP recomputes to 2.07 and ITB to 2.05, both barely above the 2.0 swing floor, which is the signature of targets fitted to clear the bar. I do not believe that is what happened here and the stops are the reason: UUP's is 3.27 ATR from entry and ITB's 2.19 ATR, against a 1.8-ATR ETF floor \u2014 both deliberately WIDE, so the modest ratio comes from a conservative target rather than a walked-in stop. ITB's levels are inherited unchanged from its 2026-12-08 publication and were not re-cut today. Research explicitly refused to tighten ITB's stop to 97.50 to improve the optics. Read the thin ratios as thin ratios, not as arithmetic.\n\nCAG'S TARGET IS NOT DEFENDED. Its 3.18 ratio rests on a 19.48 target inherited from November that sits above the stock's own 120-day range high. On the honest nearby level the ratio is 1.46 and the idea fails. It is ranked LAST for that reason rather than first on the nominal number, and it is published only because the live position has no stop four sessions before a print. The red team should re-derive the target or demote this.\n\nRANKING. Conviction first, then recomputed reward-to-risk, with catalyst proximity breaking same-horizon ties. LEN and UUP are both conviction 4; LEN takes rank 1 on the nearer catalyst (Dec 16 earnings, three sessions) since an exit has no ratio to compare, and because closing a position that fights the regime is the more time-sensitive action. CAG is demoted below ITB on the unverified-ratio point above.\n\nDELIBERATELY NOT PUBLISHED. ORCL \u2014 7.25% ATR two sessions before a Dec 14 print; an honest 2.0-ATR stop is 14.5% of the price and the 2:1 floor then needs a 29% move, and the information that decides it is disclosed on Dec 14. Wait for the print. MU \u2014 9.75% ATR, a 10% single-session range on Dec 10; the required stop is wider than the thesis. Gold short \u2014 the setup reads well and the hiking Fed is a real-rate headwind, but with an honest stop above both the Dec 9 reversal high and the SMA50 the floor demands a target BELOW the 150-day range low; targeting the range low instead gives 1.61 and fails. The idea was dropped, not re-shaped. No crypto \u2014 the lane already moved 37% without us, Robinhood Crypto cannot short, and the long side of a 37% downtrend into a hiking Fed and a 120-day-high dollar is not supportable. No futures at all.\n\nAWAITING-ENTRY ORDERS WITHDRAWN. TBF BUY @ 26.10 (published 2026-12-04) is withdrawn: the Dec 9 hike went against it, the market is bull-flattening, TBF closed 25.49 moving away from the entry, and it directly opposed our own live TLT long. /MBTZ6 SHORT @ 74,075 (2026-11-09) is withdrawn and must not be republished at any price \u2014 BTC is 36.8% below that entry and Z6 is the December contract at or inside its final trading week. The two KXFEDDECISION-26DEC event contracts are MOOT: the December FOMC has already happened. Research initially had the duration contradiction pointing the wrong way at 06:16 and corrected it at 06:29 on fetched history; the corrected read (TLT is the position the regime helps, TBF is the one to withdraw) is what stands.\n\nFAILED SOURCES, ALL FOUR OF THEM MATERIAL. (1) `market_data.py macro` timed out twice (120s and 280s) \u2014 there is NO VIX, DXY, FRED or rates block in this run and the macro picture below was reconstructed from ETF quotes. (2) `market_data.py quote MGC=F GC=F` timed out \u2014 no fetched price exists for any futures contract, so no Robinhood Derivatives idea could be levelled without inventing a number, and that is a coverage gap rather than a judgement that futures were unattractive. (3) `market_data.py implied` returned 401 from yahoo-options \u2014 the \"is my target inside what the market prices\" test in config/strategy.md went UNRUN on every name here. (4) `market_data.py events` is broken: \"Fed\" returned a tennis match and \"inflation\"/\"CPI\" returned nothing, so the event-contract lane was unsearchable. Gold's move is quoted from GLD's own fetched close (-4.13%) because press relays conflicted between -4% and -1.7%.\n\nOPEN POSITIONS NOT REVIEWED. 15 of 19 got no individual work: PFE, KHC, OXY, HII, ABT, RTX, XLU, CVS, XLV, HUN, DKS, IWM, VZ, AAPL, ADBE. The macro read applies to all of them but no levels or news were pulled. Three need it next run: ADBE (published 5x in 10 days, -4.5%, and carried with no stop \u2014 the same defect CAG's amendment fixes, unaddressed purely for want of time), HII (+17.6%, the book's best position, no trailing-stop review), and the queued KMX order, which prints Dec 17 bmo at 50.04 against a 50.77 entry. TLT and ITB were reviewed and both are HOLD with levels unchanged; TLT was not republished because an unchanged hold needs no amendment and it has already appeared 4x in 10 days.\n\nTRACK RECORD CONTEXT. 5 of 50 closed trades hit target (10%), average -5.7%. At n=50 that is no longer dismissible as noise. The stock lane is the worst and most used (2/36, 6%, avg -7.2%) against ETFs at 3/14 (21%, -1.9%), and conviction is monotonic in the right direction (2: 0/7; 3: 10%; 4: 18%), which says the evidence count is the one thing working. The bar on new long single-stock swings was raised for exactly that reason, and it is part of why only one new idea cleared today \u2014 an ETF, not a stock.\n\nRED TEAM (phase 2c). Cut 2 of 4; two ideas survive. CAG killed: the 19.48 target is inherited and undefended, above the 120-day range high of 16.735 and 8.56 ATR out, so the printed 3.18 ratio is not a real number \u2014 and the stronger finding is that it cannot be rescued, since clearing the 2.0 floor from the 14.40 fill with the 12.80 stop needs a 17.60 target that is itself above the range high. Both its sources 404, so it also carried no external source. Its 12.80 stop instruction is preserved in the watchlist note and must be set by hand, because a watchlist row does not reach state/open_positions.json. The 11.16% spread the validator failed it on is a pre-market artifact on a $169M/day name and was NOT a reason to cut. LEN demoted but UPHELD: the exit is right and should be executed this morning. It cannot be a recommendation row, for two reasons the research phase did not see. As direction 'sell' against a live 'buy' position, merge_report keys on (symbol, direction) and would have opened a phantom LEN short at 75.84 with no target and no stop \u2014 a position that never closes, in a tracker whose whole point is that one row is one position. Published as 'buy' instead it would have amended the live long to target null and stop null, deleting the 71.78 stop that is currently the only thing protecting it. And with null levels it draws three validator FAILs, so Phase 2d would have demoted it regardless under 'entry or target is missing'. The red team demoted it deliberately so the instruction and its reason survive rather than an automatic note. One factual correction: LEN is one of ITB's three largest holdings at roughly 8-10%, not its top two. UUP kept, conviction 4 -> 3, and its catalyst was false: it was dated 2026-12-09, a meeting that has already happened, which the validator failed it on correctly. Re-pointed at no forward date rather than at an invented one, since this run verified no econ calendar. The conviction cut is for the duplicate confirmation (relative strength and the 120-day range high are one fact, price going up) and for the unsourced foreign half of the rate differential. ITB kept unchanged at conviction 3 \u2014 it was already honestly discounted, its stop at 2.19 ATR was explicitly refused a tightening to 97.50 that would have flattered the ratio, and its counter-argument states the strongest objection against it without answering it away. CORRELATION, RESTATED. The report called itself 'one macro bet worn three ways, AT the 3-idea cap'. That overstated it in one direction and understated it in another. An EXIT of a position that fights the regime REDUCES correlated exposure rather than adding to it, so LEN never belonged in the count: the published correlated exposure is two ideas, UUP long and ITB short. But the book-level read was sign-flipped \u2014 the live TLT long is the OFFSET to ITB's named key risk, not 'the same trade again', because TLT rallies in exactly the bull-flattener that kills a homebuilder short. The live IWM short is the correlated one. This is the same duration confusion the research log records itself making at 06:16 and correcting at 06:29, so it is worth being precise about: the book is concentrated on the front end and internally hedged on the long end. NOT CUT FOR: thin ratios. UUP at 2.07 and ITB at 2.05 sit just over the floor, and the report pre-empted the obvious objection correctly \u2014 both stops are deliberately wide (3.27 and 2.19 ATR), so the modest ratios come from conservative targets rather than walked-in stops. Read them as thin ratios. STALE VALIDATION BLOCKS. The `validation` blocks and `validation_summary` on this file predate these edits and still describe four ideas; Phase 2d recomputes both from source.",
+  "market_context": {
+    "summary": "A hawkish-Fed regime break. On 2026-12-09 the FOMC HIKED 25bp to 4.00-4.25% unanimously 12-0 and lifted its own end-2027 median dot to 4.6% from 4.1% \u2014 two more hikes dotted, with nearly half of officials at three \u2014 while revising both growth and core inflation forecasts higher. Chair Warsh said further action was needed and gave no forward guidance. The next session, 2026-12-10, was a broad liquidation rather than a rotation: SPY -2.93%, QQQ -3.23%, IWM -3.05%, GLD -4.13%, XLE -1.64%, XLV -2.27%, XLU -1.92% \u2014 and every one of them closed at or within a tick of its day low. The signature is the point. Gold falling 4% alongside stocks is not a growth scare, because in a growth scare gold rallies; equities down, gold down, dollar +1.17% to a 120-day high and TLT up only 0.59% is a real-rate and liquidity shock with cash the only bid. XLU failing to outperform confirms it was not a defensive rotation. S&P 500 cash closed 7,046 (-2.91%), described as the broadest US sell-off in over a year, and 118 points below the 7,164 line a Goldman desk note put on CTAs flipping to sellers \u2014 so on that framing the systematic seller is live. Co-drivers cited alongside the Fed: hot inflation data, and AI-capex financing doubt after construction was paused on an Nvidia-backed datacenter. Nasdaq 100 futures fell a further 1.2% overnight, so the tape is not stabilising into today. The one genuine cross-current, and it cuts against the simple hawkish read: the LONG end is rallying, not selling off. TLT has risen eight sessions straight to 81.55 and was one of only two things in the macro sample to close green on Dec 10. The market is bull-flattening \u2014 reading a credible hiking Fed as inflation-killing, bidding duration and selling the front end. That is the specific way a short-the-rate-sensitives trade loses while the rate thesis is nominally right.",
+    "regime": "risk-off",
+    "levels": {
+      "spx_cash": 7046,
+      "spy": 703.5,
+      "qqq": 632.6,
+      "iwm": 264.13,
+      "gld": 338.14,
+      "uup_dollar_proxy": 30.27,
+      "tlt": 81.55,
+      "xle": 61.79,
+      "uso": 136.33,
+      "btc": 46823,
+      "eth": 1460.88,
+      "sol": 57.24,
+      "fed_funds_target": "4.00-4.25% (hiked 25bp 2026-12-09)",
+      "end_2027_median_dot": "4.6% (from 4.1% in September)",
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "levels_note": "VIX, DXY, US10Y and all FRED series are null because market_data.py macro timed out twice. ETF closes are the 2026-12-10 regular session; crypto is live from coingecko."
+    },
+    "econ_calendar": [
+      {
+        "event": "ORCL Q2 earnings (after close) \u2014 the week's largest single-name catalyst and the AI-financing stress point; first close below $100 since May 2023, ~$156B debt, CDS pricing higher default odds",
+        "datetime_et": "2026-12-14T16:05",
+        "importance": "high",
+        "consensus": "est EPS 1.9338 on est revenue 21.75B"
+      },
+      {
+        "event": "GIS Q2 earnings \u2014 packaged-food read-across ahead of CAG",
+        "datetime_et": "2026-12-15T07:00",
+        "importance": "medium",
+        "consensus": "est EPS 0.9483"
+      },
+      {
+        "event": "LEN Q4 earnings (after close) \u2014 OPEN POSITION, rank 1 below is the instruction to be out before this",
+        "datetime_et": "2026-12-16T16:20",
+        "importance": "high",
+        "consensus": "est EPS 1.5028 on est revenue 8.93B"
+      },
+      {
+        "event": "NKE Q2 earnings (after close)",
+        "datetime_et": "2026-12-16T16:15",
+        "importance": "medium",
+        "consensus": "est EPS 0.3801"
+      },
+      {
+        "event": "KMX Q3 earnings (before open) \u2014 a queued awaiting-entry order at 50.77 meets this print; unreviewed this run and the most time-sensitive thing left undone",
+        "datetime_et": "2026-12-17T06:50",
+        "importance": "high",
+        "consensus": "est EPS 0.4653"
+      },
+      {
+        "event": "CAG Q2 FY27 earnings \u2014 OPEN POSITION, rank 4 below sets a protective stop before this",
+        "datetime_et": "2026-12-17T08:30",
+        "importance": "high",
+        "consensus": "est EPS 0.3477 on est revenue 2.951B"
+      },
+      {
+        "event": "MU Q1 earnings (after close) \u2014 rejected as untradeable on a 9.75% ATR, but a sector-wide volatility event",
+        "datetime_et": "2026-12-17T16:05",
+        "importance": "high",
+        "consensus": "est EPS 39.39"
+      },
+      {
+        "event": "ACN Q1 earnings (before open)",
+        "datetime_et": "2026-12-17T06:55",
+        "importance": "medium",
+        "consensus": "est EPS 3.9896"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "symbol": "UUP",
+      "instrument": "Invesco DB US Dollar Index Bullish Fund",
+      "asset_class": "etf",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "swing",
+      "conviction": 3,
+      "unit": "usd",
+      "last_price": 30.27,
+      "last_price_asof": "2026-12-10T21:00:00+00:00",
+      "price_source": "finnhub via market_data.py quote (2026-12-10 regular-session close)",
+      "entry": {
+        "ideal": 30.3,
+        "zone_low": 30.2,
+        "zone_high": 30.45,
+        "order_type": "stop_limit",
+        "condition": "only on a break and hold above 30.27, the 120-day range high; do not pay above 30.45"
+      },
+      "exit": {
+        "target": 31.25,
+        "target_2": 31.8,
+        "scale_plan": "trim half at 31.25, trail the remainder toward 31.80"
+      },
+      "stop": 29.84,
+      "position_size_pct": 3,
+      "risk_tier": "standard",
+      "requires_margin": false,
+      "avg_dollar_volume": 59010457,
+      "win_probability": 0.45,
+      "catalyst": {
+        "event": "NO DATED FORWARD CATALYST. The Dec 9 FOMC \u2014 25bp hike to 4.00-4.25%, unanimous 12-0, end-2027 median dot lifted to 4.6% from 4.1% \u2014 has ALREADY HAPPENED. This is a continuation trade on the front-end repricing that followed it, not a trade into an event. No forward date is given because this run's macro and econ calendar fetches failed (market_data.py macro timed out twice), so no next-FOMC or CPI date was verified, and none is invented here.",
+        "datetime_et": null,
+        "action": "Enter on a confirmed break and hold above the 30.27 range high; do not chase above 30.45. There being no dated catalyst, this is a trend-continuation entry and the 29.84 stop is the whole of the discipline \u2014 there is no event to hold through and no date on which the thesis gets resolved.",
+        "wait": false
+      },
+      "thesis": "The Fed hiked on Dec 9 and raised its own 2027 path, so US short rates are going up while the rest of the developed world is not following. UUP closed at 30.27 on 2026-12-10 \u2014 exactly its 120-day range high, 0.0% off high \u2014 on the single day SPY, QQQ, IWM, GLD, XLE, XLV and XLU all closed at or within a tick of their day lows, which is the cleanest relative-strength signature available in this tape.",
+      "key_risk": "A hawkish Fed that overtightens eventually breaks growth, and a growth scare sells the dollar rather than buying it. The position also carries a low-volatility problem in reverse: UUP ATR is only 0.46%, so the 0.46 stop is 3.3 ATR but still only 1.5% away, and a single sharp risk-on reversal day covers that distance.",
+      "counter_argument": "The strongest case against is that the dollar has already done the work: +8.3% over six months and +7.84% over three leaves it extended, and the Dec 10 session was a deleveraging day in which cash was simply the only bid \u2014 a mechanical flow, not a durable rate-differential trade. Two FOMC members are reportedly not on the hiking path and the chair submitted no dot, so the 4.6% median may not hold through January. RED TEAM ADDS TWO, AND LOWERED CONVICTION 4 -> 3 FOR THE SECOND. (1) The 31.25 target is 6.76 ATR away against a 6.0-ATR swing guide, which the validator flags. It is defensible, but only on one reading: the target is +3.1% from the 30.30 entry and UUP's realized one-month move was +3.84%, so the guide trips because a low-volatility grind-up has a small ATR relative to its own trend, not because the target is a fantasy. The honest consequence is that if the grind stops the trade is a scratch rather than a loss, and the 0.46 stop is 3.27 ATR but only 1.5% away, so one risk-on reversal day ends it. (2) The rate-differential claim is half-sourced. 'US short rates are going up while the rest of the developed world is not following' is the mechanism of the entire trade, and no ECB, BoJ or BoE policy path is cited anywhere in the evidence \u2014 the macro fetch failed, so this run holds no foreign rates data at all. The US half is sourced and the price confirms it; the foreign half is an assertion. Separately, the two price-based evidence items are ONE confirmation wearing two `kind` labels: 'outperforms SPY on 1m/3m/6m' and 'close 30.27 = the 120-day range high' are both 'the dollar is going up'. Neither item is deleted \u2014 both are fetched measurements \u2014 but they are counted once, which leaves two independent confirmations (the Dec 9 FOMC, and price strength) and supports a 3.",
+      "evidence": [
+        {
+          "kind": "positioning",
+          "detail": "Measured relative strength: UUP +3.84%/+7.84%/+8.30% on 1m/3m/6m against SPY -6.19%/-7.95%/-4.64%, outperforming on all three windows",
+          "source": "https://github.com/local/market_data.py#relstrength-UUP-peer-SPY"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "Fetched 120-day history: close 30.27 = range_high 30.27, pct_off_high 0.00; SMA20 29.772, SMA50 29.3142, range_low 27.8701, ATR14 0.1406. The December base runs 29.90-30.27 and a measured move off it projects 31.25",
+          "source": "https://github.com/local/market_data.py#history-UUP-120d"
+        },
+        {
+          "kind": "dated_catalyst",
+          "detail": "FOMC 2026-12-09: 25bp hike to 4.00-4.25%, unanimous 12-0; end-2027 median dot 4.6% vs 4.1% in September; growth and core inflation forecasts both revised higher",
+          "source": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        }
+      ],
+      "sources": [
+        "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+        "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+        "https://macroodds.com/blog/fed-dot-plot-december-2026"
+      ],
+      "rank": 1,
+      "risk_reward": 2.07,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.07,
+        "claimed_risk_reward": 2.07,
+        "breakeven_probability": 0.326,
+        "stated_win_probability": 0.45,
+        "expectancy_r": 0.381,
+        "claimed_edge": 0.124,
+        "stop_atr_multiple": 3.27,
+        "live_price": 30.27,
+        "live_price_asof": "2026-12-10T21:00:00+00:00",
+        "market_session": "pre",
+        "price_age_minutes": 871.9,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": 0.1406,
+        "checked_at_et": "2026-12-11T06:32:06-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.07:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 30.3 is +0.1% from live 30.27"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "warn",
+            "detail": "no date given for a timed idea"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "warn",
+            "detail": "target is 6.76 ATR away, 15 session(s) to get there \u2014 beyond the 6.0 ATR guide for swing, likely optimistic"
+          },
+          {
+            "check": "stop_distance",
+            "status": "pass",
+            "detail": "stop is 3.27 ATR from entry, clear of the 2.25 ATR guide for a swing etf"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "45% claimed vs 33% break-even at 2.07:1 \u2014 expectancy +0.38R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is pre; last price 2026-12-10T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "3% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 3 independent kinds: dated_catalyst, positioning, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "pass",
+            "detail": "all 3 checked source(s) resolve"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ITB",
+      "instrument": "iShares U.S. Home Construction ETF",
+      "asset_class": "etf",
+      "venue": "Robinhood Stocks",
+      "direction": "sell_short",
+      "horizon": "swing",
+      "conviction": 3,
+      "unit": "usd",
+      "last_price": 90.89,
+      "last_price_asof": "2026-12-10T21:00:00+00:00",
+      "price_source": "finnhub via market_data.py quote (2026-12-10 regular-session close)",
+      "entry": {
+        "ideal": 93.5,
+        "zone_low": 91.5,
+        "zone_high": 95.0,
+        "condition": "position is live at 93.50 \u2014 the 93.50 level is above the market, so add only into a bounce into 91.50-95.00; do not chase 90.89 lower"
+      },
+      "exit": {
+        "target": 82.08,
+        "scale_plan": "cover in full at 82.08, the 120-day range low"
+      },
+      "stop": 99.07,
+      "position_size_pct": 2,
+      "risk_tier": "standard",
+      "requires_margin": true,
+      "avg_dollar_volume": 204631746,
+      "win_probability": 0.45,
+      "catalyst": {
+        "event": "The Dec 9 FOMC lifted the end-2027 median dot to 4.6% from 4.1% \u2014 two more hikes dotted, with growth and core inflation both revised up. LEN, a top-two ITB holding, prints Q4 on Dec 16 amc and is the near-dated read on whether orders are already breaking",
+        "datetime_et": "2026-12-16T16:20",
+        "action": "UPDATE TO AN EXISTING SHORT opened 2026-12-08 \u2014 hold, levels unchanged. If unfilled, the 93.5 entry stands and is above the market, so add only into a bounce; do not chase 90.89 lower",
+        "wait": false
+      },
+      "thesis": "THIS IS AN UPDATE TO A LIVE SHORT (opened 2026-12-08 at 93.5, now 90.89, +2.8%), NOT A NEW IDEA, and the levels are unchanged. What changed is the rate path: on Dec 9 the Fed hiked to 4.00-4.25% and raised its own end-2027 median dot to 4.6% from 4.1%, so mortgage rates are now priced to rise rather than fall. ITB closed 90.89 on Dec 10, down 3.87%, exactly on its day low and back below its SMA50 of 91.59. The target of 82.08 is the 120-day range low, not a round number.",
+      "key_risk": "The long end is rallying, not selling off \u2014 TLT has risen eight sessions straight to 81.55 and closed green on Dec 10 while everything else closed at its low. Mortgage rates track the 10-year, not the funds rate, so a credible inflation-killing Fed can hike the front end and *lower* mortgage rates at the same time. That is the bull-flattener, and it is the specific way this short loses while the rate thesis is nominally right. RED TEAM: that risk is partly hedged at the book level, and the report framed it backwards. The live TLT long is NOT 'the same trade again' as this short \u2014 it is the OFFSET to its named key risk, because TLT is what rallies in the bull-flattener that kills an ITB short. The live IWM short is the correlated one. Getting that sign wrong is how you cut the hedge and keep the exposure.",
+      "counter_argument": "The strongest case against is measured and it is a genuine negative I could not answer away: ITB is OUTPERFORMING SPY on 1m and 3m (-5.51% vs -6.19%, and +1.51% vs -7.95%). Over three months homebuilders have been a leadership group in a falling market. Shorting relative strength is the wrong side of the tape, and the read that this outperformance was built on rate-cut expectations the Dec 9 dot plot has now removed is a thesis about what happens next, not a fact in the data. I have scored this a 3 rather than a 4 for that reason and have not counted my own rebuttal as evidence.",
+      "evidence": [
+        {
+          "kind": "dated_catalyst",
+          "detail": "FOMC 2026-12-09: 25bp hike to 4.00-4.25%, unanimous 12-0; end-2027 median dot 4.6% vs 4.1% in September, implying two more hikes; growth and core inflation forecasts revised higher. LEN Q4 earnings confirmed 2026-12-16 amc on the fetched finnhub calendar",
+          "source": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "Fetched 120-day history: close 90.89 = the day low, below SMA50 91.5918 and SMA20 94.041; ATR14 2.5467 (2.8%); range 82.0801-106.38, -14.56% off high. Target 82.08 is the range low. Stop 99.07 is 5.57 from the 93.5 entry = 2.19 ATR, clearing the 1.8-ATR ETF floor, so it is deliberately not being tightened",
+          "source": "https://github.com/local/market_data.py#history-ITB-120d"
+        }
+      ],
+      "sources": [
+        "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+        "https://macroodds.com/blog/fed-dot-plot-december-2026"
+      ],
+      "rank": 2,
+      "risk_reward": 2.05,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.05,
+        "claimed_risk_reward": 2.05,
+        "breakeven_probability": 0.328,
+        "stated_win_probability": 0.45,
+        "expectancy_r": 0.372,
+        "claimed_edge": 0.122,
+        "stop_atr_multiple": 2.19,
+        "live_price": 90.89,
+        "live_price_asof": "2026-12-10T21:00:00+00:00",
+        "market_session": "pre",
+        "price_age_minutes": 872.0,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": 2.5467,
+        "checked_at_et": "2026-12-11T06:32:06-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.05:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 93.5 is +2.9% from live 90.89"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2026-12-16 is ahead of us"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "target is 4.48 ATR away, 15 session(s) to get there"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "stop is 2.19 ATR from entry \u2014 clears the 1.8 ATR floor for a swing etf but sits under the 2.25 ATR level where stop-outs have clustered"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "45% claimed vs 33% break-even at 2.05:1 \u2014 expectancy +0.37R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is pre; last price 2026-12-10T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 2 independent kinds: dated_catalyst, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "pass",
+            "detail": "all 2 checked source(s) resolve"
+          }
+        ]
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "ORCL",
+      "instrument": "Oracle Corp",
+      "note": "Rejected today, not disliked. 7.25% ATR means an honest 2.0-ATR swing stop is 14.02 points (14.5% of the price) and the 2:1 floor then demands a 29% move, which cannot be defended in either direction. The facts that decide it \u2014 free cash flow, the capex guide, whether the backlog holds \u2014 are disclosed on Dec 14. ~$156B debt against ~$90-95B planned capex and negative FCF, CDS pricing higher default odds, OpenAI (just under half the backlog on Truist's estimate) missed its own Q4 revenue target by nearly 20%. First close below $100 since May 2023 at 96.76, -44.5% off the 174.33 high.",
+      "trigger": "Revisit after the 2026-12-14 print with the FCF and backlog numbers in hand, and only if post-print realised volatility compresses enough for a 2.0-ATR stop to leave a defensible 2:1 target."
+    },
+    {
+      "symbol": "MU",
+      "instrument": "Micron Technology",
+      "note": "ATR14 of 69.17 (9.75%) makes the required 2.0-ATR swing stop 138 points (19.5%), and the 2:1 floor then needs a 277-point target. Not sizeable at any conviction. Dec 10 traded 705.00-776.73 \u2014 a 10% range in one session. The genuinely interesting part is the relative strength: -2.12% on 1m against SMH -14.5%, so memory is leading the semis in a down-tape.",
+      "trigger": "A post-earnings volatility collapse that brings ATR under ~5%, with the relative-strength lead intact."
+    },
+    {
+      "symbol": "GLD",
+      "instrument": "SPDR Gold Shares (short side)",
+      "note": "A gold short is the cleanest expression of the hawkish-Fed real-rate view and it still failed the floor on arithmetic, which is why it is here rather than in the report. Close 338.14, a failed rally below the SMA20 of 340.25 with the SMA50 at 360.77 overhead, -22.48% off the 436.20 high. From a 343.00 entry an honest stop above both the Dec 9 reversal high and the SMA50 sits at 361.00 (1.99 ATR); the 2.0 floor then needs 307.00, which is below the 150-day range low of 313.96. Targeting the range low instead gives 1.61 and fails. A stop tight enough to make it work (354.50, 1.27 ATR) is exactly the KRE manoeuvre.",
+      "trigger": "Either a lower-high entry that shortens the distance to a stop above the SMA50, or a break of 313.96 that opens a target the sample can support."
+    },
+    {
+      "symbol": "TBF",
+      "instrument": "ProShares Short 20+ Year Treasury",
+      "note": "WITHDRAWN, not waiting. The BUY @ 26.10 published 2026-12-04 never filled and the 2026-12-09 hike is concrete new information that went against it: a credible inflation-killing Fed is bid for the long end, not offered. TBF closed 25.49, falling on both the hike day and the day after, moving away from a 26.10 breakout entry \u2014 and it directly opposes the live TLT long. Do not republish.",
+      "trigger": "None. Cancel the order. A short-duration view would need the bull-flattener to break first."
+    },
+    {
+      "symbol": "/MBTZ6",
+      "instrument": "Micro Bitcoin Futures, December 2026",
+      "note": "WITHDRAWN AND MUST NOT BE REPUBLISHED AT ANY PRICE. The SHORT @ 74,075 published 2026-11-09 never filled and BTC is now 46,823 \u2014 36.8% below that entry, with the entire move having happened without the position. Independently disqualifying: Z6 is the December contract at or inside its final trading week. If the short view is still wanted it has to be rolled to a 2027 contract, and after a 37% decline no fresh short is being initiated here.",
+      "trigger": "None for this contract. Any crypto short would need a 2027 contract and a fresh setup."
+    },
+    {
+      "symbol": "KXFEDDECISION-26DEC",
+      "instrument": "Kalshi December 2026 Fed decision contracts (H0 and H26)",
+      "note": "MOOT. Both the H0 (YES @ 10, published 2026-11-21) and H26 (YES @ 5, published 2026-11-29) legs were never filled, and the December FOMC has now already happened \u2014 it hiked 25bp on 2026-12-09. The event has passed; there is nothing to enter. Do not re-pitch.",
+      "trigger": "None. Note that no replacement event idea could be sourced because market_data.py events is broken."
+    },
+    {
+      "symbol": "ADBE",
+      "instrument": "Adobe Inc",
+      "note": "NOT AN IDEA \u2014 AN UNADDRESSED DEFECT IN THE LIVE BOOK, recorded so it is not lost. The long opened 2026-12-02 at 218.00 is -4.5% at 208.10 and is carried with no stop at all, the identical defect that rank 4 below fixes for CAG. It went unaddressed today purely for want of time, and it has been published 5 times in 10 days, which is a repetition warning rather than a conviction signal.",
+      "trigger": "First item of position management next run: set a protective stop from fetched ATR, or close the position."
+    },
+    {
+      "symbol": "KMX",
+      "instrument": "CarMax Inc",
+      "note": "An awaiting-entry BUY @ 50.77 (published 2026-12-10) that is about to meet an earnings print: KMX reports Dec 17 before the open, est EPS 0.4653, and trades 50.04 against the 50.77 entry \u2014 so a queued order could fill into the print by accident. This is the most time-sensitive thing this run left undone and it got no individual review.",
+      "trigger": "Decide before Dec 16 close whether to cancel the order, or make it explicitly conditional on the post-print reaction."
+    },
+    {
+      "symbol": "HII",
+      "instrument": "Huntington Ingalls Industries",
+      "note": "The book's best open position at +17.6% (entry 262.00, now 307.98, target 324.81, stop 238.50) and it received no trailing-stop review this run. The stop still sits 23.50 below the original entry while price is 46 above it, so the position is risking far more than it needs to.",
+      "trigger": "Pull ATR and re-set the stop to a trailing level next run."
+    },
+    {
+      "symbol": "TLT",
+      "instrument": "iShares 20+ Year Treasury Bond ETF",
+      "note": "REVIEWED AND HELD, levels unchanged (target 84.30, stop 78.60) \u2014 listed here rather than as a recommendation because an unchanged hold needs no amendment and TLT has already been published 4 times in 10 days. The thesis strengthened: eight straight up sessions to 81.55, green on Dec 10 when almost nothing else was, so this is the position the bull-flattener is helping. The stop cannot be tightened \u2014 78.60 is 1.70 below entry, exactly the 2.0-ATR ETF-relevant floor on a 0.8526 ATR.",
+      "trigger": "No action. Revisit if 84.30 trades or the eight-session run breaks the SMA20 at 80.60."
+    },
+    {
+      "symbol": "IWM",
+      "instrument": "iShares Russell 2000 ETF (short)",
+      "note": "REVIEWED, no change (short entry 270.50, target 238.69, stop 284.50). Worth recording that prior_context's -0.7% is stale by a session: IWM closed 264.13 (-3.05%), so the short is now +2.4% and working. It got no proper individual look, and it is the same rate-path bet as three of the four ideas above \u2014 part of why the book is over the correlation cap even though this report is only at it.",
+      "trigger": "No action. It is the fourth leg of a one-way macro bet, so any add would breach the cap."
+    },
+    {
+      "symbol": "LEN",
+      "instrument": "Lennar Corp Class A",
+      "note": "ACTION STILL STANDS \u2014 CLOSE THE LIVE LONG. This is an exit instruction that the pipeline cannot carry as a recommendation, NOT a reversal of it. Close the LEN long (opened 2026-11-13, filled 2026-12-02 at 79.50, now 75.84, -4.6%) at the market before the 2026-12-16 amc print; do not re-enter. Red team endorses the exit on the merits: the Dec 9 FOMC lifted the end-2027 median dot to 4.6% from 4.1%, so the rate-relief premise the long was opened on is gone, and the book is long LEN while short ITB, which holds LEN at roughly 8-10% as one of its three largest positions. (Correction to the report's claim: DHI is first; Pensions & Investments' 2026-07-17 holdings put PHM second at 9.15% and LEN third at 8.13%, so 'one of its two largest holdings' is overstated \u2014 the overlap itself is not, and the argument does not depend on the rank.) It is off the recommendation list for two mechanical reasons, neither about the idea: as direction 'sell' against a live 'buy' position, merge_report keys on (symbol, direction) and would open a PHANTOM LEN SHORT at 75.84 with no target and no stop, which would never close and would corrupt the performance record; and with target and stop both null \u2014 as any close instruction must be \u2014 it draws three validator FAILs and Phase 2d would demote it anyway under the meaningless note 'entry or target is missing'. Executing this exit is manual this morning.",
+      "trigger": "None \u2014 this is an exit, not a setup. Do not re-enter LEN on either side until a rate-relief premise is sourced again.",
+      "demoted_from_rank": 1,
+      "demotion_reason": "Red team upholds the exit but the schema cannot express a close: as a 'sell' row it opens a phantom short against the live long, and with null target/stop Phase 2d demotes it regardless. Demoted by the red team so the instruction and its reason survive instead of being replaced by an automatic note."
+    },
+    {
+      "symbol": "CAG",
+      "instrument": "Conagra Brands Inc",
+      "note": "KILLED AS AN IDEA; THE RISK ACTION STILL STANDS. Set a 12.80 protective stop on the live CAG long (opened 2026-11-14, filled 2026-11-18 at 14.40, now 13.81, stop currently null) before the 2026-12-17 print \u2014 12.80 sits just under the 12.88 120-day range low and is 2.70 ATR from the fill. Because this row leaves `recommendations`, that stop will NOT reach state/open_positions.json this run and has to be set by hand. The idea itself fails and cannot be rescued: the 19.48 target is inherited from the 2026-11-14 publication, was never re-derived, sits above the 120-day range high of 16.735 and is 8.56 ATR away, so the 3.18 reward-to-risk the report printed is not a real number. Measured to the honest nearby level (16.735) the ratio is 1.46; and clearing the 2.0 swing floor from the 14.40 fill with the 12.80 stop would require a 17.60 target, which is ABOVE the 120-day range high \u2014 so no honest level exists that makes this pass. It can be risk-managed, not traded, and a position that can only be risk-managed does not belong in recommendations. Separately both of its sources 404 (github.com/local/... placeholders), so it carries no external source at all. NOT cut for the 11.16% spread the validator failed it on: bid 12.52 / ask 14.00 at 06:24 ET is a pre-market book on a stock trading $169M/day \u2014 an artifact, not a finding, and leaving a false reason in the record would teach the reader to discount the real ones.",
+      "trigger": "Republish only with a sourced valuation anchor at or above 17.60. Until then the only open item is the 12.80 stop, set manually.",
+      "demoted_from_rank": 4,
+      "demotion_reason": "Undefended target: 19.48 is inherited, above the 120-day range high and 8.56 ATR out, so the 3.18 ratio is unverifiable; on the honest level the ratio is 1.46 and the floor would need a 17.60 target that no level supports. Both sources 404. The 11.16% spread flag is a pre-market artifact and was not a reason."
+    }
+  ],
+  "validation_summary": {
+    "checked": 2,
+    "passed": 0,
+    "warned": 2,
+    "failed": 0,
+    "enforced": true
+  }
+}
