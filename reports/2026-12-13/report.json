@@ -1,0 +1,676 @@
+{
+  "date": "2026-12-13",
+  "generated_at_et": "2026-12-13T06:42:22-05:00",
+  "research_minutes": 35,
+  "truncated": false,
+  "data_quality_notes": "RESEARCH WAS NOT TRUNCATED. notes.md carries a RESEARCH COMPLETE block plus a later FINAL COUNT that supersedes it; the phase ran 06:01-06:36 ET (~35 minutes) against a 60-minute budget and stopped because the work was finished. It captured 13 rows across 10 unique symbols, with three deliberate supersessions (ITB, the January Fed contract and HII were each re-captured after a falsification pass) \u2014 last row per symbol taken, as the contract specifies.\n\nTHIS IS A BOOK-REPAIR REPORT, NOT AN IDEA-GENERATION REPORT, and the counts should be read that way. Nine of the ten rows are position updates on an existing 17-position book and exactly ONE is a new idea. That was the correct allocation and the research says so explicitly: the book runs a 9% hit rate with five stop-outs in five weeks, four positions on one driver against a cap of three, two unstopped losers, one position 0.57 ATR from its stop, one unprotected +17.8% winner, and three positions reporting earnings inside four sessions. Fixing that was worth more than an eleventh name. The recommended book change is: close 4 (LEN, CAG, DKS, XLV), trim 1 (HII, two-thirds, with the stop raised 238.50 -> 296.00), reclassify 1 (ADBE swing -> long_term), hold 3 explicitly (KMX, ITB, TLT \u2014 the last reversing this report's own 2026-12-07 exit call), 1 new (the January Fed hold), and retire 4 dead awaiting-entry rows. Eleven of seventeen positions are left untouched.\n\nWHY ONLY FOUR RECOMMENDATIONS WHEN TEN CANDIDATES CLEARED RESEARCH \u2014 read the watchlist, it is where today's actions are. Six of the ten rows are book-management instructions (four exits, one trim-and-stop-raise, one hold-and-reclassify) and they are on the watchlist rather than in the recommendations list for a structural reason, not a downgrade: an exit has no stop and no reward-to-risk, so a validator built for entries fails it on numbers it cannot have, and publishing an exit as a `sell` recommendation would open a phantom SHORT row in the performance tracker \u2014 which is what happened to the 2026-09-08 LULU and NKE exits, both of which are recorded as stopped short positions. Each watchlist note opens with the instruction in capitals so nothing is lost. NOTHING HERE IS SOFTENED: sell LEN, CAG, DKS and XLV at the Monday open; the CAG and DKS exits are the second and third publication of the same instruction and neither was executed.\n\nADBE IS THE ONE PLACE THIS REPORT CONTRADICTS YESTERDAY'S, deliberately. The 2026-12-12 report said close it at the Monday open; this run read the Q4 FY2026 8-K and says hold at existing size, reclassified long_term, with adds deferred to the Q1 FY2027 print. It is not published as a recommendation because it fails its own floor and the failure is disclosed rather than engineered away: 337 target against a 168 bear case is 2.38 from the fixed 218.00 entry, below the 2.5 long_term floor. The entry is not re-quoted to make that pass \u2014 the shares were bought at 218.\n\nTWO RATIOS SIT JUST ABOVE THEIR FLOOR AND THAT DESERVES SUSPICION BY DEFAULT: ITB at 2.05 and KMX at 2.04 against a 2.0 swing floor. Both survive the check for the same reason \u2014 the entries are filled prices that cannot be moved (93.50 on 2026-12-08, 50.77 on 2026-12-10) and the targets are structural rather than fitted: ITB's 82.08 is the literal 120-day range low of 82.0801 and KMX's 59.50 sits inside a 65.28 range high. Neither stop was walked in to produce the ratio; ITB's is 2.17 ATR from entry and KMX's 2.20 ATR, both above their floors. TLT's stop was deliberately NOT tightened despite the position being +1.8%, which would have been the free way to flatter its 2.35.\n\nNO CONVICTION-5 IDEAS TODAY, AND THAT IS A CHOICE. Both candidates captured at 5 were lowered to 4 during a falsification pass on evidence the research went looking for against itself: the January Fed contract because the Fed's own records show a 2025-10-30 CUT at a non-SEP meeting, refuting the 'this Committee only moves at projection meetings' framing the idea was built on (estimate cut 40% -> 35%, size 2% -> 1.5%, entry ceiling 30c -> 29c); and the ITB short because the row had omitted the Berkshire accumulation in Lennar that the same report cites as a reason to re-approach LEN as a long-term buy. Five of the ten rows sit one conviction point BELOW what their evidence-kind count would support. That is deliberate under-statement, not an oversight \u2014 39 of this report's first 57 ideas scored 3 and conviction 5 has gone 0/1, so erring low is the right direction for the error to run. Do not read a 4 here as a 5 withheld.\n\nONE DISCLOSED INTERNAL TENSION: the ITB short wants the hawkish path and the January Fed contract wants a pause. They sit on opposite sides of the same meeting. Their triggers and horizons differ \u2014 a mortgage rate and a 2026-12-16 print versus a 2027-01-27 decision \u2014 so it is a partial hedge rather than a contradiction, but it is stated in ITB's key_risk rather than hidden.\n\nDATA GAPS, ALL MATERIAL:\n- NO INDEX, COMMODITY OR FX DATA ALL SESSION. SPX, NDX, DJI, RUT, VIX, /ES, /NQ, DXY, the 10y price, gold and WTI all failed \u2014 Finnhub requires a CFD-indices subscription, Yahoo returned HTTP 429 on both hosts, stooq 404s the '^'-prefixed symbols, and there is no AlphaVantage key. So there is no VIX read and no index level anywhere in this report, and the market_context regime is built from FRED rates and the FOMC statement instead. Single-name equity quotes still work.\n- `market_data.py events` IS BROKEN for anything but sports, in two ways: it fetches only the first 200 open markets and filters client-side, so it never reaches the economics board, and Kalshi has renamed its price fields to `yes_bid_dollars` / `yes_ask_dollars` / `last_price_dollars` / `open_interest_fp` / `volume_24h_fp` while the parser still reads the old names, which is why every event price it returned was null. EVERY EVENT PRICE IN THIS REPORT WAS HAND-FETCHED by curl against the Kalshi endpoints. Worth fixing before the next run.\n- `market_data.py history` fails for crypto (BTC-USD, ETH-USD); all Bitcoin levels were hand-fetched from CoinGecko.\n- `market_data.py short WGO` timed out, so there is no short-interest data for any name this run \u2014 which matters in both directions and is a real gap on a report carrying two short positions.\n- ITB and XLV top-ten holding WEIGHTS were only partially obtainable (both issuer pages truncate the table). Only ITB's 63.21% homebuilding sector figure and XLV's ABT 2.75% / PFE 2.46% weights are sourced; LEN's specific weight inside ITB and CVS's inside XLV are NOT claimed anywhere.\n- Sources that failed: Finnhub (indices only), Yahoo Finance (429, all symbols), stooq (index symbols), AlphaVantage (no key), Nasdaq (crypto history plus the short-interest timeout), and robinhood.com/us/en/support/articles/prediction-markets/ (404 \u2014 Robinhood availability for the January contract was instead verified on robinhood.com/us/en/prediction-markets/economics, which lists 'Fed rate decision in January 2027' with 'Fed maintains rate' quoted at 25c).\n- Not reached: the MU, ORCL, NKE, ACN, JBL, CCL and DRI earnings setups beyond a first pass, small and micro caps generally, and any crypto idea.\n\nONE UNRESOLVED CONTRADICTION, FLAGGED AND NOT TRADED: the crypto blogs reporting the Bitcoin crash attribute part of it to November nonfarm payrolls contracting by 6,000. That cannot be reconciled with the primary sources \u2014 FRED has unemployment FALLING to 4.0% in November and the FOMC hiked 12-0 five days later while writing that job gains have kept pace with the workforce. The payroll claim is unverified and NO idea in this report depends on it.\n\nPRICES ARE FRIDAY 2026-12-11 16:00 ET CLOSES, re-fetched at synthesis and unchanged. This is a Sunday run: US equities and futures are closed, so the previous close is the freshest honest price, which is a closed market rather than stale data. Every equity entry is for the Monday 2026-12-15 open. Crypto and event prices are live.\n\nRED TEAM (phase 2c) \u2014 ONE CUT, ONE DOWNGRADE, TWO DISCLOSURES ADDED. Three of four recommendations survive, re-ranked ITB / TLT / KMX.\n\nCUT: KXFEDDECISION-27JAN-H0 from rank 1, on arithmetic rather than on a view about the Fed. Its own stated load-bearing leg \u2014 the dot arithmetic \u2014 uses a benchmark chosen per leg: the dots are spread across all eight 2027 meetings to make January's 74% look rich, then concentrated onto the four SEP meetings in the March watchlist note to make 59% look fair. Both cannot hold. And summing the board reverses the sign of the claimed mispricing: Jan ~0.75 plus Mar ~0.585 is about 1.33 expected hikes against the 1.9 the December SEP implies for 2027, so the market is front-loaded, not over-hawkish. Separately the 5.33:1 ratio came from a 14-cent stop that contradicts both the row's own hold-to-resolution plan and its own statement that max loss is the premium; the honest binary economics are 2.85:1 at a 26% break-even, +0.35R not +1.22R, and a ~9-point claimed edge not 19.2. Full reasoning is on the watchlist entry.\n\nDOWNGRADED: KMX from conviction 4 to 2, size 3% to 1% (conviction 2 carries a 1% lottery-ticket ceiling in this report's own rules, and at 1.5% phase 2d would have demoted the row outright), win probability 0.45 to 0.38, with the instruction changed from 'do not reduce ahead of the print' to TRIM TWO-THIRDS BEFORE THE 2026-12-17 PRE-OPEN PRINT. Two findings, both from the stock's own fetched bars. First, the row claimed its 2.20 ATR stop 'can absorb an earnings gap' and used that as the explicit reason to hold KMX into its print while selling LEN, CAG and DKS before theirs; the stop is 8.4% from entry and KMX has gapped -21.1%, -13.2%, -11.6% and -10.0% in two years, so four recent gaps exceeded the whole stop distance and a pre-open print fills at the open, not at 46.50. Across the event the true ratio is nearer 1:1 than 2.04:1. Second, the thesis is a four-beat record, and the price reaction to those same four beats was -4.2% / -15.1% / +4.2% / +4.7% close-to-close \u2014 two up, two down, negative on average, with a 15% loss on a wide beat. The EPS surprise has not been rewarded, and the surprise is what was being paid for. The long case that survives is valuation, zero sell ratings and five distinct insider buyers, which is worth owning after the print rather than through it. The row also cited the 20d reclaim without mentioning that price is still below the 50d at 52.326.\n\nNOT CUT, AND SAID PLAINLY RATHER THAN DRESSED UP: ITB and TLT both stand. Every macro figure underpinning them was re-fetched from FRED and matched exactly \u2014 10y 4.93% and 2y 4.78% (2026-12-10), 10y-2y +0.14 (2026-12-11), 30-year mortgage 7.23% (2026-12-10), effective funds 4.14%. ITB's 82.08 target is the literal 120-day range low (82.0801 confirmed) and KMX's 47.86 range low confirmed, so neither target was fitted to clear the floor. Both carry stop_distance warnings at 2.17 and 2.13 ATR, above their 1.8 ATR ETF floors but inside the 2.25 ATR band where this report's stop-outs cluster; neither stop was walked in to manufacture its ratio and TLT's was explicitly left wide on a winner, so the warnings are accepted rather than fixed. ITB's gap history tops out near 5% and TLT's near 3.3%, so unlike KMX both stops can actually be honoured.\n\nDISCLOSURE ADDED TO BOTH ITB AND TLT \u2014 A CROSS-POSITION TENSION THE REPORT MISSED. The report disclosed ITB against the Fed contract but not against TLT, which is the tighter conflict: ITB's load-bearing driver is a 30-year mortgage rate priced off the same 10-year Treasury that TLT is long. TLT at 84.30 is ~18bp lower on the long end at a ~17 duration, taking the mortgage rate toward 7.05% and weakening ITB's transmission. The magnitude is second-order over six weeks so neither row is cut, but they are opposite sides of one rate variable and must be sized as a partial hedge, not as two independent ideas. With the Fed contract gone, ITB's previously disclosed offset no longer exists and the short stands unhedged against a dovish January; that is now stated in its key_risk. The surviving three are not one position wearing three tickers \u2014 if anything they partly cancel, so the book's net directional rate exposure this morning is smaller than three rows suggest.\n\nNOT RE-EXAMINED, AND LEFT UNTOUCHED RATHER THAN SKIMMED: the 18 watchlist entries, including the four exit instructions (LEN, CAG, DKS, XLV), the HII trim and the ADBE reclassification. Those are book-management actions carrying the morning's real work, and the clock went to the three recommendations that carry size. The KXFEDDECISION-27MAR-H25 note was read only because the January cut depended on it.",
+  "market_context": {
+    "summary": "THE REGIME CHANGED AND THE BOOK WAS UNDERWRITTEN IN THE OLD ONE. The FOMC raised the target range 25bp to 4-4.25% on 2026-12-09, 12-0 with no dissents, writing that inflation remains elevated and activity is expanding at a strong pace \u2014 confirmed in FRED by effective fed funds stepping 3.89% -> 4.14%. The December SEP median is 4.6% for end-2027 against a 4.125% midpoint now, roughly two more hikes projected by the Committee itself. US10Y 4.93% (2026-12-10), US2Y 4.78%, 10y-2y +0.14 and flattening; 30-year fixed mortgage 7.23%, up from 7.11% a month ago. That coherently explains what is working and what is not: the only two short positions in a 17-position book (IWM +2.7%, ITB +2.1%) are the only two things working, while the long end rallied THROUGH the hike \u2014 a bull flattening, which is why duration is held and the front end is not. Note the tension rather than resolving it away: the CPI index actually FELL month-on-month in November (337.476 -> 337.196) and unemployment fell to 4.0%, yet the Committee hiked and called inflation elevated. It is reacting to strong activity and spending, not to the latest headline print, so a single soft CPI month is not a pivot. Bitcoin is the clearest read on long-duration risk repricing: $47,681, -45% from its 240-day closing high, below every major moving average, and the crash predates the hike. NO EQUITY INDEX, VIX, DXY, GOLD OR OIL READ WAS AVAILABLE THIS RUN \u2014 every index quote source failed, so the regime above is built from FRED rates, the FOMC statement and single-name equity quotes, and the label below is deliberately 'mixed' rather than a risk-off call the data cannot support.",
+    "regime": "mixed",
+    "levels": {
+      "us10y": 4.93,
+      "us2y": 4.78,
+      "t10y2y": 0.14,
+      "fed_funds_effective": 4.14,
+      "fed_funds_target_range": "4.00-4.25%",
+      "mortgage30us": 7.23,
+      "cpi_index_nov": 337.196,
+      "cpi_index_oct": 337.476,
+      "unemployment_rate": 4.0,
+      "btc": 47681,
+      "eth": 1472.15,
+      "sol": 57.47,
+      "tlt": 81.78,
+      "spx": null,
+      "ndx": null,
+      "dji": null,
+      "rut": null,
+      "vix": null,
+      "dxy": null,
+      "gold": null,
+      "wti": null
+    },
+    "econ_calendar": [
+      {
+        "event": "Lennar (LEN) Q4 FY2026 earnings \u2014 first large-builder print since the hike",
+        "datetime_et": "2026-12-16T16:20",
+        "importance": "high",
+        "consensus": "EPS 1.5028"
+      },
+      {
+        "event": "CarMax (KMX) Q3 FY2027 earnings, before the open",
+        "datetime_et": "2026-12-17T07:00",
+        "importance": "high",
+        "consensus": "EPS 0.4653"
+      },
+      {
+        "event": "Conagra (CAG) Q2 FY2027 earnings",
+        "datetime_et": "2026-12-17T07:30",
+        "importance": "high",
+        "consensus": "EPS 0.3477"
+      },
+      {
+        "event": "Micron (MU) Q1 FY2027 earnings, after the close",
+        "datetime_et": "2026-12-17T16:20",
+        "importance": "medium",
+        "consensus": "EPS 39.3915 (figure not sanity-checked; no idea depends on it)"
+      },
+      {
+        "event": "Proposed FAR rule on post-quantum cryptography for covered contractors \u2014 date approximate, from secondary sources",
+        "datetime_et": "2026-12-19T00:00",
+        "importance": "low",
+        "consensus": null
+      },
+      {
+        "event": "FOMC January 2027 decision (non-SEP meeting)",
+        "datetime_et": "2027-01-27T14:00",
+        "importance": "high",
+        "consensus": "Kalshi: hike 25bps 73/74c, hold 24/26c"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "symbol": "ITB",
+      "instrument": "iShares U.S. Home Construction ETF",
+      "asset_class": "etf",
+      "venue": "Robinhood Stocks",
+      "direction": "sell_short",
+      "horizon": "swing",
+      "conviction": 4,
+      "unit": "usd",
+      "last_price": 91.57,
+      "last_price_asof": "2026-12-11T16:00:00-05:00",
+      "price_source": "finnhub",
+      "entry": {
+        "ideal": 93.5,
+        "zone_low": 91.4,
+        "zone_high": 94.3,
+        "order_type": "limit",
+        "condition": "POSITION UPDATE \u2014 already short from 93.50 since 2026-12-08, entry unchanged. Holders hold. Adds only into strength toward 93.50-94.30, where Friday high 94.235 and the 20d 93.93 sit. Do not chase below 91.40."
+      },
+      "exit": {
+        "target": 82.08,
+        "target_2": 86.5,
+        "scale_plan": "Hold through the 2026-12-16 Lennar print. Cover a third below 86.50, another third at 83.50, trail the balance to 82.08. If LEN beats and ITB reclaims the 20d at 93.93 on a CLOSING basis, cover the lot and do not wait for the 99.07 stop \u2014 against a buyer like Berkshire in the constituents, a reclaimed trend is reason enough to be out.",
+        "time_stop": "if ITB is still between 90 and 94 on 2027-01-23, the rate transmission is not reaching builder prices and the short should be covered"
+      },
+      "stop": 99.07,
+      "position_size_pct": 2,
+      "requires_margin": true,
+      "risk_tier": "standard",
+      "win_probability": 0.42,
+      "avg_dollar_volume": 203853317,
+      "catalyst": {
+        "event": "Lennar Q4 FY2026 earnings 2026-12-16 after the close, consensus EPS 1.5028 \u2014 the first large-builder print since the FOMC raised the target range to 4-4.25%. Homebuilding is 63.21% of this fund, so the print is a fund-level event.",
+        "datetime_et": "2026-12-16T16:20",
+        "action": "Hold the existing short through the print. Add only into strength, not on a break lower.",
+        "wait": false
+      },
+      "thesis": "POSITION UPDATE \u2014 HOLD THE SHORT, levels unchanged, short from 93.50 since 2026-12-08 and now 91.57 for +2.1%. One of only two short rows in a 17-position book, and both are the only things working. The transmission is a measured number, not a forecast: the FOMC raised to 4-4.25% on 2026-12-10 effective, 12-0, calling inflation elevated and activity strong with a 4.6% median dot for end-2027, and the 30-year mortgage has gone from 7.11% on 2026-11-12 to 7.23% on 2026-12-10. Builders are the most rate-elastic equity on the board and this fund is 63.21% homebuilding by the issuer own sector breakdown. Lennar prints Wednesday with analyst support at 7.1% bullish and deteriorating and a 9.2% miss last quarter. Price sits below the 20d at 93.93, the 99.07 stop is 2.17 ATR above entry on a 2.5692 ATR (clearing the 1.8 ATR ETF floor), and the 82.08 target is the actual 120-day range low rather than a round number. With the LEN long closed in this same report, this stops being half of a self-cancelling pair and becomes the clean housing expression.",
+      "key_risk": "A short squeeze on a dovish surprise. Builders are heavily shorted and deeply de-rated, so any hint that December was the last hike \u2014 a soft December CPI, a dovish Warsh, a weak payroll \u2014 produces a violent rally in precisely this group, and the November CPI index already fell month-on-month. The position needs margin, so a squeeze through 99.07 is a margin event rather than just a loss. RED TEAM: the January-hold event contract this row was paired against has been CUT, so that offset no longer exists and the short now stands unhedged against a dovish January. A second and tighter tension was not disclosed anywhere in the original report: this report is simultaneously LONG TLT, which needs the long end to rally, while this short's load-bearing driver is a 30-year mortgage rate priced off that same 10-year Treasury. TLT reaching its 84.30 target is roughly 18bp lower on the long end at a ~17 duration, which would carry the mortgage rate toward 7.05% and weaken \u2014 not destroy \u2014 the transmission this thesis rests on. Over a six-week horizon that magnitude is second-order, which is why both rows survive, but they are opposite sides of one rate variable and must be sized as such rather than as two independent ideas.",
+      "counter_argument": "CONVICTION LOWERED FROM 5 TO 4 ON A COUNTER-SIGNAL I HAD LEFT OUT OF THIS ROW. Berkshire Hathaway bought Lennar open-market in October \u2014 24 transactions, roughly $329M at $77.93-$79.74, no sales in six months \u2014 and Lennar is a large holding in a fund that is 63.21% homebuilding. That is direct evidence from the best-informed value buyer available that the builder complex is cheap, pointing straight against this short, and the same report that cites it as a reason to re-approach LEN as a long_term accumulation cannot quietly omit it here. The resolution is horizon and it is the same one applied to LEN: Berkshire underwrites years with no stop and is buying against book value, while this row is a six-week swing whose thesis is a mortgage rate at 7.23% and a dot plot pointing higher. Both can be right \u2014 builders can be cheap for 2029 and still de-rate into a January hike. But a tactical short standing against a patient buyer deserves a shorter leash and a smaller claim, which is why the scale plan now covers on a closing reclaim of the 20d rather than waiting for the stop, and why this is a 4.",
+      "evidence": [
+        {
+          "kind": "dated_catalyst",
+          "detail": "Lennar Q4 earnings 2026-12-16 amc, EPS est 1.5028, confirmed on the fetched finnhub earnings calendar",
+          "source": "https://www.earningswhispers.com/calweek/20261214"
+        },
+        {
+          "kind": "primary_document",
+          "detail": "Read the 2026-12-09 FOMC statement (range to 4-4.25%, effective 2026-12-10 per the Fed policy-action table, 12-0, inflation remains elevated) and the iShares fund page (net assets $2,206,088,479 as of 2026-12-11, 42 holdings, 63.21% homebuilding / 17.76% building products / 10.87% home improvement retail as of 2026-12-10)",
+          "source": "https://www.ishares.com/us/products/239512/ishares-us-home-construction-etf"
+        },
+        {
+          "kind": "positioning",
+          "detail": "30-year fixed mortgage 7.23% on 2026-12-10, up from 7.11% on 2026-11-12 (FRED MORTGAGE30US); Lennar analyst bullish share 7.1% and deteriorating, 13 sell plus 2 strong sell against 2 strong buy, last quarter missed by 9.2%",
+          "source": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "Last close 91.57 below the 20d SMA 93.931; stop 99.07 is 2.17 ATR above the 93.50 entry on a 2.5692 ATR, clearing the 1.8 ATR ETF floor; target 82.08 is the 120-day range low of 82.0801",
+          "source": "https://finnhub.io/api/v1/stock/candle?symbol=ITB"
+        },
+        {
+          "kind": "counter_argument_answered",
+          "detail": "Berkshire Hathaway $329M open-market accumulation of Lennar at 77.93-79.74 in October, with zero sales in six months, surfaced against this short and resolved on horizon rather than omitted \u2014 with the scale plan tightened to cover on a closing reclaim of the 20d and conviction cut from 5 to 4 as a result",
+          "source": "https://finnhub.io/api/v1/stock/insider-transactions?symbol=LEN"
+        }
+      ],
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+        "https://fred.stlouisfed.org/series/MORTGAGE30US",
+        "https://www.ishares.com/us/products/239512/ishares-us-home-construction-etf",
+        "https://www.earningswhispers.com/calweek/20261214"
+      ],
+      "rank": 1,
+      "risk_reward": 2.05,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.05,
+        "claimed_risk_reward": 2.05,
+        "breakeven_probability": 0.328,
+        "stated_win_probability": 0.42,
+        "expectancy_r": 0.281,
+        "claimed_edge": 0.092,
+        "stop_atr_multiple": 2.17,
+        "live_price": 91.57,
+        "live_price_asof": "2026-12-11T21:00:00+00:00",
+        "market_session": "closed",
+        "price_age_minutes": 2336.8,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": 2.5692,
+        "checked_at_et": "2026-12-13T06:57:12-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.05:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 93.5 is +2.1% from live 91.57"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2026-12-16 is ahead of us"
+          },
+          {
+            "check": "earnings_date",
+            "status": "warn",
+            "detail": "claims an earnings catalyst but ITB is not on the fetched calendar"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "target is 4.44 ATR away, 15 session(s) to get there"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "stop is 2.17 ATR from entry \u2014 clears the 1.8 ATR floor for a swing etf but sits under the 2.25 ATR level where stop-outs have clustered"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "42% claimed vs 33% break-even at 2.05:1 \u2014 expectancy +0.28R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is closed; last price 2026-12-11T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 4 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 4 rests on 5 independent kinds: counter_argument_answered, dated_catalyst, positioning, primary_document, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "1 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TLT",
+      "instrument": "iShares 20+ Year Treasury Bond ETF",
+      "asset_class": "etf",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "swing",
+      "conviction": 3,
+      "unit": "usd",
+      "last_price": 81.78,
+      "last_price_asof": "2026-12-11T16:00:00-05:00",
+      "price_source": "finnhub",
+      "entry": {
+        "ideal": 80.3,
+        "zone_low": 80.2,
+        "zone_high": 81.9,
+        "order_type": "limit",
+        "condition": "POSITION UPDATE \u2014 already filled at 80.30 on 2026-11-04, entry unchanged and not re-quoted. Holders hold. No new capital needs to be committed here; this row exists to reverse a prior exit instruction, not to solicit a fresh buy."
+      },
+      "exit": {
+        "target": 84.3,
+        "target_2": 86.0,
+        "scale_plan": "Hold. Trim a third at 84.30, which is just under the 2026 consolidation shelf, and hold the balance while the 50d at 80.33 keeps rising. Stop stays at 78.60 \u2014 deliberately NOT walked in despite the position being profitable, because tightening a stop on a winner is the free way to flatter reward-to-risk and it is how KRE was mishandled in this report.",
+        "time_stop": "if TLT is still between 80.50 and 82.50 after the 2027-01-27 FOMC, the duration trade is not paying and the position should be reduced"
+      },
+      "stop": 78.6,
+      "position_size_pct": 2,
+      "requires_margin": false,
+      "risk_tier": "standard",
+      "win_probability": 0.42,
+      "avg_dollar_volume": 3137739211,
+      "catalyst": {
+        "event": "FOMC January 2027 decision 2027-01-27 14:00 ET, plus December CPI mid-January. The December 2026 hike is now behind this position and the long end rose through it.",
+        "datetime_et": "2027-01-27T14:00",
+        "action": "Hold. Do not add before the January meeting; the position is already at full size.",
+        "wait": false
+      },
+      "thesis": "POSITION UPDATE \u2014 HOLD, AND THIS REVERSES THE EXIT PUBLISHED ON 2026-12-07. That report told holders to sell the entire TLT long at the Monday open, immediately and unconditionally, at 80.51. TLT has risen every week since and closed Friday at 81.78, so the exit call was premature and acting on it would have cost about 1.6%. The reason it was wrong is the reason to hold now: the long end rallied THROUGH a 25bp hike. The Committee raised to 4-4.25% on 2026-12-09 and the 10y fell from the 5.08% the exit was written against to 4.93% on 2026-12-10, with 2s at 4.78% and the 10y-2y curve down to +0.14 and flattening. That is a bull flattening \u2014 credible tightening suppressing long-run inflation expectations \u2014 which is exactly the regime in which 20-year duration works while the front end suffers. The November CPI index fell month-on-month, so a 4.93% nominal 10y is a real yield near 2%. Price confirms rather than contradicts: 81.78 is above both the 20d at 80.70 and the 50d at 80.33, and the 50d is rising.",
+      "key_risk": "The Fed is explicit that it is not finished \u2014 a 4.6% median dot for end-2027 \u2014 and the market prices a 74% chance of a further hike as soon as January. If the long end stops distinguishing between policy rates and inflation expectations and simply sells off with the front end, a bear flattening takes TLT back through the 50d quickly. A 0.97% ATR also means this instrument moves slowly, so the position can be wrong for weeks without hitting its stop, which ties up capital rather than losing it outright.",
+      "counter_argument": "The strongest case against holding is the one this report itself made six days ago and should not simply drop: a 20-year-plus Treasury fund is the most rate-exposed instrument available on Robinhood, and the central bank has told you it intends to raise rates further. The honest answer is that the exit thesis confused the front end with the long end. Every piece of it has since been tested: the hike happened, and the 10y fell 15bp rather than rising. Duration is not a bet on where the policy rate goes, it is a bet on where the Committee ends up relative to inflation, and a flattening curve says the market believes this Committee gets there. The position is kept at existing size, not increased, because the January meeting is a genuine risk \u2014 but reversing a wrong call is cheaper than defending it. RED TEAM ADDITION \u2014 THE UNDISCLOSED CROSS-POSITION TENSION: this report is also short ITB, whose stated driver is a 30-year mortgage rate at 7.23% priced off the same 10-year Treasury this position is long. If TLT reaches 84.30 the long end has rallied ~18bp and the mortgage rate follows it toward 7.05%, which is the ITB short's transmission weakening. The two rows are partially offsetting rather than additive. Over six weeks the magnitude is second-order \u2014 7.23% to ~7.05% does not re-open the housing market \u2014 so both are kept, but the book carries less net directional rate exposure than two separate rows imply.",
+      "evidence": [
+        {
+          "kind": "positioning",
+          "detail": "US10Y 4.93% on 2026-12-10 against the 5.08% the 2026-12-07 exit was written on; US2Y 4.78%; 10y-2y spread +0.14 on 2026-12-11 and narrowing from +0.15 \u2014 a bull flattening through a hike",
+          "source": "https://fred.stlouisfed.org/series/T10Y2Y"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "Last close 81.78 above the 20d SMA 80.70 and the rising 50d at 80.3333; higher weekly closes 80.51 / 80.63 / 81.55 / 81.78 across the hike; stop 78.60 is 2.13 below the 80.30 entry, 2.68 ATR on a 0.7969 ATR, well clear of the 1.8 ATR ETF floor",
+          "source": "https://finnhub.io/api/v1/stock/candle?symbol=TLT"
+        },
+        {
+          "kind": "dated_catalyst",
+          "detail": "Next FOMC decision 2027-01-27 14:00 ET, confirmed against the Kalshi contract calendar for the January 2027 meeting",
+          "source": "https://robinhood.com/us/en/prediction-markets/economics"
+        }
+      ],
+      "sources": [
+        "https://fred.stlouisfed.org/series/DGS10",
+        "https://fred.stlouisfed.org/series/T10Y2Y",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://fred.stlouisfed.org/series/CPIAUCSL"
+      ],
+      "rank": 2,
+      "risk_reward": 2.35,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.35,
+        "claimed_risk_reward": 2.35,
+        "breakeven_probability": 0.299,
+        "stated_win_probability": 0.42,
+        "expectancy_r": 0.407,
+        "claimed_edge": 0.121,
+        "stop_atr_multiple": 2.13,
+        "live_price": 81.78,
+        "live_price_asof": "2026-12-11T21:00:00+00:00",
+        "market_session": "closed",
+        "price_age_minutes": 2336.9,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": 0.7969,
+        "checked_at_et": "2026-12-13T06:57:42-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.35:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 80.3 is -1.8% from live 81.78"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2027-01-27 is ahead of us"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "target is 5.02 ATR away, 15 session(s) to get there"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "stop is 2.13 ATR from entry \u2014 clears the 1.8 ATR floor for a swing etf but sits under the 2.25 ATR level where stop-outs have clustered"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "42% claimed vs 30% break-even at 2.35:1 \u2014 expectancy +0.41R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is closed; last price 2026-12-11T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 3 independent kinds: dated_catalyst, positioning, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "3 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "KMX",
+      "instrument": "CarMax Inc",
+      "asset_class": "stock",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "swing",
+      "conviction": 2,
+      "unit": "usd",
+      "last_price": 51.83,
+      "last_price_asof": "2026-12-11T16:00:00-05:00",
+      "price_source": "finnhub",
+      "entry": {
+        "ideal": 50.77,
+        "zone_low": 49.6,
+        "zone_high": 51.9,
+        "order_type": "limit",
+        "condition": "POSITION UPDATE \u2014 already filled at 50.77 on 2026-12-10, entry unchanged and not re-quoted. Holders do nothing. Anyone not yet filled may still start a partial below 51.90 before the 2026-12-17 open, but this is no longer a fresh entry."
+      },
+      "exit": {
+        "target": 59.5,
+        "target_2": 63.0,
+        "scale_plan": "RED TEAM REVISION \u2014 TRIM TWO-THIRDS BEFORE THE 2026-12-17 PRE-OPEN PRINT, at Monday's or Tuesday's open, carrying no more than ~1% into the event. The original plan said 'do not reduce ahead of it' on the grounds that the stop could absorb an earnings gap; it cannot (see key_risk), so this event is managed with size instead of with the stop, and 1% is also the ceiling this report's own rules put on a conviction-2 idea. On the balance: trim the rest into any gap above 57, let what is left run to 59.50 and trail. If the print is a fifth straight beat and the stock holds above 54, raise the stop to 50.00 and re-add toward 3% once a post-print stop can actually be placed where it would be honoured.",
+        "time_stop": "if KMX is still between 50 and 53 on 2027-01-16, the beat record is no longer being rewarded and the position should be reduced"
+      },
+      "stop": 46.5,
+      "position_size_pct": 1.0,
+      "requires_margin": false,
+      "risk_tier": "standard",
+      "win_probability": 0.38,
+      "avg_dollar_volume": 113025577,
+      "catalyst": {
+        "event": "CarMax Q3 FY2027 earnings, 2026-12-17 before the open, consensus EPS 0.4653 on the fetched finnhub calendar",
+        "datetime_et": "2026-12-17T07:00",
+        "action": "TRIM TWO-THIRDS before the 2026-12-17 pre-open print, leaving ~1%. This reverses the original 'do not reduce ahead of it' instruction: the beat record does not survive inspection as a price edge (see counter_argument) and a stop 8.4% from entry cannot function across a pre-open gap on a stock that has gapped -21%, -13%, -12% and -10%.",
+        "wait": false
+      },
+      "thesis": "POSITION UPDATE \u2014 HOLD, levels unchanged, opened 2026-12-10 at 50.77 and now 51.83. CarMax has beaten consensus four quarters running by a wide margin: +56.1%, +32.4%, +46.8% and +34.5% on the fetched surprise record. That is not a one-off; it is a consensus that has been systematically modelling this business too low through a full year, and the Q3 print lands 2026-12-17 pre-open. The analyst base is moving the same way \u2014 bullish share 29.2% and improving, zero sell ratings as of 2026-12-01, against one sell in October \u2014 and five distinct insiders bought open-market with no offsetting sales. Friday closed +3.58% at 51.83 on an expanding range, reclaiming the 20d at 50.84. The stop at 46.50 sits 2.20 ATR below the 50.77 entry on a 1.94 ATR, which is a compliant swing stop for ordinary sessions. RED TEAM CORRECTION: it is NOT, as this row originally claimed, a stop that can absorb an earnings gap, and that false claim was the stated reason for holding KMX into its print while selling LEN, CAG and DKS before theirs \u2014 see key_risk and counter_argument. Note also that 51.83 has reclaimed the 20d at 50.838 but remains BELOW the 50d at 52.326, which the original row cited only the favourable half of.",
+      "key_risk": "THE STOP CANNOT FUNCTION ACROSS THIS PRINT, AND THE 2.04:1 RATIO DOES NOT APPLY TO IT. The 46.50 stop is 8.4% below the 50.77 entry and 10.3% below Friday's 51.83 close. KMX's own overnight gap record from the fetched nasdaq bars: -21.1% (2025-09-25), -13.2% (2025-04-10), -11.6% (2025-11-06), -10.0% (2026-04-14), +12.1% (2024-12-19), +9.2% (2025-06-20). Four recent gaps exceeded the entire stop distance, and the 2026-12-17 print is PRE-OPEN, so a stop fills at the opening print and not at 46.50. Against the historical downside gap the real risk across the event is roughly 9-10 points versus 8.73 points of reward \u2014 about 1:1, not 2.04:1. That is why the position is trimmed into the print rather than held whole. SECONDARY, AND UNCHANGED: used-vehicle retail is a rate-transmission business. CarMax Auto Finance funds a loan book, and a Fed that has just hiked to 4-4.25% with a 4.6% median dot for end-2027 raises both its cost of funds and the monthly payment its customer is quoted, so a provision build or a credit-loss guide-down would hit the stock even on an EPS beat.",
+      "counter_argument": "RED TEAM \u2014 THE BEAT RECORD IS NOT THE EDGE IT IS SOLD AS, WHICH IS WHY CONVICTION IS NOW 2. The thesis is that four consecutive wide EPS beats predict a fifth AND that the fifth gets paid. The first half may well be true; the second is refuted by this stock's own tape. The four cited beats (+56.1/+32.4/+46.8/+34.5%) map to the 2025-12-18, 2026-04-14, 2026-06-25 and 2026-09-29 prints, and the price reaction to them was -6.5% / -10.0% / +3.6% / +6.8% on the open and -4.2% / -15.1% / +4.2% / +4.7% close-to-close \u2014 two up, two down, negative on average, including a 15% single-day loss on a quarter that beat by a wide margin. A consensus that models this business too low is a real observation, but it is not evidence that the market pays for the surprise, and the surprise is the entire thing being paid for here. The original row's own framing therefore inverts: it used gap capacity to justify holding KMX into its print while selling three other names before theirs, and the gap capacity does not exist. WHAT SURVIVES is the cheaper, slower case \u2014 zero sell ratings as of 2026-12-01 against one sell in October, bullish share 29.2% and improving, six open-market insider buys by five distinct buyers with no sales, and a stop that works normally once the binary is behind it. That is a position worth owning after the print, not a reason to carry 3% unhedged through it. The prior defence \u2014 that the beat run was produced while the Fed moved from cutting to hiking, so rates are not a new variable \u2014 still stands and is the reason this is trimmed rather than closed.",
+      "evidence": [
+        {
+          "kind": "dated_catalyst",
+          "detail": "Q3 FY2027 earnings 2026-12-17 bmo, EPS est 0.4653, confirmed on the fetched finnhub earnings calendar",
+          "source": "https://www.earningswhispers.com/calweek/20261214"
+        },
+        {
+          "kind": "positioning",
+          "detail": "Four consecutive beats of +56.1/+32.4/+46.8/+34.5 percent; analyst bullish share 29.2% improving with zero sell ratings; six open-market insider buys by five distinct buyers, $1.27M, no sales",
+          "source": "https://finnhub.io/api/v1/stock/recommendation?symbol=KMX"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "Friday close 51.83 reclaimed the 20d SMA at 50.838 on a +3.58% expanding-range day; the 46.50 stop is 2.20 ATR below entry on a 1.9396 ATR and sits under the 47.86 120-day range low",
+          "source": "https://finnhub.io/api/v1/stock/candle?symbol=KMX"
+        }
+      ],
+      "sources": [
+        "https://www.earningswhispers.com/calweek/20261214",
+        "https://finnhub.io/api/v1/stock/recommendation?symbol=KMX",
+        "https://finnhub.io/api/v1/stock/insider-transactions?symbol=KMX",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      ],
+      "rank": 3,
+      "risk_reward": 2.04,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.04,
+        "claimed_risk_reward": 2.04,
+        "breakeven_probability": 0.329,
+        "stated_win_probability": 0.38,
+        "expectancy_r": 0.155,
+        "claimed_edge": 0.051,
+        "stop_atr_multiple": 2.2,
+        "live_price": 51.83,
+        "live_price_asof": "2026-12-11T21:00:00+00:00",
+        "market_session": "closed",
+        "price_age_minutes": 2337.0,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": 1.9396,
+        "checked_at_et": "2026-12-13T06:57:42-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.04:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 50.77 is -2.0% from live 51.83"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2026-12-17 is ahead of us"
+          },
+          {
+            "check": "earnings_date",
+            "status": "pass",
+            "detail": "earnings date 2026-12-17 confirmed against the calendar"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "target is 4.5 ATR away, 15 session(s) to get there"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "stop is 2.2 ATR from entry \u2014 clears the 2.0 ATR floor for a swing stock but sits under the 2.5 ATR level where stop-outs have clustered"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "38% claimed vs 33% break-even at 2.04:1 \u2014 expectancy +0.15R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is closed; last price 2026-12-11T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 2 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "1.0% is within the 1% lottery-ticket ceiling for conviction 2"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 2 rests on 3 independent kinds: dated_catalyst, positioning, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "2 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "KXFEDDECISION-27JAN-H0",
+      "instrument": "Fed rate decision January 2027 \u2014 Fed maintains rate",
+      "note": "CUT BY THE RED TEAM FROM RANK 1 \u2014 the edge does not survive its own arithmetic, and it failed on two independent grounds either of which is sufficient.\n\n(1) THE LOAD-BEARING LEG USES A BENCHMARK CHOSEN PER LEG. The row itself says 'the dot arithmetic, not the meeting pattern, is now the load-bearing leg', and that arithmetic is applied two incompatible ways inside one report. For January, a non-SEP meeting, the dots are spread evenly across all eight 2027 meetings to produce a '~25% per meeting' base rate, making 74% look 49 points rich. For March, in the KXFEDDECISION-27MAR-H25 watchlist note, the same dots are concentrated onto the four SEP meetings to produce a '~50%' base rate, making 59% 'fair to slightly rich'. Both benchmarks cannot be right. If the hikes land on SEP meetings, non-SEP January should price near zero and the gap would be enormous \u2014 but that is the meeting-pattern claim this row already refuted against itself with the 2025-10-30 non-SEP cut. If they are spread evenly, March at 59% is grossly rich rather than fair. The denominator was selected to make each leg's conclusion come out, which is a free parameter and not an edge.\n\n(2) SUMMING THE BOARD REVERSES THE DIRECTION OF THE CLAIMED MISPRICING. The December SEP median of 4.6% for end-2027 against a 4.125% midpoint is +47.5bp, about 1.9 hikes of 25bp. The market's own board prices roughly 0.75 expected hikes in January and 0.585 in March \u2014 about 1.33 across the first two meetings, leaving ~0.57 for the remaining six. That totals LESS than the 1.9 the Committee projects. On the dot arithmetic the market is, if anything, less hawkish than the Fed, not more; it is front-loaded, which is exactly what a Committee that has just hiked 12-0 while calling inflation elevated and activity strong would produce. Comparing one meeting's conditional price to an annual per-meeting average would label any front-loaded path a mispricing.\n\n(3) THE 5.33:1 RATIO IS AN ARTIFACT OF A STOP THE PLAN NEVER INTENDS TO USE. The validator computed 5.33:1 from entry 26, target 90, stop 14 \u2014 but the scale plan says the contract is 'intended as a hold to the 2027-01-27 resolution' with 'no time stop needed', and key_risk states 'max loss is the premium, but that is a total loss of the position'. Those two cannot both be true alongside a 14-cent stop. On the honest binary economics the risk is the full 26-cent premium against 74 cents of reward: 2.85:1, a 26% break-even rather than the stated 15.8%, and expectancy of about +0.35R rather than +1.22R. The claimed edge is ~9 points, not 19.2.\n\nWHAT REMAINS AFTER ALL THAT is an interpretive reading of statement language, against a market carrying ~1.1M contracts of open interest across two series that independently agree at ~76%. The skill's rule is that a claimed edge needs a mechanism named in the thesis or the probability comes down; the named mechanism fails inspection, so the probability comes down toward the market's 26% and there is no trade left. Nothing here says the Fed will hike in January \u2014 only that 26 cents is not demonstrably the wrong price for the possibility that it does not. Cutting this also removes the internal tension the report disclosed against its own ITB short.",
+      "trigger": "A reason to disagree with the market that does not depend on redistributing the dots: a dated Warsh or Committee communication pointing away from a January move, or December core CPI at or below 0.2% m/m in mid-January with the contract still in the 20s.",
+      "demoted_from_rank": 1,
+      "demotion_reason": "Load-bearing dot arithmetic uses a per-leg benchmark and reverses sign once the whole board is summed; the 5.33:1 ratio comes from a 14-cent stop that contradicts both the hold-to-resolution plan and the stated max loss, with honest binary economics of 2.85:1 at a 26% break-even."
+    },
+    {
+      "symbol": "LEN",
+      "instrument": "Lennar Corp Class A",
+      "note": "CLOSE THE LONG AT MONDAY 2026-12-15 OPEN, AT MARKET \u2014 an instruction, not a demotion. Filled 2026-11-13 at 79.50, last 75.91 (-4.5%). It sits here rather than in the recommendations list because an exit has no stop and no reward-to-risk, so a validator built for entries cannot pass it, and publishing it as a `sell` would open a phantom short row in the performance tracker. The reason to exit: the 71.78 stop is 1.38 ATR below the last close on a 2.9901 ATR, which cannot absorb the 2026-12-16 after-close Q4 print; price is below the 20d 80.975 and 50d 81.665; analyst support is 7.1% bullish and falling with 13 sell plus 2 strong sell; and the rate-relief premise is contradicted at the source by the 2026-12-09 FOMC hike to 4-4.25%. The book is also short ITB, of which Lennar is a large holding, so the two rows partly cancel across the same event. Do NOT establish a short in its place.",
+      "trigger": "Sell at the Monday open. Flat before 2026-12-16 16:00 ET."
+    },
+    {
+      "symbol": "CAG",
+      "instrument": "Conagra Brands Inc",
+      "note": "CLOSE THE LONG AT MONDAY 2026-12-15 OPEN, AT MARKET \u2014 an instruction, not a demotion. Filled 2026-11-14 at 14.40, last 13.68 (-5.0%), and the position has run 29 days with NO STOP AT ALL, which breaks this report's own rule that every idea carries a downside. Q2 prints 2026-12-17. From the company's own Q1 FY27 release: FY27 organic net sales -3% to -1%, adj EPS $1.40-1.50 against the $1.70 consensus it was issued into, dividend cut to $0.70, net debt $7.4B against roughly $980M annual FCF refinancing into a 4-4.25% policy rate. The tell is that a +43.9% Q1 beat produced a reaffirmed, not raised, guide. Analysts 4.0% bullish and flat. Do not replace it with a short: a 5.1% yield on the cut dividend is a poor borrow and most of the de-rating is done. This repeats the exit published 2026-12-12, which was not executed.",
+      "trigger": "Sell at the Monday open, and in any case before the 2026-12-17 print."
+    },
+    {
+      "symbol": "DKS",
+      "instrument": "DICK'S Sporting Goods Inc",
+      "note": "CLOSE THE LONG AT MONDAY 2026-12-15 OPEN, AT MARKET \u2014 risk control, not a view on the company. Filled 2026-11-13 at 144.50, last 133.66 (-7.5%). ATR14 is 8.22, 6.15% of price; the 129.00 stop is 0.57 ATR below the last close, inside a single ordinary session. The repair was attempted and failed: a 2.0 ATR stop lands at 117.22, below the 120.15 range low, and reward-to-risk from the fixed 144.50 entry then collapses to 1.14; a 120.00 stop gives 1.27. Against a 2.0 R:R floor and a 2.0 ATR stop floor the feasible set is empty, so the position should not exist. DKS beat by +36.7% last quarter and is 44.7% off its 241.70 high \u2014 this is an unworkable risk specification, not a broken business. Third publication of this exit (2026-11-24, 2026-12-12); still not executed.",
+      "trigger": "Sell at the Monday open. Re-entry is a separate trade, only at a price where a stop below 120.15 is economic."
+    },
+    {
+      "symbol": "XLV",
+      "instrument": "Health Care Select Sector SPDR Fund",
+      "note": "CLOSE THE LONG AT MONDAY 2026-12-15 OPEN, AT MARKET \u2014 to fix a correlation breach, choosing the most at-risk leg. The book runs four longs on one driver (PFE, ABT, CVS, XLV) against a cap of three. The overlap is literal and verified at the issuer: State Street's fund page shows XLV holding Abbott at 2.75% and Pfizer at 2.46% as of 2026-12-10. XLV is the redundant expression and the nearest to being stopped \u2014 179.46 against a 176.00 stop is 1.09 ATR of room on a 3.18 ATR, below both the 20d 182.95 and 50d 180.42, while PFE, ABT and CVS sit 5.1%, 7.0% and 10.8% above their stops. Argued the other way honestly: on base rates the ETF is this report's better lane (3/15 and -2.0% against stocks at 2/39 and -7.2%), so category said cut a single name; stop proximity decided it. Keep PFE, ABT and CVS. Do not short it.",
+      "trigger": "Sell at the Monday open. The healthcare thesis is unchanged and stays expressed in the three single names."
+    },
+    {
+      "symbol": "HII",
+      "instrument": "Huntington Ingalls Industries Inc",
+      "note": "TRIM TWO-THIRDS AT MONDAY'S OPEN AT OR ABOVE 305, AND RAISE THE STOP ON THE BALANCE 238.50 -> 296.00. Two manual actions; nothing downstream applies them. Filled 2026-10-12 at 262.00, last 308.67 (+17.8%) \u2014 the best position in the book, and nothing is wrong with it: analysts 61.1% bullish and improving +2.3, beats of +23.5% and +37.2%, above a rising 20d 301.13 and 50d 290.68. The problem is forward reward-to-risk: from 308.67 the 324.81 target is 16.14 away while the 238.50 stop is 70.17 below \u2014 0.23, and a stop 9.20 ATR below the market on a 7.63 ATR name protects nothing. A 296.00 stop takes that to 1.27 and locks about +13% on the balance. Not in the recommendations list because the levels cannot be expressed to a validator built for entries: a profit stop at 296.00 sits ABOVE the 262.00 filled entry, which fails the direction-ordering check whichever way the row is written. This is a stop raised on a filled, profitable position that reduces claimed upside \u2014 not the pre-publication stop-walking that lifted KRE from 2.19 to 4.07 while making that trade strictly worse.",
+      "trigger": "Trim at or above 305 on Monday; stop to 296.00 on the remaining third, trailing toward the 334.53 range high."
+    },
+    {
+      "symbol": "ADBE",
+      "instrument": "Adobe Inc",
+      "note": "HOLD AT EXISTING SIZE, RECLASSIFIED SWING -> LONG_TERM, NO ADDS BEFORE THE Q1 FY2027 PRINT. This REVERSES the 2026-12-12 instruction to close at the Monday open, and the reversal rests on the 8-K read this run rather than on coverage of it. Filled 2026-12-02 at 218.00, last 207.89 (-4.6%). The row as carried was not a tradeable specification \u2014 a swing with a 331.10 target (+52%) and no stop. From Adobe's Q4 FY2026 release: Q4 revenue $6.87B +11% y/y, non-GAAP EPS $6.38; FY2027 guided to $27.90-28.10B revenue, $28.00-28.20 non-GAAP EPS, ~45.0% non-GAAP operating margin. At 207.89 that is 7.40x forward guided EPS, and against FY26's summed $24.53 the FY27 midpoint is +14.6% EPS growth \u2014 PEG near 0.5. NOT published as a recommendation, on its own arithmetic: target 337 (12x) against a 168 bear case (6x) is 2.38 from the fixed 218.00 entry, BELOW the 2.5 long_term floor. The entry is not re-quoted to fix that, because the shares were bought at 218. From the 207.89 last close the same levels give 3.24, which is why adds are permitted later and a new entry is not published now. The bear case is the honest one: FY27 revenue is guided at or below the $28.10B ARR base with ~$520M of it a 53rd week, so organic revenue is roughly flat and EPS grows on margin and buyback \u2014 what a melting ice cube looks like before revenue turns, with management naming headwinds in individual customer acquisition, the segment genAI substitutes for most directly.",
+      "trigger": "Invalidation is a business metric, not a price: ending ARR growth failing to reaccelerate off the ~3% FY27 guide at the Q1 FY2027 print. Adds in thirds below 212, 198 and 190 only after that print."
+    },
+    {
+      "symbol": "/MBTZ6",
+      "instrument": "Micro Bitcoin Futures, December 2026",
+      "note": "RETIRE \u2014 do not carry as live. Short published 2026-11-09 at 74,075 against a $47,681 spot, 36% away, and never filled. Two independent reasons: the level is unreachable, and Z6 is the December contract, now at expiry, which must never be re-pitched inside its final week. Already flagged for withdrawal on 2026-12-12.",
+      "trigger": "None. Any future bitcoin futures expression needs a live contract month and its own underwriting."
+    },
+    {
+      "symbol": "KXFEDDECISION-26DEC-H0",
+      "instrument": "Fed rate decision December 2026 \u2014 Fed maintains rate",
+      "note": "RETIRE \u2014 resolved. Published 2026-11-21 at 10c and never filled. The December meeting happened on 2026-12-09 and the Committee hiked 25bp to 4-4.25%, 12-0, so the contract no longer exists to be entered.",
+      "trigger": "None. Resolved."
+    },
+    {
+      "symbol": "KXFEDDECISION-26DEC-H26",
+      "instrument": "Fed rate decision December 2026 \u2014 hike above 25bps",
+      "note": "RETIRE \u2014 resolved. Published 2026-11-29 at 5c and never filled. Same meeting, same resolution: a 25bp hike, so this leg is dead.",
+      "trigger": "None. Resolved."
+    },
+    {
+      "symbol": "ARKK",
+      "instrument": "ARK Innovation ETF",
+      "note": "RETIRE rather than re-level, with the arithmetic for it. Short published 2026-12-03 at 78.50, never filled, and the market is now 69.29 \u2014 the entry sits 13.3% above the tape and 4.5 ATR away on a 2.96 ATR, so the move happened without the trade. Re-pitching at the 20d 70.67 with a compliant 1.8 ATR ETF stop at 76.00 and the 62.69 range low as target gives 1.50, under the 2.0 floor. There is no level that is both reachable and economic, and chasing it down is how the late short gets published.",
+      "trigger": "None. A new ARKK short would be a new trade needing levels that clear the floors with room."
+    },
+    {
+      "symbol": "TBF",
+      "instrument": "ProShares Short 20+ Year Treasury",
+      "note": "TRACKING QUESTION, NOT AN IDEA \u2014 flagged for whoever maintains the position state. Published 2026-12-04 as a BUY at 26.10 with the last print at 25.46. A limit buy above the market should have filled on any bar that traded through, so either it filled and was not graded, or the entry carried a condition that is not visible in the stored row. Not re-pitched this run. The 12-11 and 12-12 rows sitting below their entries (UUP, NRG, XLU, OXY) are expected \u2014 a report published pre-open on Friday has not had a session to fill in.",
+      "trigger": "Reconcile the stored fill state; no trade action."
+    },
+    {
+      "symbol": "LEN-LONGTERM",
+      "instrument": "Lennar Corp Class A \u2014 long-term accumulation, not yet actionable",
+      "note": "The counter-signal to today's exit, kept separate on purpose. Berkshire Hathaway bought LEN open-market in October \u2014 24 transactions, roughly $329M at $77.93-$79.74, with no offsetting sales in six months. That is the strongest bull signal available on the name and it is answered on horizon, not dismissed: Berkshire underwrites years with no stop, while the position being closed today is a swing 1.38 ATR from its stop into a binary. Deliberately NOT captured as a second LEN recommendation, because synthesis takes the last row per symbol and a long_term LEN row would silently overwrite the exit \u2014 the report would tell holders to buy a position it also needs them to close.",
+      "trigger": "Do not buy until LEN trades 68-72 AND the 2026-12-16 Q4 print is behind it. Then it is a new trade needing its own underwriting."
+    },
+    {
+      "symbol": "PQC-BASKET",
+      "instrument": "Post-quantum cryptography migration basket",
+      "note": "WATCHLIST ONLY \u2014 PREMISE WITHDRAWN DURING THE RUN. The most differentiated finding of the session and not a trade. The mandate is real and dated: EO 14412 / OMB M-26-15 puts federal high-value systems on PQC key establishment by 2030-12-31 and signatures by 2031-12-31, NIST IR 8547 deprecates quantum-vulnerable public-key algorithms after 2030, a FAR rule for covered contractors is due around 2026-12-19, and CBOM minimum elements are due 2027-03-19. A joint NSA/CISA/ONCD statement on 2026-12-02 found no immediate, widespread threat while urging faster migration, and NIST followed on 2026-12-03 with a more aggressive deprecation timeline. What killed the trade: NET gapped from 329.98 (12-02) to 384.01 (12-04), roughly +16% on the advisory as the largest deployer of post-quantum TLS, then round-tripped the entire move to 309.43. The market did not miss the story; it priced it within a day and took it back. 'A dated mandate nobody noticed' is false. No instrument could be underwritten anyway \u2014 CIBR did not react at all, and the pure-play certificate and PKI names (DigiCert, Entrust) are private.",
+      "trigger": "Whether the ~2026-12-19 FAR rule produces a second, more durable repricing than the one-day round trip."
+    },
+    {
+      "symbol": "KXRECSSNBER-27",
+      "instrument": "NBER recession called for 2027 \u2014 NO",
+      "note": "RIGHT VIEW, UNPUBLISHABLE PAYOFF. The market prices 29/30c (OI 510,980, cumulative volume 1,292,560) that BEA reports two consecutive negative GDP quarters between Q4 2026 and Q4 2027. 30% looks rich, not cheap: the FOMC wrote 'expanding at a strong pace' and 'domestic spending has been resilient' on 2026-12-09, unemployment is 4.0% and falling, the 10y-2y curve is +0.14 and still positive, and a central bank does not hike into a visible contraction. But buying NO at ~70c to win ~30c is 0.42:1, nowhere near the 2.0 swing floor \u2014 positive expected value at my confidence and still the wrong shape of position to publish, which is exactly what the floor exists to stop. KXRECSSNBER-26 at 1/2c is effectively resolved and dead.",
+      "trigger": "Revisit only if it trades above 45c, where the payoff could clear the floor."
+    },
+    {
+      "symbol": "KXFEDDECISION-27MAR-H25",
+      "instrument": "Fed rate decision March 2027 \u2014 hike 25bps",
+      "note": "REJECTED as the paired leg to the January hold, and recorded so the pair is not reconstructed later. If the dots imply roughly two hikes across 2027's eight meetings, the four SEP meetings (Mar, Jun, Sep, Dec) each carry about 50%. The market is at 59% \u2014 fair to slightly rich, not cheap. Only the January leg is mispriced, so only the January leg is taken. Publishing both would have looked like a tidy spread and been half unfounded.",
+      "trigger": "A March price materially below the ~50% the dot arithmetic supports."
+    },
+    {
+      "symbol": "NET",
+      "instrument": "Cloudflare Inc",
+      "note": "REJECTED OUTRIGHT, not held for entry \u2014 the gap flagged mid-run is now diagnosed and closed. The -6.48% Friday drop is part of a ~17% three-session decline driven by unverified breach rumours Cloudflare said had 'Zero Merit', with no confirmed outage; Jefferies upgraded to Buy with a $500 target on 2026-12-11 and the stock fell 6.5% that day. Rejected on arithmetic rather than narrative: ATR14 is 26.55, 8.58% of price, so a compliant 2.0 ATR stop is 17% wide (256 from a 309 entry) and clearing the 2.0 floor from there needs a 415 target against a 389.00 range high \u2014 the idea requires a new all-time high to qualify, so it does not qualify. Friday also closed at 309.43 off a 341.48 open on 21.1M shares against a 4-6M norm: closing on the low on 4x volume is not a reversal to buy.",
+      "trigger": "None pending. A long-duration growth multiple is the wrong thing to buy blind in a hiking regime."
+    },
+    {
+      "symbol": "WGO,CCL,TRV,CB,ALL,AIG,PGR",
+      "instrument": "Rejected new ideas \u2014 rate-sensitive consumer and P&C insurance",
+      "note": "Recorded because the pattern that produced them is how five of the last five weeks' stop-outs got published: a regime-aligned narrative plus an oversold chart. WGO is the perfect regime fit \u2014 financed big-ticket discretionary with mortgages at 7.23% \u2014 and the name does not support it: analysts flat not deteriorating at 42.1% bullish with one sell, a mixed surprise record (+3.7/-13.9/+11.9/+184.0%), and $17.3M average dollar volume is thin for a short into a binary where a compliant 2.0 ATR stop is 9.3% wide. CCL is rejected on the tape: 29.46 is ABOVE both its 20d 28.70 and 50d 28.15 and only 6.7% off its high \u2014 shorting an uptrend because the balance sheet dislikes rates is a thesis looking for a chart. The five P&C insurers are all below their 20d and 50d while a hiking Fed lifts investment income on float, which is the shape of a mispricing and is not one: Swiss Re projects global P&C pricing soft through 2027 with underwriting margins compressing from 4.4% of premiums in 2026 to 1.7% in 2027, Chubb's management has walked away from 55% of large-account property net written premiums as underpriced, and Allstate carries $1.72B of catastrophe losses last quarter plus a November charge. A sector declining for a good reason is not a discount. Also: a third short of this kind would have pressed the correlation cap, since the IWM and ITB shorts are already two positions on rates breaking rate-sensitive cyclicals.",
+      "trigger": "For the insurers, evidence the underwriting cycle has turned rather than the rate cycle. For WGO and CCL, a chart that agrees with the thesis."
+    },
+    {
+      "symbol": "BTC",
+      "instrument": "Bitcoin",
+      "note": "WATCHLIST, NOT A TRADE, IN EITHER DIRECTION. Spot $47,681 after a -45% drawdown from the 240-day closing high of 86,597, below SMA20 52,992 / SMA50 64,356 / SMA200 69,713 \u2014 no reclaim of anything. The crash ran 2026-12-03 to 2026-12-06 (58,890 -> 43,042), i.e. BEFORE the 2026-12-09 hike rather than because of it. Not bought: the underlying report is of AI-assisted cryptanalysis of elliptic-curve cryptography, and Bitcoin signatures are ECDSA on secp256k1 \u2014 a quantum timeline is a 2030s problem but an AI-found classical weakness is not dated at all, and no primary source establishes what those labs actually found. The drawdown may be a rational repricing of an existential risk rather than a panic, and an idea whose central risk cannot be sized does not publish. Mechanically against it too: a $2,070 (4.3%) average daily move means a stop clearing the 2.5 ATR crypto floor is ~12% away. Not shorted either \u2014 after -45% and an +11% bounce off 43,042 a fresh short is late.",
+      "trigger": "A primary source on what the AI labs found, or a reclaim of the 52,992 SMA20."
+    }
+  ],
+  "validation_summary": {
+    "checked": 3,
+    "passed": 0,
+    "warned": 3,
+    "failed": 0,
+    "enforced": true
+  }
+}
