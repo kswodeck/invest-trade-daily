@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T05:31:08-05:00",
-  "last_run_at": "2026-12-15T05:31:08-05:00",
+  "updated_at": "2026-12-15T18:32:20-05:00",
+  "last_run_at": "2026-12-15T18:32:20-05:00",
   "discovery_error": null,
   "open": [
     {
@@ -507,10 +507,11 @@
       "status": "rejected",
       "tier": null,
       "rejections": [
-        "spread 0.00% below the 1.5% floor",
+        "spread -0.73% below the 1.5% floor",
         "30-day average volume 37,665 under the 50,000-share exit-liquidity floor"
       ],
       "risk_flags": [
+        "market_price_above_offer",
         "foreign_private_issuer",
         "litigation_or_regulatory_condition"
       ],
@@ -557,14 +558,14 @@
       "withdrawal_deadline": "2027-02-18",
       "withdrawal_basis": "expiration_date",
       "max_shares_sought": null,
-      "market_price": 9.5,
-      "price_asof": "2026-12-14T21:00:00+00:00",
+      "market_price": 9.57,
+      "price_asof": "2026-12-15T21:00:00+00:00",
       "price_source": "finnhub",
-      "spread_pct": 0.0,
-      "capital": 940.5,
+      "spread_pct": -0.007315,
+      "capital": 947.43,
       "days_to_expiry": 65,
-      "annualized": 0.0,
-      "gross_profit": 0.0,
+      "annualized": -0.041074,
+      "gross_profit": -6.93,
       "avg_volume_30d": 37665
     }
   ],
@@ -3011,14 +3012,16 @@
   ],
   "funnel": {
     "queries": 96,
-    "pages": 96,
-    "raw_hits": 96,
+    "pages": 95,
+    "raw_hits": 92,
     "filings": 17,
     "documents": 34,
     "window": "2026-10-01..2026-12-15",
     "slices": 4,
-    "failed_queries": 0,
-    "failures": [],
+    "failed_queries": 1,
+    "failures": [
+      "SC TO-T/A \"odd-lot\" 2026-12-15..2026-12-15: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd-lot%22&forms=SC+TO-T%2FA&dateRange=custom&startdt=2026-12-15&enddt=2026-12-15"
+    ],
     "rejected_by": {
       "no ticker": 5,
       "no odd-lot language": 3,
