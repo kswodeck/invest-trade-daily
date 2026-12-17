@@ -1,6 +1,6 @@
 # Odd-lot tender screener — 2026-12-17
 
-Run 2026-12-17 05:31 ET (premarket slot). 9 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
+Run 2026-12-17 18:32 ET (evening slot). 9 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
 
 **No Tier A opportunities today.** That is the ordinary result — an odd-lot tender with a 3%+ spread and a clean condition set is rare, and the thresholds below are not moved to produce one.
 
@@ -21,7 +21,7 @@ _None._
 | Ticker | Form | Filed | Reason |
 | --- | --- | --- | --- |
 | BARK | SC TO-I | 2026-12-16 | odd lots mentioned but no acceptance-before-proration language |
-| BARK | SC TO-I | 2026-12-14 | spread -0.11% below the 1.5% floor; 30-day average volume 38,327 under the 50,000-share exit-liquidity floor |
+| BARK | SC TO-I | 2026-12-14 | spread -0.52% below the 1.5% floor; no 30-day volume available — exit liquidity unknown |
 | — | SC TO-I | 2026-12-02 | no ticker for CIK 0001876006 in the filing or the SEC company list — cannot price the trade |
 | — | SC TO-I | 2026-11-25 | no ticker for CIK 0001954360 in the filing or the SEC company list — cannot price the trade |
 | — | SC TO-I | 2026-11-24 | no ticker for CIK 0002012139 in the filing or the SEC company list — cannot price the trade |
