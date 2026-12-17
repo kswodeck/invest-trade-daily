@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-17",
+  "generated_at_et": "2026-12-17T06:41:06-05:00",
+  "research_minutes": 34,
+  "truncated": false,
+  "data_quality_notes": "WHAT THIS REPORT IS TODAY: five management calls on positions already on the book and no new entries. That is a deliberate output, not an unfinished one. Research ran a full 06:01-06:35 ET against a 60-minute budget and closed with a RESEARCH COMPLETE block plus a later FINAL COUNT, so nothing here is truncated.\n\nRANK IS NOT URGENCY. Ranking follows the mandated order \u2014 conviction, then reward-to-risk \u2014 which puts the two winning shorts on top. But the two time-critical actions this morning are ranks 4 and 5: CAG must be sold at the open before a print whose hour the calendar does not publish, and ADBE is an unstopped long whose catalyst has already resolved against it. Read the closes first.\n\nWHY NO NEW ENTRIES. Five ideas were worked up far enough to price and all five were rejected on stated arithmetic, not on taste: CCL (the best chart on the board and the only name above all three of its averages \u2014 fails the 2.0 swing floor at an honest stop, now on the watchlist with a trigger), MU (no edge in either direction into its print), ITA and XLP (screened as leaders, both below their 20- and 50-day), WGO and KRE (right direction, asymmetry already behind them). Today's other BMO reporters \u2014 ACN, CTAS, FDS \u2014 were examined and none became a candidate for a structural reason: all three report before this report reaches a reader, so a pre-print entry would be a bet placed on the reader's behalf without them seeing the number. KMX is different only because the position is already filled and the sole decision is whether to hold it.\n\nTHE ARITHMETIC WAS RECOMPUTED, NOT CARRIED OVER. All three ratios were rebuilt from the final levels at synthesis against ATR14 refetched from 250 bars: IWM 31.81/14.00 = 2.272 at a 3.17 ATR stop (4.414 ATR), ITB 11.42/5.57 = 2.050 at 2.27 ATR (2.456), KMX 8.73/4.27 = 2.044 at 2.29 ATR (1.866). All clear both the 2.0 swing floor and the ATR stop floor (1.8 ETF, 2.0 stock).\n\nTWO RATIOS SIT JUST ABOVE 2.0, which CLAUDE.md flags as the signature of targets nudged to pass. Stated plainly, because the pattern is real and the explanation has to be checkable: these are not newly set levels. They are the levels already published for positions already filled, and they were left untouched precisely so the ratio could not be improved by editing them. Neither clears its floor by a tightened stop \u2014 KMX's stop sits below the 52-week low, and ITB's has not been walked in despite the position being +9.2%, which is the specific abuse the stop-distance floor exists to catch.\n\nCONVICTION. Every score equals its count of distinct evidence kinds: IWM and ITB carry four kinds (primary document, dated catalyst, technical level, positioning) for a 5; KMX, CAG and ADBE carry three for a 4. KMX's insider cluster \u2014 six open-market buys from five distinct buyers, $1.27M, zero sells \u2014 is the strongest on the book but is the positioning kind already counted, so it does not lift the score past 4.\n\nTHE TWO EXITS CARRY NULL TARGET, NULL STOP AND NULL RATIO BY DESIGN. No reward-to-risk applies to an instruction to close a position; both are marked `sell`, not `sell_short`, and neither is an invitation to open a short. Both are published because the alternative \u2014 an unstopped long held through or past a binary event \u2014 is the failure the risk rules exist to prevent.\n\nALSO FROM THE NOTES, NOT IN RECOMMENDATIONS: PFE and UNP are stopped out. PFE gapped through its 26.40 stop at the 12-16 open after guiding FY2027 revenue to a decline, so it closed at the open rather than at the stop; UNP breached its 275.64 stop on the 12-16 low of 275.55. Neither should be re-entered. Six resting orders need action and are on the watchlist with the reason for each: cancel TBF (contradicts the open TLT long), OXY (needs +11.7% to fill) and /MBTZ6 (contract at expiry); remove both KXFEDDECISION-26DEC contracts (settled on the 12-09 FOMC); re-price or cancel ARKK (direction right, level 10.5% away).\n\nCORRELATION. IWM and ITB are two expressions of one driver \u2014 a hiking Fed pressing rate-sensitive assets \u2014 which is two against the cap of three. KMX is a long and partially offsets them.\n\nDATED-EVENT CAVEAT. The November PCE date of 2026-12-23 08:30 ET rests on two third-party calendars. BEA's own schedule page confirms a Q3 GDP third estimate at that slot but would not confirm Personal Income and Outlays directly, so treat the date as probable rather than verified and re-check before acting on it. The 12-09 FOMC hike and the 2027-01-27 decision date were both read from federalreserve.gov.\n\nSOURCES THAT FAILED, and what each cost:\n- Every index and volatility quote returned ok:false \u2014 ^GSPC, ^NDX, ^DJI, ^RUT, ^VIX, /ES, /NQ, DXY, the US10Y yield quote, gold and WTI. finnhub wants a CFD index subscription, Yahoo returned HTTP 429 on both query hosts, stooq 404, and there is no alphavantage key. Only the 20-year bond proxy resolved. So the regime read below is built from sector-ETF price history rather than index levels, which is sound for drawdowns and moving averages but means no volatility reading was seen all morning.\n- Event contracts: market_data.py events returned unrelated Kalshi multi-leg sports parlays with all price fields null for both 'Fed' and 'CPI'. No implied probability could be honestly quoted, so there is no event-contract candidate.\n- Options-implied move (HTTP 401 from yahoo-options) and short interest (read timeout from api.nasdaq.com) failed on every name. The level-setting check that asks whether a target sits inside what the market prices did not run on any idea here.\n- Crypto prices fetched (BTC 45,383, ETH 1,422.31, SOL 56.76 at 06:01 ET) but no price history, so no levels could be set and no crypto candidate was attempted.\n\nCOVERAGE GAPS. No long-term idea: building a defended valuation anchor and a bear-case price needed fundamentals that could not be fetched reliably, and the rule against stating an unfetched figure binds harder than the wish to fill the lane. The work was done anyway and the conclusion is to wait on a stated condition \u2014 SPY, QQQ and IWM all trade below their 200-day averages with the 50/200 death cross already in place in QQQ and IWM, so the condition is the policy turn (the first FOMC statement that drops 'inflation remains elevated', or a core PCE print that starts the sequence) rather than a price. No small or micro cap candidate: WGO was the only name in that lane reached, and it was rejected. Today's remaining reporters PAYX, AVO, SCHL and IA went unexamined.\n\nTRACK-RECORD CONTEXT, since it shaped the restraint. 5 of 57 closed trades hit target (9%), average -5.9%; stocks are 2 of 41 (5%, -7.4%) and the losses concentrate in long single-name 'cheap quality' equities. Adding a sixth such long into a hiking cycle because the list looked thin is the specific failure the strategy file names, and n=57 is past the noise threshold. Validation demoted 5 idea(s) whose numbers did not check out. 0 more carry warnings \u2014 see the validation block on each.",
+  "market_context": {
+    "summary": "Confirmed structural downtrend, eight days after a rate hike. The central fact of the morning is that the FOMC voted 12-0 on 2026-12-09 to raise the target range 25bp to 4.00-4.25% and said inflation remains elevated \u2014 read from the statement itself. That explains the whole board at once: gold 22.4% off its high on rising real rates, ITB 20.2% off on mortgage rates, IWM 15.3% off because small caps carry floating-rate debt, and SPY 10.9% off and only 1.4% above its 52-week low. Every risk asset checked trades below both its 20- and 50-day averages, SPY, QQQ and IWM are all below their 200-day with the 50/200 death cross already in place in QQQ and IWM, and credit confirms rather than diverging \u2014 HYG is 0.26% off its own 52-week low and KRE 1.1% off its own after a 23% fall. 2026-12-16 was a bounce day (SPY +1.10%, QQQ +1.98%, SMH +5.54%) off a session that closed near the low; treat it as an oversold bounce in a downtrend until SPY reclaims 718, not as a turn. The tension worth holding: realised inflation is softening (headline CPI index fell 337.476 to 337.196 month over month) and unemployment ticked to 4.0%, yet the entire curve sits above the 4.14% effective funds rate, pricing net tightening ahead. TLT is the only instrument on the board above both its averages, which is a price fact rather than a confirmed thesis \u2014 a duration long fights an actively hiking Fed. Defensives and a few quality names (XLP, XLV, CTAS, ACN, FDS, CCL) still hold their own 200-days and are where a long-term buyer looks first once the policy turns; that is a shopping list, not a buy order.",
+    "regime": "risk-off",
+    "levels": {
+      "spy": 696.15,
+      "qqq": 638.94,
+      "iwm": 258.54,
+      "smh": 432.29,
+      "gld": 335.09,
+      "xle": 57.19,
+      "xlv": 176.34,
+      "itb": 84.93,
+      "tlt": 81.64,
+      "us10y": "4.84% (FRED DGS10, 2026-12-15/16)",
+      "us2y": "4.67% (FRED DGS2)",
+      "curve_10y_2y": "+0.19 (FRED T10Y2Y, prev +0.17)",
+      "fed_funds_effective": "4.14% (FRED DFF, 2026-12-15)",
+      "fed_funds_target": "4.00-4.25% (raised 25bp 2026-12-09, vote 12-0)",
+      "unemployment": "4.0% (FRED UNRATE, Nov 2026, from 4.1%)",
+      "cpi_index": "337.196 (FRED CPIAUCSL, Nov 2026, from 337.476 \u2014 a MoM decline)",
+      "btc": 45383,
+      "eth": 1422.31,
+      "sol": 56.76,
+      "vix": null,
+      "spx": null,
+      "ndx": null,
+      "dxy": null,
+      "gold": null,
+      "wti": null,
+      "index_quote_note": "SPX, NDX, DJI, RUT, VIX, /ES, /NQ, DXY, gold and WTI all returned ok:false this run (finnhub CFD subscription, Yahoo HTTP 429, stooq 404). ETF closes above are from api.nasdaq.com history for 2026-12-16 and stand in for index levels."
+    },
+    "econ_calendar": [
+      {
+        "event": "CarMax (KMX) Q3 FY2027 earnings, before the open \u2014 an open position reports",
+        "datetime_et": "2026-12-17T07:00",
+        "importance": "high",
+        "consensus": "EPS $0.4592 on revenue $6.70B"
+      },
+      {
+        "event": "Conagra (CAG) Q2 FY2027 earnings \u2014 an open position reports; no release hour published by the calendar, assume it can land before the open",
+        "datetime_et": "2026-12-17T00:00",
+        "importance": "high",
+        "consensus": "EPS $0.3477 on revenue $2.95B"
+      },
+      {
+        "event": "Other BMO reporters: ACN, CTAS, FDS, IA; AMC: MU, AVO, SCHL; PAYX",
+        "datetime_et": "2026-12-17T07:00",
+        "importance": "medium",
+        "consensus": null
+      },
+      {
+        "event": "Carnival (CCL), Darden (DRI), Winnebago (WGO) earnings before the open \u2014 CCL is the watchlist trigger",
+        "datetime_et": "2026-12-18T07:00",
+        "importance": "medium",
+        "consensus": "CCL EPS $0.224"
+      },
+      {
+        "event": "November PCE with the Q3 GDP third estimate \u2014 the first inflation print after the 12-09 hike, and the single most likely trigger for the rate-sensitive complex to squeeze. DATE IS PROBABLE, NOT VERIFIED: BEA confirms the GDP slot but would not confirm Personal Income and Outlays directly; it rests on two third-party calendars.",
+        "datetime_et": "2026-12-23T08:30",
+        "importance": "high",
+        "consensus": null
+      },
+      {
+        "event": "FOMC decision \u2014 the condition the long-term lane is waiting on is whether the statement still says inflation remains elevated",
+        "datetime_et": "2027-01-27T14:00",
+        "importance": "high",
+        "consensus": null
+      }
+    ]
+  },
+  "recommendations": [],
+  "watchlist": [
+    {
+      "symbol": "CCL",
+      "instrument": "Carnival Corp",
+      "note": "Only instrument found today above its 20-day (28.65), 50-day (28.30) and 200-day (26.79) at once, and the only leader on 1m/3m/6m relative strength vs SPY. Rejected purely on arithmetic: the honest stop under the 26.49 Nov-20 swing low (also the 200-day) is 26.20, a 2.68 ATR risk of 2.48, and the nearest real resistance at 31.595 gives only 1.18:1 against the 2.0 swing floor. Tightening the stop to 27.95 would make it pass at 0.79 ATR \u2014 that is the manoeuvre that produced all ten of this report's first stop-outs, so it was not done.",
+      "trigger": "Clears the 150-day high at 31.595 on volume after the 2026-12-18 BMO print, at which point the stop can ride under a higher swing low and the ratio works. Do not chase it pre-print."
+    },
+    {
+      "symbol": "ARKK",
+      "instrument": "ARK Innovation ETF",
+      "note": "Resting SELL_SHORT order at 78.50 from 2026-12-03 \u2014 direction still right, level stale. ARKK is 71.04, so the order needs a 10.5% rally to fill. Still 25.1% off its high and below the 50-day at 76.98, though it closed back above the 20-day (70.28) on 12-16.",
+      "trigger": "Re-price the entry to a reachable level, or cancel. An unfilled short above the market earns nothing \u2014 see the /MBTZ6 entry below for the expensive version of the same mistake."
+    },
+    {
+      "symbol": "XLU",
+      "instrument": "Utilities Select Sector SPDR",
+      "note": "Resting BUY order at 43.30 from 2026-12-12 \u2014 questionable now. XLU is 41.96, below both the 20-day (43.33) and the 50-day (42.97), so the order requires a 3.2% rally through both. Buying a bond-proxy sector while the Fed hikes is fighting the confirmed policy path.",
+      "trigger": "Hold the order but do not re-pitch it. Cancel if XLU loses its 52-week low or the January FOMC confirms further tightening."
+    },
+    {
+      "symbol": "TBF",
+      "instrument": "ProShares Short 20+ Year Treasury",
+      "note": "CANCEL this resting BUY order at 26.10 from 2026-12-04. A long TBF is a short bond position and the book is simultaneously long TLT (filled at 80.30, now 81.64). If TBF filled, the two would cancel and pay two spreads for a flat book. TBF is 25.50, below its 20-day (25.66) and 50-day (25.82) \u2014 the same fact as TLT being above both of its averages, read from the other side.",
+      "trigger": "No trigger. Keeping TLT is the coherent half; cancel the order."
+    },
+    {
+      "symbol": "OXY",
+      "instrument": "Occidental Petroleum",
+      "note": "CANCEL this resting BUY order at 54.00 from 2026-12-12 \u2014 the level is unreachable. OXY is 48.34, so the order needs an 11.7% rally, into XLE 18.5% off its high and below both averages, with OXY itself 1.4% off its own 52-week low of 47.66.",
+      "trigger": "No trigger. Cancel and re-pitch from a real level if the energy tape turns."
+    },
+    {
+      "symbol": "/MBTZ6",
+      "instrument": "Micro Bitcoin Futures, Dec 2026",
+      "note": "CANCEL \u2014 the contract is at December expiry. Worth recording why: the direction was right by a mile, with BTC at 45,383 this morning, 39% below the 74,075 entry, and the trade earned nothing because the entry was set above the market and never filled. That is the pullback-entry problem in its most expensive form \u2014 a correct short that required a bounce to get on.",
+      "trigger": "No trigger. Remove from the book."
+    },
+    {
+      "symbol": "KXFEDDECISION-26DEC-H0",
+      "instrument": "Kalshi Fed December decision contract",
+      "note": "EXPIRED, not awaiting entry. The December FOMC was 2026-12-08/09 and resolved on 12-09 with a 25bp hike to 4.00-4.25%. The contract is settled.",
+      "trigger": "No trigger. Remove from the book."
+    },
+    {
+      "symbol": "KXFEDDECISION-26DEC-H26",
+      "instrument": "Kalshi Fed December decision contract",
+      "note": "EXPIRED, not awaiting entry. Same resolution as the H0 contract above \u2014 the December FOMC settled on 2026-12-09.",
+      "trigger": "No trigger. Remove from the book."
+    },
+    {
+      "symbol": "IWM",
+      "instrument": "iShares Russell 2000 ETF",
+      "note": "Demoted by validation: 1 source(s) return 404: https://api.nasdaq.com/api/quote/HYG/historical",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 1,
+      "demotion_reason": "1 source(s) return 404: https://api.nasdaq.com/api/quote/HYG/historical"
+    },
+    {
+      "symbol": "ITB",
+      "instrument": "iShares U.S. Home Construction ETF",
+      "note": "Demoted by validation: 1 source(s) return 404: https://api.nasdaq.com/api/quote/ITB/historical",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 2,
+      "demotion_reason": "1 source(s) return 404: https://api.nasdaq.com/api/quote/ITB/historical"
+    },
+    {
+      "symbol": "KMX",
+      "instrument": "CarMax Inc",
+      "note": "Demoted by validation: 1 source(s) return 404: https://api.nasdaq.com/api/quote/KMX/historical",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 3,
+      "demotion_reason": "1 source(s) return 404: https://api.nasdaq.com/api/quote/KMX/historical"
+    },
+    {
+      "symbol": "CAG",
+      "instrument": "Conagra Brands Inc",
+      "note": "Demoted by validation: entry or target is missing; cannot compute without entry and target; no entry or stop, so the stop distance is undefined; bid/ask spread 10.59% \u2014 too wide to trade this thesis",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 4,
+      "demotion_reason": "entry or target is missing; cannot compute without entry and target; no entry or stop, so the stop distance is undefined; bid/ask spread 10.59% \u2014 too wide to trade this thesis"
+    },
+    {
+      "symbol": "ADBE",
+      "instrument": "Adobe Inc",
+      "note": "Demoted by validation: entry or target is missing; cannot compute without entry and target; no entry or stop, so the stop distance is undefined; 1 source(s) return 404: https://api.nasdaq.com/api/quote/ADBE/historical",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 5,
+      "demotion_reason": "entry or target is missing; cannot compute without entry and target; no entry or stop, so the stop distance is undefined; 1 source(s) return 404: https://api.nasdaq.com/api/quote/ADBE/historical"
+    }
+  ],
+  "validation_summary": {
+    "checked": 5,
+    "passed": 0,
+    "warned": 0,
+    "failed": 5,
+    "enforced": true,
+    "demoted": 5
+  }
+}
