@@ -1,6 +1,6 @@
 # Odd-lot tender screener — 2026-12-18
 
-Run 2026-12-18 05:33 ET (premarket slot). 9 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
+Run 2026-12-18 18:32 ET (evening slot). 10 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
 
 **No Tier A opportunities today.** That is the ordinary result — an odd-lot tender with a 3%+ spread and a clean condition set is rare, and the thresholds below are not moved to produce one.
 
@@ -20,8 +20,9 @@ _None._
 
 | Ticker | Form | Filed | Reason |
 | --- | --- | --- | --- |
+| PRIF-PD | SC TO-I | 2026-12-18 | no live price for PRIF-PD (no quote source answered) |
 | BARK | SC TO-I | 2026-12-16 | odd lots mentioned but no acceptance-before-proration language |
-| BARK | SC TO-I | 2026-12-14 | spread -0.52% below the 1.5% floor; no 30-day volume available — exit liquidity unknown |
+| BARK | SC TO-I | 2026-12-14 | spread -2.06% below the 1.5% floor; no 30-day volume available — exit liquidity unknown |
 | — | SC TO-I | 2026-12-02 | no ticker for CIK 0001876006 in the filing or the SEC company list — cannot price the trade |
 | — | SC TO-I | 2026-11-25 | no ticker for CIK 0001954360 in the filing or the SEC company list — cannot price the trade |
 | — | SC TO-I | 2026-11-24 | no ticker for CIK 0002012139 in the filing or the SEC company list — cannot price the trade |
@@ -30,13 +31,17 @@ _None._
 | XFLT | SC TO-I | 2026-09-18 | no 'fewer than 100 shares' odd-lot threshold in the document; odd lots mentioned but no acceptance-before-proration language; an exchange offer for other securities, not cash; no expiration date could be read from the document |
 | — | EX-99 | 2026-09-01 | odd lots mentioned but no acceptance-before-proration language; no cash consideration stated in the document; subject security is not common equity (unidentified security); no expiration date could be read from the document |
 
+## Expired today
+
+- GTE GRAN TIERRA ENERGY INC. — expired 2025-11-05, never cleared the gates
+
 ## Where the universe went
 
 A screener that finds nothing reads exactly like one that is broken. This is the difference.
 
-- **96** full-text queries over `2026-10-04..2026-12-18` returned **94** document hit(s) across **16** filing(s) (**33** exhibits kept as candidates)
+- **96** full-text queries over `2026-10-04..2026-12-18` returned **110** document hit(s) across **18** filing(s) (**40** exhibits kept as candidates)
 - searched as **4** date slice(s), **96** result page(s) read
-- **9** offers open, **36** archived
+- **10** offers open, **37** archived
 
 | Turned away for | Count |
 | --- | --- |
@@ -48,6 +53,7 @@ A screener that finds nothing reads exactly like one that is broken. This is the
 | an exchange offer, not cash | 1 |
 | spread too thin | 1 |
 | illiquid | 1 |
+| no price | 1 |
 
 ## Thresholds in force
 
