@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-20",
+  "generated_at_et": "2026-12-20T06:40:04-05:00",
+  "research_minutes": 36,
+  "truncated": false,
+  "data_quality_notes": "RESEARCH COMPLETE block present (06:01-06:37 ET, 36 minutes) \u2014 the research phase was not truncated, and the eight recommendations below are everything it captured, not a partial read. Read the next paragraph before sizing anything.\n\nZERO NEW ENTRIES, and it is a conclusion rather than an unfinished job \u2014 the fourth consecutive such day. Every equity and ETF daily-history provider failed: api.nasdaq.com ReadTimeout (stocks and etf endpoints), yahoo HTTP 429 on both query hosts and every symbol, stooq now behind a JavaScript proof-of-work challenge, finnhub /stock/candle 403, twelvedata and alphavantage keyless. I re-confirmed this at synthesis time on TLT and ARKK; it is still down. So there is NO ATR, no moving average and no real swing high/low for any stock or ETF today, which is the exact input the 2.0-ATR stop floor is built on. A new swing idea published today would carry a stop set from nothing \u2014 the reverse-engineered-level failure the strategy doc exists to prevent. Crypto is the one class with a real ATR and its arithmetic fails openly (a 2.5-ATR BTC stop is 5,245 wide, forcing a 2.0:1 target to 35,755, which is 13.5% below the 90-day low; against the real 41,334 low it is 0.95:1). Five event-contract markets were priced and rejected, each for a stated reason. All eight rows below are therefore position management or housekeeping on levels already on the record, not new risk.\n\nSTOPS COULD NOT BE RE-MEASURED. UUP (3.27 ATR), ARKK (1.87) and TBF (1.90) all carry stop-distance multiples CARRIED FORWARD from their publication dates. ARKK's and TBF's sat about 0.1 ATR above the 1.8 ETF floor and may no longer clear it if volatility has risen \u2014 ARKK in particular moved 16.5% in eight sessions this month and gained 2.31% on Friday. If phase 2b can reach an ATR source, those two should be re-checked and failed rather than talked past.\n\nTHREE FIGURES THAT FAIL A CHECK ON PURPOSE, flagged so they are not read as errors. (1) TLT win_probability 0.22 against a 0.299 breakeven and (2) CAG 0.35 against 0.465 are NEGATIVE EXPECTANCY BY DESIGN: both are risk-reduction calls, and the negative expectancy is the argument for getting out, not an oversight. (3) CAG's 1.15:1 is below the 2.5 long_term floor deliberately \u2014 that is the finding. Its published bear case of 12.53 was reached in five weeks, and re-deriving the downside from the thesis's own stated invalidation (a dividend cut costs a yield-owned staple 20-30%, so about 10.00) shows the position never cleared the floor; it only appeared to because the downside was set 13% below entry instead of at what the invalidation costs. Hence reduce to 2%, not add and not close \u2014 neither invalidation condition has fired.\n\nCONVICTION EDITS MADE HERE: the two KXFEDDECISION-26DEC void rows arrived at conviction 5 on 3 distinct evidence kinds, which supports 4 \u2014 lowered to 4. HII's conviction 3 against 3 kinds is a deliberate under-claim by research (one of the three is a verified ABSENCE of a catalyst, not a confirmation) and is left alone; do not raise it.\n\nRATIO CLUSTERING, checked and reported rather than hidden: the five swing ratios are 2.00 (TBF), 2.07 (UUP), 2.23 (ARKK), 2.35 (TLT), 2.67 (HII) \u2014 three of five within 0.25 of the 2.0 floor, which is the signature of targets fitted to clear the bar. Here it is not: every entry, target and stop is UNCHANGED from its original publication date, and all five were recomputed from those levels at synthesis rather than carried from the notes. TBF at exactly 2.00 has no margin for a worse fill, and its entry is a breakout 1.2% above the market for that reason. HII is the opposite problem: it has been published nine times, its target walked DOWN 24.5% (430.00 to 339.76 to 324.81) while the stock ROSE 17.8%, so '5.3% from target' is an artifact of lowering the target toward the price. The forward ratio from 308.50 is 0.23:1 against the standing target and 1.74:1 against the original 430.00 \u2014 neither clears 2.0 from here, which is why the call is trim half rather than hold or close. The original 430.00 is restored as target_2 rather than deleted.\n\nCORRELATION: UUP + TBF + ARKK are three live expressions of ONE Fed-path view (a 25bp January hike priced at 84/85 cents on $946k of open interest), exactly AT the 3-idea cap and not under it. If January pauses they lose together. Directness ranks TBF > UUP > ARKK; ARKK is the weakest because its relative-strength leg could not be re-measured and Friday's tape contradicted it (QQQ +1.57% > SPY +1.15% > IWM +0.71%, ARKK itself +2.31%). Cut ARKK first.\n\nPRICES: every equity and ETF quote is the Friday 2026-12-18 close from finnhub, session `closed`, age about 2,317 minutes. At 6am ET on a Sunday that is the freshest honest price there is \u2014 a closed market, not stale data. Refreshed at synthesis and unchanged from the candidates. Crypto is live (CoinGecko, BTC 46,360).\n\nWHAT COULD NOT BE CHECKED: no SPX, NDX, VIX, DXY, gold or crude level at all today \u2014 finnhub refuses indices (CFD subscription) and yahoo 429'd every caret symbol, so SPY/QQQ/IWM/UUP/GLD/USO were used as proxies and the regime read below rests on those. HII's Q3 FY2026 shipbuilding segment margin, which is the condition the original scale-out plan turns on and decides whether the trim is right or the twice-lowered target is what is wrong. CAG total debt, flagged unfixed since 2026-08-29; leverage is how a packaged-food thesis actually breaks. Gasoline and energy prints, whose absence is why the December CPI trade was rejected rather than taken. Robinhood availability was NOT verified for any event contract \u2014 none is recommended for entry; the two listed are cancellations of markets that have already settled.\n\nTWO REPO BUGS, both reproduced today. (1) `market_data.py events()` returns 0 markets for every query: Kalshi renamed its fields to `*_dollars`/`*_fp` and `events()` reads the old names, so live markets come back priced None, and it pulls only the first 200 open markets with no `series_ticker` filter so the needle is never in the haystack. Yesterday's report concluded from this that the entire Kalshi quote feed returns nulls \u2014 the feed is fine, and the per-market endpoint was used directly today. (2) `not_filled` and `pending` are terminal states in practice but nothing terminalises them: 15 of 88 ledger rows (17%) are parked there, including SIX event contracts for markets that settled months ago. That is why the track record has read 'event: no closed trades yet (n=6)' unchanged for months \u2014 the asset class is UNGRADED, not untested. Also a BTC mark of 86,382 against a live 46,360, a /MBTZ6 mark of 74,305 on a contract expiring 2026-12-24, and two GLD `not_filled` rows marked 366.61 and 352.71 against 333.99. Both need a code fix and a test, not another morning of hand-voiding \u2014 and the two 26DEC rows were handed to this morning's research under 'Awaiting entry (7)' as live opportunities, which is the proof it is not self-correcting.\n\nONE MORE SUBTLETY THE RED TEAM SHOULD NOT MISREAD: on the three already-filled positions (TLT, UUP, HII, CAG) the ratio is computed from the ORIGINAL FILL as config requires \u2014 a filled entry is never amended, it was bought at a price \u2014 while win_probability describes the odds from TODAY. HII is where the two diverge most: 0.78 against a 0.272 breakeven looks like an enormous claim, and from the 262.00 fill it would be. From 308.50 it is close to right, because the standing target is 5.3% away and the stop is 22.7% away; that same asymmetry is exactly why the forward ratio is 0.23:1 and why the call is trim half. Both numbers are correct about different questions, and neither should be edited to agree with the other.\n\n---\n\nRED TEAM (phase 2c), 2026-12-20. Two ideas cut, two convictions lowered, and one claim withdrawn that four of the eight rows were resting on. Six remain, four of them actionable instructions and two housekeeping voids.\n\nTHE FINDING: THERE IS NO BEAR STEEPENER. The report's most repeated and most load-bearing fact \u2014 \"the 30-year went 5.24% (12-15) to 5.30% to 5.38% (12-17), +14bp in two days, against +10bp at the 2-year and +9bp at the 10-year ... the long end is being repriced hardest\" \u2014 appeared in market_context, in TLT's catalyst and thesis, and twice in TBF. It compares the 30-year's TWO-DAY move against the front end's ONE-DAY moves. Re-fetched from FRED DGS2/DGS10/DGS30 and measured on matched windows: 12-15 to 12-17 is 2y +14bp, 10y +15bp, 30y +14bp \u2014 a parallel shift in which the 10-year moved MOST. 12-16 to 12-17 is 2y +10bp, 10y +9bp, 30y +8bp \u2014 the long end moved LEAST. The 30y-2y spread sits at 0.57 against 0.57 on 11-30 and 0.55-0.58 through early December: no steepening in three weeks. The 30-year's 5.38% equals its own 12-08 level and is 4bp below its 12-02 high of 5.42%. The two days retraced a mid-month rally; they did not break out. Nothing here was fabricated \u2014 every individual number is real \u2014 but the comparison between them is not valid, and it was the whole differentiating edge.\n\nCUT 1 \u2014 TBF (was rank 3, conviction 4) to the watchlist. It was the idea built on that claim: \"this position's edge sits specifically at the long end rather than in the general level of rates \u2014 which is precisely where a 20-year fund lives.\" Remove it and what remains fails on its own published numbers: a reward-to-risk of exactly 2.00 with no margin for a worse fill, a 25.60 stop at 1.90 ATR carried forward from 2026-12-04 and unverifiable today, and an edge the author called thin at 6.7 points over a 33.3% breakeven. The decisive test is the one config/strategy.md asks for \u2014 widen the stop to restore ATR margin and recheck: a 10% rise in ATR14 needs a 0.52 stop, which is 1.92:1, under the floor. It clears the ratio floor and the stop floor only one at a time, and only on an unmeasurable assumption.\n\nCUT 2 \u2014 ARKK (was rank 8, conviction 3) to the watchlist. Its own key_risk asked for the ATR re-check and said the idea \"should fail validation rather than publish\" if it could not be done. It could not be done. The 85.00 stop cleared the 1.8 ATR floor by 0.07 ATR on 2026-12-03, and ARKK has since moved 16.5% in eight sessions and 2.31% on Friday, so any ATR14 increase above roughly 4% puts it under. The relative-strength leg is equally unmeasurable and Friday's one visible session contradicts it (QQQ +1.57% > SPY +1.15% > IWM +0.71%, ARKK +2.31% \u2014 long-duration growth led). What is left is the discount-rate mechanism already owned through UUP, and the report's own correlation note nominated ARKK to be cut first. Honouring that is the whole point of writing it down.\n\nThe cuts collapse the Fed-path cluster from three live expressions to one (UUP), which is the right outcome rather than a happy accident: the correlation note was sitting AT the 3-idea cap, and two of the three were there on measurements nobody could take.\n\nDOWNGRADE 1 \u2014 TLT conviction 5 to 4. The published row's own key_risk said \"conviction 4 here rests on three market-implied and statistical confirmations\", contradicting the 5 in the field next to it. Four is also what survives: the fourth confirmation was the long-end claim, now withdrawn. The EXIT ITSELF STANDS and stays rank 1, because it never depended on the curve's shape \u2014 all three premises of the 2026-11-04 entry have inverted and all three are verified from FRED this morning: unemployment 4.0% against the 4.2% the entry called softening, effective funds 4.14% against 3.88%, the 10-year 4.99% against 4.91%. Note what the correction costs the argument honestly: the valuation counter-case (a 2.85% real yield against a 2.14% breakeven) was answered in the published text by the long-end flow story, and with that gone it stands largely unanswered. Closing a flat position after 46 days of inverted premises is still right; it is right with less behind it than claimed.\n\nDOWNGRADE 2 \u2014 CAG conviction 4 to 3. A position being reduced precisely because its author cannot defend its downside cannot simultaneously be a high-conviction holding. The re-derived 10.00 bear case is a judgement haircut rather than a measurement, the total debt figure that would price the leverage has been missing since 2026-08-29 and is still missing, and the ratio fails the long_term floor at 1.15:1 against 2.5. The insider file (three open-market buyers, $1.12M, zero sales) is real and is why this is a reduction rather than a close \u2014 it is not evidence for a 4. The reduce-to-2% instruction is unchanged.\n\nCHECKED AND LEFT ALONE, stated so it is not read as an oversight:\n- UUP's sources FAIL was a FALSE ALARM. The validator got a 404 on KXFEDDECISION-27MAR-H25; queried directly at 06:5x ET the ticker is live and the entire ladder re-prices exactly as published \u2014 27JAN-H25 84/85 on 946,317 open interest and 1,656,872 traded, 27MAR-H25 60/61, 27APR-H25 24/25. Read that check as passed. UUP also never cited the long-end claim, so the correction above costs it nothing; it is a hold at 3%, not an add.\n- HII's win_probability 0.78 against a 0.272 breakeven. The synthesis asked that these not be edited to agree, and it is right: the ratio is computed from the 262.00 fill as config requires, while the probability describes today. From 308.50 the target is 5.3% away and the stop 22.7% away, so the driftless touch probability is about 0.81 \u2014 0.78 is if anything conservative, and the +1.86R expectancy is a validator artifact of mixing a forward probability with a backward ratio. Conviction 3 left alone as the notes asked.\n- The two KXFEDDECISION-26DEC void rows, at conviction 4. Verified independently: the series' open-market list now begins at 27JAN with no 26DEC event, and effective fed funds at 4.14% against 3.88% confirms the 2026-12-09 hike, so both YES legs resolved to zero. Their validation failures (catalyst in the past, no stop, target below entry) are what a correctly-written cancellation looks like and are not defects. Their conviction is confidence in a settled fact, and arguing it down would be manufactured.\n- Every price re-fetched and unchanged: TLT 80.34, UUP 30.49, CAG 12.97, HII 308.50, all Friday 2026-12-18 closes, session closed, age about 2,336 minutes. On a Sunday morning that is the freshest honest price there is.\n- Core CPI re-computed from FRED CPILFESL rather than taken on trust: 2.45% August, 2.57% September, 2.93% November. The acceleration claim holds.\n\nRED TEAM ADDED ONE RISK NOBODY NAMED: HII rose 3.81% on Friday alone (297.17 to 308.50, high 309.53), so a third of the +17.8% being trimmed was made in the final session before the trim. EDGAR shows no 8-K and nothing but Form 4s since the 10-Q, and the research phase identified no cause. The trim-half arithmetic is unchanged by it, but it is being taken into strength on information this report does not hold \u2014 a reason to trim half rather than more.\n\nWHAT THE RED TEAM COULD NOT FIX: the ATR blackout. Re-confirmed at 06:5x ET on ARKK and TBF \u2014 nasdaq ReadTimeout on both endpoints, yahoo 429 on both hosts, stooq still serving a JavaScript challenge (fetched and inspected, not assumed), twelvedata and alphavantage keyless. The synthesis asked this phase to re-check ARKK's and TBF's stop multiples and fail them rather than talk past them. It could not re-check them, so it failed them \u2014 which is the same answer the strategy doc gives for a level that cannot be measured, and the reason both cuts are cuts rather than downgrades.\n Validation demoted 5 idea(s) whose numbers did not check out. 1 more carry warnings \u2014 see the validation block on each.",
+  "market_context": {
+    "summary": "The market is pricing a Fed HIKE on 2027-01-27, and that single fact drives every row in this report. Kalshi's KXFEDDECISION-27JAN-H25 ('Hike 25bps') quotes 84/85 cents on $946,317 of open interest and $1,656,853 traded, with March at 60/61 and April at 24/25 \u2014 about 1.7 hikes by April, so January is not priced as terminal. The rates market corroborates it independently: the 2-year at 4.81% sits 67bp ABOVE a 4.14% effective funds rate, which is tightening in positioning rather than rhetoric. The reason is unambiguous in the data \u2014 headline CPI has run from 2.39% in January to 3.73% in November (NSA CPIAUCNS 336.040, 3.68% YoY) and CORE turned UP to 2.93% from 2.45% in August, while unemployment FELL to 4.0% from 4.1%. Hot core into a firming labour market is the one combination that makes a hike into an expansion straightforward. RED TEAM CORRECTION \u2014 THERE IS NO BEAR STEEPENER, and the published version of this paragraph carried the report's single most load-bearing claim. It read the 30-year over two days (5.24% on 12-15 to 5.38% on 12-17, +14bp) against the 2-year and 10-year over one (+10bp, +9bp). On matched windows, from FRED DGS2/DGS10/DGS30: 12-15 to 12-17 is 2y +14bp, 10y +15bp, 30y +14bp \u2014 a parallel shift in which the 10-year moved most; 12-16 to 12-17 is 2y +10bp, 10y +9bp, 30y +8bp \u2014 the long end moved least. The 30y-2y spread is 0.57 today, 0.57 on 11-30 and 0.55-0.58 right through early December: unchanged in three weeks. And 5.38% is the 30-year's own 12-08 level, 4bp below its 12-02 high of 5.42%, so the last two days retraced a mid-month rally rather than breaking out. Breakevens were flat at 2.07-2.14% as stated, so the back-up is in real yields rather than inflation expectations \u2014 but it is across the curve, not concentrated at the long end. The honest reading: yields rose together to the top of a three-week range, while a 4.99% nominal against a 2.14% breakeven puts the 10-year real yield near 2.85%, historically high. That leaves long duration unattractive on policy rather than uniquely exposed on term premium, and it removes the one edge that distinguished TBF from a generic short-duration bet \u2014 which is why TBF and ARKK are on the watchlist and this report now carries one Fed-path expression instead of three. Friday 2026-12-18 was risk-ON with no haven bid: SPY +1.15%, QQQ +1.57%, IWM +0.71%, UUP +0.49%, GLD -1.53%, TLT -0.30%. Growth fine, discount rate higher, gold sold \u2014 the 'no landing, no cuts' tape. Crypto is the exception and is in a different regime entirely: BTC $46,360, down 52.2% from a $96,899 one-year peak and 7.7% above the $43,042 low, with 30-day realized vol at 84.1% against 49.2% on the year. This week is three and a half sessions (Wed 12-23 carries the data dump including November PCE, Thu 12-24 closes 13:00 ET, Fri 12-25 shut) and the next three weeks are an earnings dead zone \u2014 not one open position prints before 2027-01-13. So any idea published today is a macro-regime idea whether it admits it or not, which is why the correlation cap bites hard here.",
+    "regime": "mixed",
+    "levels": {
+      "us10y": 4.99,
+      "us2y": 4.81,
+      "us30y": 5.38,
+      "t10y2y": 0.17,
+      "fed_funds_effective": 4.14,
+      "t10yie_breakeven": 2.14,
+      "unrate": 4.0,
+      "cpi_yoy_nsa": 3.68,
+      "core_cpi_yoy": 2.93,
+      "btc": 46360,
+      "eth": 1546.65,
+      "sol": 59.62,
+      "spy": 727.39,
+      "qqq": 677.9,
+      "iwm": 266.81,
+      "uup": 30.49,
+      "gld": 333.99,
+      "uso": 136.62,
+      "tlt": 80.34,
+      "spx": null,
+      "vix": null,
+      "dxy": null,
+      "gold": null,
+      "wti": null,
+      "note": "Equity/ETF levels are the Friday 2026-12-18 close (finnhub, session closed). Index levels (SPX/VIX/DXY/gold/WTI) unavailable \u2014 finnhub refuses indices, yahoo 429; ETF proxies used instead. Rates and CPI from the FRED API, 2026-12-17/18. Crypto live from CoinGecko."
+    },
+    "econ_calendar": [
+      {
+        "event": "Initial jobless claims, Q3 GDP third estimate, durable goods, personal income, November PCE",
+        "datetime_et": "2026-12-23T08:30",
+        "importance": "high",
+        "consensus": null
+      },
+      {
+        "event": "Equity market half session, closes 13:00 ET",
+        "datetime_et": "2026-12-24T13:00",
+        "importance": "low",
+        "consensus": null
+      },
+      {
+        "event": "Christmas Day \u2014 US equity and bond markets closed",
+        "datetime_et": "2026-12-25T00:00",
+        "importance": "low",
+        "consensus": null
+      },
+      {
+        "event": "December CPI (BLS headline, off the NSA index)",
+        "datetime_et": "2027-01-13T08:29",
+        "importance": "high",
+        "consensus": "Kalshi buckets price ~3.3-3.4% YoY against 3.68% in November; flat December m/m would give 3.70%"
+      },
+      {
+        "event": "FOMC decision",
+        "datetime_et": "2027-01-27T14:00",
+        "importance": "high",
+        "consensus": "Kalshi KXFEDDECISION-27JAN-H25 'Hike 25bps' 84/85 cents, $946k open interest"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "symbol": "HII",
+      "instrument": "Huntington Ingalls Industries, Inc.",
+      "asset_class": "stock",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "swing",
+      "conviction": 3,
+      "unit": "usd",
+      "last_price": 308.5,
+      "last_price_asof": "2026-12-18T21:00:00+00:00",
+      "price_source": "finnhub",
+      "entry": {
+        "ideal": 262.0,
+        "zone_low": 250.0,
+        "zone_high": 268.0,
+        "order_type": "limit",
+        "condition": "ALREADY FILLED 2026-10-12 at 262.00. Restated unchanged because a filled entry is never amended - it was bought at a price. NOT actionable: 262.00 is 15% below the market and is not an order."
+      },
+      "exit": {
+        "target": 324.81,
+        "target_2": 430.0,
+        "scale_plan": "TRIM HALF at the Monday 2026-12-21 open, around 308.50. Let the other half run against the standing 324.81. Do not close it all - the backlog thesis is not broken, only the published target is unreliable. target_2 of 430.00 is the ORIGINAL 2026-10-12 target, restored here as the honest upper anchor rather than deleted, because it is the number the actual thesis defended."
+      },
+      "stop": 238.5,
+      "risk_reward": 2.67,
+      "win_probability": 0.78,
+      "position_size_pct": 1.5,
+      "catalyst": {
+        "event": "No dated catalyst, and that is the point - verified against the fetched calendar, HII has NO earnings before 2027-01-13 and the next three weeks are an earnings dead zone with three and a half trading sessions this week (Thu 12-24 closes 13:00 ET, Fri 12-25 shut). Nothing scheduled will revalue this position in the near term. The driver remains the $57.3bn backlog, 4.2 years of revenue, and whether shipbuilding segment margin holds above 6.5%.",
+        "datetime_et": null,
+        "action": "TRIM HALF at the Monday open. Not because anything broke, but because the forward arithmetic at 308.50 no longer pays: +16.31 of upside to the standing target against -70.00 to the stop is 0.23 to 1. Take the win on half and stop carrying the full position for that ratio.",
+        "wait": false
+      },
+      "thesis": "POSITION UPDATE - TRIM HALF, and the reason is a defect in this report rather than in the company. HII has been published NINE times since 2026-10-12 and the target was walked DOWN 430.00 to 339.76 to 324.81, -24.5%, WHILE THE STOCK ROSE 17.8% from 262.00 to 308.50. So the familiar line that HII is '5.3% from its target' is an artifact of lowering the target toward the price, not of the stock reaching the thesis - the same pathology as the KRE stop-walking in config/strategy.md, running in the opposite direction. Conviction wandered 5,4,3,3,4,2,3,3,3 across those nine prints, which is a number carrying no information. The decision that does not depend on resolving any of that: from 308.50 there is +16.31 to the standing 324.81 and -70.00 to the 238.50 stop, a forward reward-to-risk of 0.23 to 1, and against even the original 430.00 it is 1.74 to 1 - neither clears the 2.0 swing floor from here. In a book running 6 of 60 to target at -5.5% average, a +17.8% winner is where you take something off. Trim half, keep half, and let the red team resolve the target.",
+      "key_risk": "Trimming a compounding backlog story at 308.50 when its own original thesis said 430.00 is the real risk, and I am taking it on arithmetic rather than on anything that changed at the company. The condition the original scale-out plan actually turns on - two consecutive quarters of shipbuilding segment margin above 6.5%, with Q2 FY2026 having printed 6.6% - I could NOT verify for Q3 inside the research window. If Q3 held above 6.5% then the standing 324.81 is the thing that is wrong and this trim sells a winner early. Second, I could not compute ATR for any equity today (every price-history provider is down), so I deliberately did NOT move the 238.50 stop: a protective stop set without ATR on a name whose ATR14 was 7.42 in October is the guesswork the floor exists to prevent, and moving it would also flatter the ratio for free. One change, one reason. RED TEAM ADDS one fact the report did not mention and could not explain: HII rose 3.81% on Friday alone, 297.17 to 308.50 on a 309.53 high - so a third of the +17.8% being trimmed was made in the last session before the trim. EDGAR shows no 8-K and nothing but Form 4s since the 10-Q, so there is no filed cause, and the research phase did not identify one. Trimming half into an unexplained one-day gain is defensible and the forward-ratio arithmetic is unchanged by it, but if Friday's move was news the trim is being taken into strength on information this report does not hold. That is a reason to trim half rather than more, not a reason to trim less.",
+      "counter_argument": "The strongest case against trimming is that the forward-ratio argument proves too much: ANY winner approaching ANY target has a poor forward ratio, and applying this rule mechanically guarantees you never hold a multi-bagger - which is precisely how a book ends up 6 of 60 with its few winners cut and its losers run. HII is the sole builder of US nuclear submarines and carriers, a position no competitor can contest, with a backlog covering 4.2 years of revenue; that is a holding, not a swing. I weight it enough to trim HALF rather than close, and to restore 430.00 as target_2 rather than quietly accept 324.81. What I will not do is keep full size against a 0.23-to-1 forward ratio on a target nobody in this report has defended since October, with insiders selling $4.49M against zero open-market purchases in six months.",
+      "evidence": [
+        {
+          "kind": "positioning",
+          "detail": "market_data.py insiders HII over a six-month window: 0 open-market buys, 0 distinct buyers, 2 sells totalling $4,487,583, net -$4,487,583. Three Form 4s filed 2026-12-15 for report date 2026-12-11 confirm the recent activity. The tool's own note says sales are weak evidence alone and I am weighting it accordingly - it corroborates a trim, it does not drive one.",
+          "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001501585&type=4"
+        },
+        {
+          "kind": "dated_catalyst",
+          "detail": "A verified ABSENCE, checked against the fetched calendar rather than assumed: market_data.py earnings --days 21 returned 144 entries and HII is not among them. No HII print before 2027-01-13, and the only dated event in the whole book is STZ on 2027-01-05, which is not a position. Three and a half trading sessions remain this week.",
+          "source": "https://finnhub.io/api/v1/calendar/earnings"
+        },
+        {
+          "kind": "counter_argument_answered",
+          "detail": "The 'never cut a compounder' objection answered by acting on it rather than asserting past it: the recommendation trims HALF and restores the original 430.00 target as target_2 instead of accepting the twice-lowered 324.81. The position keeps full thesis exposure at half the capital."
+        }
+      ],
+      "sources": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001501585&type=4",
+        "https://www.sec.gov/Archives/edgar/data/1501585/000128198626000027/xslF345X06/wk-form4_1797369412.xml",
+        "https://finnhub.io/api/v1/calendar/earnings"
+      ],
+      "rank": 1,
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.67,
+        "claimed_risk_reward": 2.67,
+        "breakeven_probability": 0.272,
+        "stated_win_probability": 0.78,
+        "expectancy_r": 1.863,
+        "claimed_edge": 0.508,
+        "stop_atr_multiple": null,
+        "live_price": 308.5,
+        "live_price_asof": "2026-12-18T21:00:00+00:00",
+        "market_session": "closed",
+        "price_age_minutes": 2345.1,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": null,
+        "checked_at_et": "2026-12-20T07:07:45-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.67:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "warn",
+            "detail": "entry 262.0 is -15.1% from live 308.5 \u2014 far from the market"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "warn",
+            "detail": "no date given for a timed idea"
+          },
+          {
+            "check": "earnings_date",
+            "status": "warn",
+            "detail": "no date given; calendar says 2027-02-03"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "warn",
+            "detail": "no ATR available to size the move against"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "no ATR available to measure the stop against"
+          },
+          {
+            "check": "expectancy",
+            "status": "warn",
+            "detail": "78% claimed vs 27% break-even at 2.67:1 \u2014 expectancy +1.86R \u2014 a +51% edge over a coin flip is a large claim; the thesis has to carry it"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is closed; last price 2026-12-18T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "1.5% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 3 independent kinds: counter_argument_answered, dated_catalyst, positioning"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "3 of 3 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "TBF",
+      "instrument": "ProShares Short 20+ Year Treasury (1x inverse)",
+      "note": "Re-enter only on a genuine bear steepener that can be measured: the 30y-2y spread breaking above 0.60 and holding, with the 30-year clearing its 2026-12-02 high of 5.42%, AND a working price-history source so the 25.60 stop's ATR multiple can be re-measured against the 1.8 ETF floor. Until then the 26.02-26.30 order should not be worked.",
+      "trigger": "30y-2y spread > 0.60 and 30-year > 5.42%, with ATR re-measurable",
+      "demoted_from_rank": 3,
+      "demotion_reason": "RED TEAM KILL - the differentiating evidence does not exist. The thesis claimed 'the 30-YEAR yield rose 14bp in two days to 5.38% while the 2-year rose 10bp and the 10-year 9bp, so the long end is being repriced hardest ... this position's edge sits specifically at the long end rather than in the general level of rates'. Checked against FRED DGS2/DGS10/DGS30: 12-15 to 12-17 is 2y +14bp, 10y +15bp, 30y +14bp - a parallel shift in which the 10-year moved MOST; 12-16 to 12-17 is 2y +10bp, 10y +9bp, 30y +8bp - the long end moved LEAST. The published figures mix the 30-year's two-day move with the front end's one-day moves. The 30y-2y spread is 0.57 today against 0.57 on 11-30 and 0.55-0.58 through early December: no steepening in three weeks. The 30-year's 5.38% equals its 12-08 level and sits 4bp BELOW its 12-02 high of 5.42%, so the breakdown this breakout entry waits for has been tried twice this month and failed. Strip that claim and nothing is left to carry the idea: a reward-to-risk of exactly 2.00 with no margin for a worse fill, a 25.60 stop at 1.90 ATR carried forward from 2026-12-04 and unverifiable today (every price-history provider is down, re-confirmed at 06:5x ET), and an edge the author himself called thin at 6.7 points over the 33.3% breakeven. Widening the stop to restore ATR margin pushes the ratio under the floor - a 10% rise in ATR14 needs a 0.52 stop, which is 1.92:1 - so the idea fails both floors at once and clears either one only on an unmeasurable assumption. Not a close call."
+    },
+    {
+      "symbol": "ARKK",
+      "instrument": "ARK Innovation ETF",
+      "note": "Re-enter the 78.00-78.70 short only once a price-history source returns, so the 85.00 stop can be re-measured against the 1.8 ATR ETF floor, AND the relative-strength leg is re-established: ARKK trailing SPY on the 1-month and 3-month windows. Friday's tape says the opposite.",
+      "trigger": "ATR re-measurable and ARKK underperforming SPY on 1M and 3M",
+      "demoted_from_rank": 8,
+      "demotion_reason": "RED TEAM KILL - two of its three legs are unmeasurable and the third is contradicted. (1) The 85.00 stop cleared the 1.8 ATR floor by 0.07 ATR at publication on 2026-12-03 and cannot be re-measured today; ARKK moved 16.5% in eight sessions this month and gained 2.31% on Friday, so realized volatility has plainly risen, and any ATR14 increase above about 4% puts the stop under the floor. The report's own key_risk asked for exactly this check and said the idea 'should fail validation rather than publish' if it could not be done - it could not. (2) The relative-strength leg that justified the short is unmeasurable for the same reason, and the one session visible contradicts it: QQQ +1.57% beat SPY +1.15% beat IWM +0.71% and ARKK itself +2.31%, so long-duration growth LED. (3) What remains is the discount-rate mechanism, which is the same 25bp-January-hike view already held through UUP - and the report's own correlation note ranks ARKK the weakest of that cluster and says 'cut ARKK first'. A margin short on a 16.5%-range basket into holiday liquidity, on one shared macro leg and an unverifiable stop, is not a 2.5% position."
+    },
+    {
+      "symbol": "TLT",
+      "instrument": "iShares 20+ Year Treasury Bond ETF",
+      "note": "Demoted by validation: 22% claimed vs 30% break-even at 2.35:1 \u2014 expectancy -0.26R \u2014 the idea loses money at its own stated hit rate; 1 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H25",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 1,
+      "demotion_reason": "22% claimed vs 30% break-even at 2.35:1 \u2014 expectancy -0.26R \u2014 the idea loses money at its own stated hit rate; 1 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H25"
+    },
+    {
+      "symbol": "UUP",
+      "instrument": "Invesco DB US Dollar Index Bullish Fund",
+      "note": "Demoted by validation: 2 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H25, https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27MAR-H25",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 2,
+      "demotion_reason": "2 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H25, https://api.elections.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27MAR-H25"
+    },
+    {
+      "symbol": "CAG",
+      "instrument": "Conagra Brands, Inc.",
+      "note": "Demoted by validation: computed 1.15:1 is below the 2.5:1 floor for long_term; 35% claimed vs 46% break-even at 1.15:1 \u2014 expectancy -0.25R \u2014 the idea loses money at its own stated hit rate",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 3,
+      "demotion_reason": "computed 1.15:1 is below the 2.5:1 floor for long_term; 35% claimed vs 46% break-even at 1.15:1 \u2014 expectancy -0.25R \u2014 the idea loses money at its own stated hit rate"
+    },
+    {
+      "symbol": "KXFEDDECISION-26DEC-H0",
+      "instrument": "Kalshi: December 2026 FOMC decision \u2014 Fed maintains rate",
+      "note": "Demoted by validation: target 0 is not above entry 10 for a yes; no stop, so risk is undefined; catalyst dated 2026-12-09 already passed \u2014 positioning around it is wrong; no entry or stop, so the stop distance is undefined; 1 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFEDDECISION&status=open",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 5,
+      "demotion_reason": "target 0 is not above entry 10 for a yes; no stop, so risk is undefined; catalyst dated 2026-12-09 already passed \u2014 positioning around it is wrong; no entry or stop, so the stop distance is undefined; 1 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFEDDECISION&status=open"
+    },
+    {
+      "symbol": "KXFEDDECISION-26DEC-H26",
+      "instrument": "Kalshi: December 2026 FOMC decision \u2014 Hike >25bps",
+      "note": "Demoted by validation: target 0 is not above entry 5 for a yes; no stop, so risk is undefined; catalyst dated 2026-12-09 already passed \u2014 positioning around it is wrong; no entry or stop, so the stop distance is undefined; 1 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFEDDECISION&status=open",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 6,
+      "demotion_reason": "target 0 is not above entry 5 for a yes; no stop, so risk is undefined; catalyst dated 2026-12-09 already passed \u2014 positioning around it is wrong; no entry or stop, so the stop distance is undefined; 1 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFEDDECISION&status=open"
+    }
+  ],
+  "validation_summary": {
+    "checked": 6,
+    "passed": 0,
+    "warned": 1,
+    "failed": 5,
+    "enforced": true,
+    "demoted": 5
+  }
+}
