@@ -1,6 +1,6 @@
 # Odd-lot tender screener — 2026-12-22
 
-Run 2026-12-22 18:35 ET (evening slot). 8 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
+Run 2026-12-22 21:51 ET (evening slot). 8 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
 
 **No Tier A opportunities today.** That is the ordinary result — an odd-lot tender with a 3%+ spread and a clean condition set is rare, and the thresholds below are not moved to produce one.
 
@@ -33,7 +33,7 @@ _None._
 
 A screener that finds nothing reads exactly like one that is broken. This is the difference.
 
-- **96** full-text queries over `2026-10-08..2026-12-22` returned **110** document hit(s) across **18** filing(s) (**40** exhibits kept as candidates)
+- **96** full-text queries over `2026-10-08..2026-12-22` returned **108** document hit(s) across **18** filing(s) (**40** exhibits kept as candidates)
 - searched as **4** date slice(s), **95** result page(s) read
 - **8** offers open, **39** archived
 
@@ -51,7 +51,7 @@ A screener that finds nothing reads exactly like one that is broken. This is the
 
 > ⚠ **1 of 96 queries failed**, so this sweep is thinner than it looks. EFTS returns 500s; a failed slice is retried on the next run rather than losing the pass.
 
-> - `SC 13E4F/A "odd lot" 2026-12-22..2026-12-22: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lot%22&forms=SC+13E4F%2FA&dateRange=custom&startdt=2026-12-22&enddt=2026-12-22`
+> - `SC TO-I/A "odd-lot" 2026-10-08..2026-11-01: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd-lot%22&forms=SC+TO-I%2FA&dateRange=custom&startdt=2026-10-08&enddt=2026-11-01`
 
 ## Thresholds in force
 
