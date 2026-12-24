@@ -1,6 +1,6 @@
 # Odd-lot tender screener — 2026-12-23
 
-Run 2026-12-23 18:32 ET (evening slot). 8 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
+Run 2026-12-23 21:55 ET (evening slot). 8 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
 
 **No Tier A opportunities today.** That is the ordinary result — an odd-lot tender with a 3%+ spread and a clean condition set is rare, and the thresholds below are not moved to produce one.
 
@@ -37,8 +37,8 @@ _None._
 
 A screener that finds nothing reads exactly like one that is broken. This is the difference.
 
-- **96** full-text queries over `2026-10-09..2026-12-23` returned **114** document hit(s) across **19** filing(s) (**42** exhibits kept as candidates)
-- searched as **4** date slice(s), **95** result page(s) read
+- **96** full-text queries over `2026-10-09..2026-12-23` returned **116** document hit(s) across **19** filing(s) (**42** exhibits kept as candidates)
+- searched as **4** date slice(s), **96** result page(s) read
 - **8** offers open, **40** archived
 
 | Turned away for | Count |
@@ -52,10 +52,6 @@ A screener that finds nothing reads exactly like one that is broken. This is the
 | spread too thin | 1 |
 | illiquid | 1 |
 | no price | 1 |
-
-> ⚠ **1 of 96 queries failed**, so this sweep is thinner than it looks. EFTS returns 500s; a failed slice is retried on the next run rather than losing the pass.
-
-> - `SC TO-T/A "odd-lot" 2026-11-03..2026-11-27: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd-lot%22&forms=SC+TO-T%2FA&dateRange=custom&startdt=2026-11-03&enddt=2026-11-27`
 
 ## Thresholds in force
 
