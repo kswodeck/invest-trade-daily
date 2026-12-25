@@ -1,6 +1,6 @@
 # Odd-lot tender screener — 2026-12-25
 
-Run 2026-12-25 05:33 ET (premarket slot). 7 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
+Run 2026-12-25 18:32 ET (evening slot). 7 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
 
 **No Tier A opportunities today.** That is the ordinary result — an odd-lot tender with a 3%+ spread and a clean condition set is rare, and the thresholds below are not moved to produce one.
 
@@ -36,8 +36,8 @@ _None._
 
 A screener that finds nothing reads exactly like one that is broken. This is the difference.
 
-- **96** full-text queries over `2026-10-11..2026-12-25` returned **98** document hit(s) across **19** filing(s) (**42** exhibits kept as candidates)
-- searched as **4** date slice(s), **93** result page(s) read
+- **96** full-text queries over `2026-10-11..2026-12-25` returned **116** document hit(s) across **19** filing(s) (**42** exhibits kept as candidates)
+- searched as **4** date slice(s), **96** result page(s) read
 - **7** offers open, **41** archived
 
 | Turned away for | Count |
@@ -51,12 +51,6 @@ A screener that finds nothing reads exactly like one that is broken. This is the
 | spread too thin | 1 |
 | illiquid | 1 |
 | no price | 1 |
-
-> ⚠ **3 of 96 queries failed**, so this sweep is thinner than it looks. EFTS returns 500s; a failed slice is retried on the next run rather than losing the pass.
-
-> - `SC TO-I "odd lot" 2026-11-30..2026-12-24: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lot%22&forms=SC+TO-I&dateRange=custom&startdt=2026-11-30&enddt=2026-12-24`
-> - `SC TO-I "odd lot" 2026-12-25..2026-12-25: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lot%22&forms=SC+TO-I&dateRange=custom&startdt=2026-12-25&enddt=2026-12-25`
-> - `SC 13E4F/A "odd lots" 2026-10-11..2026-11-04: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lots%22&forms=SC+13E4F%2FA&dateRange=custom&startdt=2026-10-11&enddt=2026-11-04`
 
 ## Thresholds in force
 
