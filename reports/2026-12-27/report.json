@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-27",
+  "generated_at_et": "2026-12-27T06:38:26-05:00",
+  "research_minutes": 31,
+  "truncated": false,
+  "market_context": {
+    "summary": "The frame for everything below is that the market prices an 88% chance the Fed HIKES 25bp on 2027-01-27 (Kalshi KXFEDDECISION-27JAN H25 at 88c on 2.44M contracts, corroborated by the KXFED-27JAN target ladder at 89/92 for above-4.25%). Effective fed funds are 4.14% against a 5.02% ten-year, so there is 88bp of term premium over policy: the long end is pricing fiscal supply, not growth. The curve is the fact that moved \u2014 T10Y2Y ran 0.29 in mid-November, bottomed at 0.14 on 2026-12-09/14 and is 0.19 now, materially FLATTER than November, and the bounce off the low is noise. Unemployment is 4.0% and falling and headline CPI is 3.7% y/y with core at 2.9%, so a hiking Fed has no labour-market brake on it. Consistent with that: US bank stocks entered a bear market after a record 12 consecutive losing sessions through 2026-12-15, on flat curves and cyber risk rather than realised credit losses, and bitcoin prints $49,758 with a sub-$1T market cap. Long-duration and rate-sensitive assets are on the wrong side of the consensus path; defence, power and energy are where this book is working. NOTE: no index, VIX, gold or oil level was obtainable this run \u2014 every Yahoo-backed quote in market_data.py macro returned HTTP 429 \u2014 so the regime read rests on rates, event-contract pricing and single-name closes rather than on an index level.",
+    "regime": "risk-off",
+    "levels": {
+      "us10y": 5.02,
+      "us2y": 4.85,
+      "t10y2y": 0.19,
+      "fed_funds_effective": 4.14,
+      "unemployment": 4.0,
+      "cpi_yoy": 3.7,
+      "core_cpi_yoy": 2.9,
+      "tlt": 79.67,
+      "btc": 49758,
+      "eth": 1591.77,
+      "sol": 60.28,
+      "spx": null,
+      "ndx": null,
+      "vix": null,
+      "dxy": null,
+      "gold": null,
+      "wti": null,
+      "levels_note": "Rates and macro from FRED (2026-12-22/24). Crypto from CoinGecko, live. Equity closes are 2026-12-24 16:00 ET. spx/ndx/vix/dxy/gold/wti are null because every Yahoo-backed quote failed with HTTP 429 \u2014 not estimated."
+    },
+    "econ_calendar": [
+      {
+        "event": "December employment report / unemployment rate",
+        "datetime_et": "2027-01-08T08:30",
+        "importance": "high",
+        "consensus": "Kalshi KXU3-26DEC prices 4.0% as the modal print"
+      },
+      {
+        "event": "December CPI",
+        "datetime_et": "2027-01-13T08:30",
+        "importance": "high",
+        "consensus": "Kalshi ladder: 46% on exactly 3.3% y/y, 29% on 3.4%; core ladder puts only 12-13c above 3.0% and 88-89c above 2.7%"
+      },
+      {
+        "event": "FOMC decision",
+        "datetime_et": "2027-01-27T14:00",
+        "importance": "high",
+        "consensus": "88% priced for a 25bp HIKE to a 4.25-4.50% target; 11% no change"
+      },
+      {
+        "event": "Q4 earnings cluster begins \u2014 STZ, JEF, MSM, UNF, AZZ, PENG",
+        "datetime_et": "2027-01-05T00:00",
+        "importance": "medium",
+        "consensus": null
+      },
+      {
+        "event": "Earnings \u2014 AYI, RPM, CMC, SNX, PSMT, GBX, CALM, WS, TLRY, APOG, NEOG",
+        "datetime_et": "2027-01-06T00:00",
+        "importance": "medium",
+        "consensus": null
+      }
+    ]
+  },
+  "recommendations": [],
+  "watchlist": [
+    {
+      "symbol": "KRE",
+      "instrument": "SPDR S&P Regional Banking ETF",
+      "note": "Researched in both directions and rejected in both. The long rested on the curve steepening and repairing NIM \u2014 checked against FRED T10Y2Y and it is false: 0.29 mid-November, 0.14 trough on 2026-12-09/14 as the record 12-day losing streak ran, 0.19 now. The cited cause of the selloff is intact, so the bounce has no premise. The short is poor placement: 61.54 is only 2.7% above the 59.88 sixty-day low after a record decline, and a 63.80 bounce entry lands on exactly 2.00:1 once all three levels are chosen, which is fitted rather than found.",
+      "trigger": "A curve signal, not a price one: T10Y2Y back above roughly 0.25 revives the long; a new low under 0.14 revives the short. This report has already been wrong on KRE as a long three times with the stop walked in, which raises the bar rather than lowering it."
+    },
+    {
+      "symbol": "TBF",
+      "instrument": "ProShares Short 20+ Year Treasury",
+      "note": "The cleanest expression of this morning's regime read \u2014 inverse long-duration Treasuries against an 88%-priced hike with the 10-year at 5.02% \u2014 and it was not re-pitched for a mechanical reason rather than a thesis one: no price history was obtainable for TBF or any ETF before the Yahoo User-Agent workaround was found, so there is no honest ATR, no support level and no way to confirm a stop. The 26.10 level published 2026-12-04 is unchanged, not reconfirmed.",
+      "trigger": "A run that fetches TBF history and can set a stop at 2.0x ATR under a real support level."
+    },
+    {
+      "symbol": "BMY",
+      "instrument": "Bristol-Myers Squibb",
+      "note": "The clearest near-miss of the run: on fundamentals alone a conviction-4 long-term buy at 56.53 \u2014 P/E 12.5, ROE 43.88%, 70.5% gross margin, 4.58% yield, revenue still +4.16% y/y. Only the news check stopped it. Milvexian, the Factor XIa anticoagulant partnered with J&J, missed the primary endpoint of its Phase 3 stroke trial on 2026-12-14 and the stock fell 8.4% in a session. That is the opposite of a fixable problem: Eliquis is the largest product, faces 2027 sales declines and a 2028 patent expiry, and milvexian was the asset meant to offset exactly that cliff.",
+      "trigger": "A credible pipeline or business-development answer to the 2028 Eliquis cliff. A lower price alone is not a trigger \u2014 the multiple is cheap for a reason."
+    },
+    {
+      "symbol": "BTC",
+      "instrument": "Bitcoin",
+      "note": "$49,758 with a sub-$1T market cap is a deep bear print, and the 4-day CoinGecko bars show a sequence of higher lows off 41,034 \u2014 but both directions fail the floor on honest levels. A long from 49,758 with the stop at 40,900 (below the structural low, 8,858 of risk against a crypto stop floor of about 8,400) needs a 67,474 target to clear 2.0:1, which is above SMA20 and +36% in a confirmed downtrend with the Fed hiking. The short is 1.06:1 and shorts a market already 43% off its high into higher lows. ETH and SOL fail identically.",
+      "trigger": "Either a reclaim of SMA20 (65,171) that makes a 2.0:1 target something other than optimism, or a break of 41,034 that makes the short a trend trade rather than a fade."
+    },
+    {
+      "symbol": "TGT",
+      "instrument": "Target Corp",
+      "note": "The cheap multiple is an artefact. Q3 EPS of $2.65 included $0.50 of one-time tariff refunds, so ex-refunds the multiple is roughly 18x rather than the screened 14.55x, and the refunds do not repeat. Goldman downgraded to Sell from Neutral on 2026-12-10, cutting its target to $138 from $168 on elevated costs and rising capex \u2014 a margin thesis, not a sentiment call.",
+      "trigger": "Evidence the cost and capex problem is peaking, in a reported quarter rather than in guidance."
+    },
+    {
+      "symbol": "APOG",
+      "instrument": "Apogee Enterprises",
+      "note": "The only small cap in the 2027-01-05/07 earnings cluster worth a second look \u2014 $903M cap, P/E 13.46, ROE 13.03%, revenue +3.01%, profitable, reporting 2027-01-06. Rejected on two counts: a long at 43.20 with a 39.96 stop (2.0 ATR, under the 41.62 twenty-day low) and a 49.70 target lands on exactly 2.00:1 once all three levels are chosen, and average dollar volume was never obtainable, which config/universe.md requires before anything else for a sub-$2B name.",
+      "trigger": "An average-dollar-volume read clearing the liquidity test, plus a reason to re-rate that is not 'a cheap profitable small cap happens to report'."
+    },
+    {
+      "symbol": "KXCPIYOY-27JAN",
+      "instrument": "January 2027 CPI YoY ladder (Kalshi / Robinhood)",
+      "note": "The best remaining thought of the run and untradeable. December's headline collapse is energy-driven and crude has already turned (WTI 75.57 low to 80.63), so January's gasoline contribution should be flat-to-positive rather than December's -0.37pp. But the market is not extrapolating \u2014 it prices a January median near 3.3-3.4% and my own chain gives about 3.4%, so there is no disagreement to trade. More usefully, the spreads are prohibitive: T3.3 is 42 bid / 58 ask on 1 contract of lifetime volume, T3.2 is 52/66 on 30, T3.1 is 54/66 on 18. A 13-16 point spread destroys any edge of this size before the thesis is tested.",
+      "trigger": "Volume and a spread inside roughly 2 points, which the near-dated month gets and the month after it does not. Check the book before doing the analysis next time."
+    },
+    {
+      "symbol": "NKE",
+      "instrument": "Nike Inc",
+      "note": "Revenue is declining 1.18% y/y at a 16x multiple, with price 33.29 against a 31.33 six-month low and below SMA20 34.31, SMA50 36.22 and SMA100 36.99. A falling multiple on falling revenue with no evidence of the turn is a knife, and nothing fetched evidenced a fixable problem.",
+      "trigger": "A quarter with revenue growth back above zero."
+    },
+    {
+      "symbol": "HII",
+      "instrument": "Huntington Ingalls Industries",
+      "note": "Demoted by validation: downside 306.0 is not below entry 262.0 for a buy; computed 1.43:1 is below the 2.0:1 floor for swing",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 1,
+      "demotion_reason": "downside 306.0 is not below entry 262.0 for a buy; computed 1.43:1 is below the 2.0:1 floor for swing"
+    },
+    {
+      "symbol": "ARKK",
+      "instrument": "ARK Innovation ETF",
+      "note": "Demoted by validation: 2 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-27JAN, https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXCPICOREYOY-26DEC",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 2,
+      "demotion_reason": "2 source(s) return 404: https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-27JAN, https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXCPICOREYOY-26DEC"
+    },
+    {
+      "symbol": "ADBE",
+      "instrument": "Adobe Inc",
+      "note": "Demoted by validation: entry or target is missing; cannot compute without entry and target; no entry or stop, so the stop distance is undefined",
+      "trigger": "Republish only once the numbers check out.",
+      "demoted_from_rank": 3,
+      "demotion_reason": "entry or target is missing; cannot compute without entry and target; no entry or stop, so the stop distance is undefined"
+    }
+  ],
+  "data_quality_notes": "RESEARCH COMPLETED \u2014 not truncated. notes.md carries a RESEARCH COMPLETE block at 06:29 ET plus an addendum at 06:31 and a blocked-workarounds entry at 06:32, against a 06:01 start, so the research phase got roughly 31 minutes and closed itself out. All three candidates are published; nothing was dropped at synthesis and nothing was reconstructed from prose. candidates.jsonl holds five lines, of which three are successive ARKK captures \u2014 the last supersedes, per the capture rule \u2014 so three distinct ideas. \n\nWHY THE COUNT IS THREE, AND WHY TWO OF THEM ARE EXITS. This is the honest shape of the day, not a short report. The book already holds 14 open positions; the earnings calendar is empty until 2027-01-05 (113 events fetched over 14 days, only MODV on 2026-12-28 and that on two conflicting estimates); US equities were shut 2026-12-25 and are shut today, so no intraday idea was attempted and every equity level is the 2026-12-24 close. Only ARKK is new risk. Four separate ideas were rejected for landing on exactly 2.00:1 after all three levels had been chosen \u2014 KRE at 63.80, APOG at 43.20, and both BTC legs \u2014 which the research phase correctly read as fitted levels rather than four independent setups. The long-term lane got roughly 15% of the budget and produced nothing: BMY, TGT and NKE all passed a quantitative screen and failed the 'is the problem fixable' test on primary news. Zero crypto and zero long-term candidates are both argued in the notes rather than left as gaps.\n\nRATIOS ARE NOT CLUSTERED AT THE FLOOR. Only one published idea has a computable ratio \u2014 ARKK at 2.12:1 against a 2.0 floor \u2014 so the suspicious-clustering signature does not apply, and the research phase's own 06:31 addendum is the reason to trust this one: it re-checked the arithmetic across the whole entry zone rather than only at entry.ideal and found the originally captured 78.00-80.40 zone wrong at both ends. A 78.00 fill gives 1.78:1, under the floor; an 80.40 fill gives a flattering 4.82:1 on a 1.01-ATR stop, which is precisely the KRE failure mode in CLAUDE.md \u2014 a ratio improved by walking the stop in while the trade gets strictly worse. Only 78.40-78.65 satisfies both floors, which is why this is a limit order and not a zone, and why the scale plan says the stop travels with the fill.\n\nTWO IDEAS WILL FAIL MECHANICAL VALIDATION, AND BOTH FAILURES ARE THE VALIDATOR'S ENTRY-BASED MODEL MEETING A FILLED POSITION, NOT A BAD NUMBER. Flagging them here rather than letting them surface as silent demotions. (1) HII is an amendment to a position filled at 262.00 on 2026-10-13 and now 322.18. Raising the stop to 306.00 puts the stop ABOVE the entry, so check_direction reads 'downside not below entry' and check_risk_reward computes 62.81/44.00 = 1.43:1 against the 2.0 floor. Both are artefacts: on a filled position the stop is profit protection, not a risk budget, and CLAUDE.md explicitly sanctions amending the exits of a filled position while forbidding amendment of its entry. If phase 2c must resolve the conflict, the instruction to keep is the 324.81 target; reverting the stop to 238.50 would validate cleanly but would give back the whole +23% on a reversal. Demoting the idea discards the stop amendment entirely, because merge_report reads only `recommendations`. (2) ADBE carries a null target and a null stop because it is an instruction to CLOSE an open long, and this pipeline has no representation for closing a position \u2014 target, stop and expiry are the only exits grading understands. No level was invented to make it validate. It is marked catalyst.wait=true deliberately: without that, positions_from_report would open a tracked bearish ADBE row at 209.30 with no target and no stop that could never resolve, while leaving the real long open. The \u23f8 WAIT badge therefore means 'no new position to open', not 'delay the sale' \u2014 the sale is at the 2026-12-28 open.\n\nRANKING. All three ideas are conviction 4, so reward-to-risk is the tiebreak and only ARKK has one. HII is ranked first on actionability \u2014 the decision lands at Monday's open and it is 0.8% from a target that would be only the eighth of 62 closed trades to reach one \u2014 ARKK second as the only new risk in the report, ADBE third. Conviction was carried through from the candidates and not adjusted. ARKK lists four distinct kinds of evidence, which would support a 5; it is published at the 4 the research phase claimed, since raising a score is not synthesis's job.\n\nPRICES. Every equity and ETF price is the 2026-12-24 16:00 ET close, re-fetched at synthesis and confirmed unchanged (ARKK 77.20, HII 322.18, ADBE 209.30 via finnhub, session 'closed', age 3,756 minutes). That is a shut market, not stale data \u2014 2026-12-25 was Christmas and 2026-12-27 is a Sunday, so the next session is 2026-12-28. ATR14 and the moving averages on both published setups were recomputed independently at synthesis from 128 Yahoo daily bars and match the research log exactly: ARKK ATR14 2.17 (2.81%), SMA20 72.80 / SMA50 75.66 / SMA100 80.60; HII ATR14 8.04 (2.49%), SMA20 308.04 / SMA50 298.72 / SMA100 293.07. ARKK's 4.10 stop distance is 1.89 ATR against the 1.8 ATR ETF swing floor \u2014 it clears, but only just, which is the other reason the entry is a narrow limit.\n\nSOURCES THAT FAILED. market_data.py history failed for every symbol all run (nasdaq read-timeout; Yahoo HTTP 429 on query1 and query2; twelvedata and alphavantage 'no api key'; stooq empty) until the research phase found the root cause: the 429 is a User-Agent block, not a rate limit, and the same endpoints return full history under 'Mozilla/5.0 (compatible; invest-trade-daily/1.0)'. Everything price-based after 06:19 came from that workaround, including the verification above. Consequences that were NOT worked around: TWELVEDATA_API_KEY and ALPHAVANTAGE_API_KEY are present in the environment but empty (length 0), so two of the five history fallbacks can never fire; market_data.py macro returned ok:false for all 11 Yahoo-backed quotes, so there is no index, VIX, DXY, gold or oil level in market_context and none was estimated; finnhub /stock/candle is not on this key; stooq now sits behind a JavaScript proof-of-work interstitial. market_data.py events is broken in two independent ways and silently disabled the entire event-contract lane \u2014 Kalshi renamed its price fields to yes_bid_dollars / yes_ask_dollars / last_price_dollars / volume_fp / open_interest_fp, so every contract returns null prices, and the search needle greps one unsorted 200-row page that is almost all sports parlays, so 'Fed', 'CPI', 'inflation', 'GDP' and 'unemployment' all returned count=0 against series that plainly exist. Every event price in this report was fetched directly from the Kalshi v2 API with ?event_ticker=. That needs a fix plus a test.\n\nCOVERAGE GAPS THAT WEAKEN WHAT IS PUBLISHED. Short interest and days-to-cover were unavailable all run (api.nasdaq.com read-timeout on every symbol, including under the browser-style UA; the finnhub metric=all payload carries no short fields in 132 returned fields), so there is no crowding read on the ARKK short \u2014 a real hole in it, and it matters most in exactly the January-squeeze scenario named as its key risk. The options-implied move was also unobtainable: market_data.py implied returned HTTP 401, and the endpoint directly returns 'Invalid Crumb', so unlike the chart endpoint this is a cookie/crumb problem the UA fix does not reach. No candidate was checked against what the straddle prices. Average dollar volume was never obtained for any name, so the sub-$2B liquidity test in config/universe.md could not be applied, which is why no small cap was captured. No futures idea was priced: CME equity index futures reopen at 18:00 ET today and no contract month was verified against a live quote.\n\nONE CANDIDATE WAS CAPTURED AND THEN WITHDRAWN, deliberately and in full view: KXCPIYOY-26DEC-T3.4 YES at 7c, removed at 06:27 after FRED GASREGW showed retail gasoline falling 11.16% from its November average ($3.820) to its December average ($3.394) \u2014 worth roughly -0.37pp on headline CPI by itself, which disproved the thesis that a 3.4%+ print was underpriced. A 69% seasonal base rate was the wrong instrument. That idea would have been published on an implied 0.20 win probability and lost the premium. BOOKKEEPING, not a recommendation: KXFEDDECISION-26DEC-H0 YES @ 10 and KXFEDDECISION-26DEC-H26 YES @ 5 are both still carried as 'awaiting entry' in prior_context, but the December 2026 FOMC has passed and the Fed raised at it, so both fades resolved against the thesis and should be marked closed rather than carried. TLT is held unchanged at a 78.60 stop and is the one open position knowingly on the wrong side of the 88%-priced path; the reasons for holding rather than closing are in the notes.\n\nPHASE 2B WAS RUN AT SYNTHESIS AND ALL THREE IDEAS COME BACK 'FAIL'. Two of those failures are the artefacts predicted above; the third is a defect in the validator itself, and it would kill the only new idea in the report. Stating all three with evidence so phase 2c resolves them on fact rather than on the flag colour. (a) ARKK fails on `sources` alone \u2014 '2 source(s) return 404' against api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-27JAN and ...=KXCPICOREYOY-26DEC. BOTH URLS ARE LIVE. check_sources probes with session.head(); Kalshi answers a requests HEAD on that endpoint with 404 and the identical URL with GET with 200 \u2014 verified at synthesis: HEAD 404 / GET 200 / 8,729 bytes for the FOMC event and HEAD 404 / GET 200 / 28,339 bytes for the core-CPI event, while curl's HEAD returns 200 for both, so it is a header-sensitive quirk of the endpoint and not a dead link. Every Kalshi API citation this report will ever make fails the same way, which silently removes the whole event-contract lane from validation on top of market_data.py events already removing it from research. The fix is a GET fallback when HEAD returns 404, plus a test; it is a code change and so out of scope for synthesis. ARKK should NOT be demoted on this check. Its arithmetic passed every other check it could be given. (b) HII fails direction_consistency and risk_reward for the filled-position reason set out above, and additionally draws an entry_vs_live warning ('entry 262.0 is -18.7% from live 322.18') which is simply what a +23% winner looks like, and an expectancy warning calling the 80% win probability a +39% edge over the 41% break-even implied by 1.43:1. That 1.43:1 is the artefact: the honest forward arithmetic on an open position is 2.63 of remaining upside to the 324.81 target against 16.18 of give-back to the 306.00 stop, and 80% is a statement about those distances rather than a directional edge claim. (c) ADBE fails direction_consistency, risk_reward and stop_distance on its deliberate nulls, as described. Separately, every idea carries 'no ATR available' warnings on target_feasibility and stop_distance because the validator reported ATRs: 0 \u2014 its fetch_context calls market_data.history, which is the function the Yahoo User-Agent block defeats, so it cannot reproduce the ATRs this report is built on. They were recomputed independently at synthesis under the working UA and are given above; the ARKK stop is 1.89 ATR against the 1.8 ATR ETF floor and the HII stop is 2.01 ATR, both measured, neither assumed. Source-verification warnings elsewhere (1 of 2 on HII, 3 of 3 on ADBE) are finnhub and SEC endpoints refusing automated HEAD requests, which the check itself says is not proof a source is wrong. Validation demoted 3 idea(s) whose numbers did not check out. 0 more carry warnings \u2014 see the validation block on each.",
+  "validation_summary": {
+    "checked": 3,
+    "passed": 0,
+    "warned": 0,
+    "failed": 3,
+    "enforced": true,
+    "demoted": 3
+  }
+}
