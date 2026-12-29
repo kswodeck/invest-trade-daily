@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T05:32:57-05:00",
-  "last_run_at": "2026-12-29T05:32:57-05:00",
+  "updated_at": "2026-12-29T18:34:08-05:00",
+  "last_run_at": "2026-12-29T18:34:08-05:00",
   "discovery_error": null,
   "open": [
     {
@@ -249,7 +249,7 @@
       "status": "rejected",
       "tier": null,
       "rejections": [
-        "spread 0.85% below the 1.5% floor",
+        "spread 1.50% below the 1.5% floor",
         "no 30-day volume available \u2014 exit liquidity unknown"
       ],
       "risk_flags": [
@@ -299,14 +299,14 @@
       "withdrawal_deadline": "2027-02-18",
       "withdrawal_basis": "expiration_date",
       "max_shares_sought": null,
-      "market_price": 9.42,
-      "price_asof": "2026-12-28T21:00:00+00:00",
+      "market_price": 9.36,
+      "price_asof": "2026-12-29T21:00:00+00:00",
       "price_source": "finnhub",
-      "spread_pct": 0.008493,
-      "capital": 932.58,
+      "spread_pct": 0.014957,
+      "capital": 926.64,
       "days_to_expiry": 51,
-      "annualized": 0.06078,
-      "gross_profit": 7.92,
+      "annualized": 0.107047,
+      "gross_profit": 13.86,
       "avg_volume_30d": null
     },
     {
@@ -3383,18 +3383,85 @@
       "max_shares_sought": null,
       "outcome": "expired 2026-12-18, never cleared the gates",
       "archived_on": "2026-12-28"
+    },
+    {
+      "accession": "0001104659-26-141359",
+      "cik": "0001918712",
+      "company": "ARES STRATEGIC INCOME FUND",
+      "ticker": "",
+      "form": "SC TO-I",
+      "filed": "2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1918712/000110465926141359/tm2632535-2_sctoia.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1918712/000110465926141359/0001104659-26-141359-index.htm",
+      "highlights": [],
+      "documents": [
+        {
+          "name": "tm2632535-2_sctoia.htm",
+          "type": "SC TO-I/A",
+          "url": "https://www.sec.gov/Archives/edgar/data/1918712/000110465926141359/tm2632535-2_sctoia.htm"
+        }
+      ],
+      "found_by": "\"odd lot\" / SC TO-I",
+      "first_seen": "2026-12-29",
+      "status": "expired",
+      "tier": null,
+      "rejections": [
+        "odd lots mentioned but no acceptance-before-proration language",
+        "no cash consideration stated in the document",
+        "offer expired 2026-12-18"
+      ],
+      "risk_flags": [],
+      "last_scored": "2026-12-29",
+      "warnings": [],
+      "documents_read": [
+        "tm2632535-2_sctoia.htm"
+      ],
+      "document": "tm2632535-2_sctoia.htm",
+      "terms": {
+        "has_threshold": true,
+        "has_proration_preference": false,
+        "is_cash_offer": false,
+        "consideration": "unstated",
+        "is_common_equity": true,
+        "subject_security": "Shares of Beneficial Interest",
+        "offer_price": 0.01,
+        "dutch_range": null,
+        "price_basis": "fixed",
+        "expiration_date": "2026-12-18",
+        "withdrawal_deadline": "2026-12-18",
+        "withdrawal_basis": "expiration_date",
+        "max_shares_sought": null,
+        "preference_removed": false,
+        "record_holder_condition": null,
+        "restricted_offer": false,
+        "terminated": false,
+        "risk_flags": []
+      },
+      "odd_lot_paragraph": "44,305,975 Shares of the Fund were validly tendered and not withdrawn prior to the expiration of the Offer. The Fund accepted for purchase 18,674,986 Shares on a pro rata basis based on the number of tendered Shares subject to \u201codd lot\u201d priority for holders of fewer than 100 Shares as described in the Offer to Purchase, representing 42.1% of the Shares of the Fund that were validly tendered and not withdrawn prior to the expiration of the Offer.",
+      "offer_price": 0.01,
+      "dutch_range": null,
+      "price_basis": "fixed",
+      "expiration_date": "2026-12-18",
+      "withdrawal_deadline": "2026-12-18",
+      "withdrawal_basis": "expiration_date",
+      "max_shares_sought": null,
+      "outcome": "expired 2026-12-18, never cleared the gates",
+      "archived_on": "2026-12-29"
     }
   ],
   "funnel": {
     "queries": 96,
-    "pages": 96,
-    "raw_hits": 118,
+    "pages": 94,
+    "raw_hits": 101,
     "filings": 18,
-    "documents": 43,
+    "documents": 40,
     "window": "2026-10-15..2026-12-29",
     "slices": 4,
-    "failed_queries": 0,
-    "failures": [],
+    "failed_queries": 2,
+    "failures": [
+      "SC TO-I/A \"odd lot\" 2026-12-29..2026-12-29: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lot%22&forms=SC+TO-I%2FA&dateRange=custom&startdt=2026-12-29&enddt=2026-12-29",
+      "SC TO-I \"odd lots\" 2026-11-09..2026-12-03: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lots%22&forms=SC+TO-I&dateRange=custom&startdt=2026-11-09&enddt=2026-12-03"
+    ],
     "rejected_by": {
       "no odd-lot language": 4,
       "expired or terminated": 2,
