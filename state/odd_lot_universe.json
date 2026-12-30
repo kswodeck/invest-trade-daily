@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T05:35:01-05:00",
-  "last_run_at": "2026-12-30T05:35:01-05:00",
+  "updated_at": "2026-12-30T18:34:09-05:00",
+  "last_run_at": "2026-12-30T18:34:09-05:00",
   "discovery_error": null,
   "open": [
     {
@@ -249,10 +249,11 @@
       "status": "rejected",
       "tier": null,
       "rejections": [
-        "spread 1.50% below the 1.5% floor",
+        "spread -0.11% below the 1.5% floor",
         "no 30-day volume available \u2014 exit liquidity unknown"
       ],
       "risk_flags": [
+        "market_price_above_offer",
         "foreign_private_issuer",
         "litigation_or_regulatory_condition"
       ],
@@ -299,14 +300,14 @@
       "withdrawal_deadline": "2027-02-18",
       "withdrawal_basis": "expiration_date",
       "max_shares_sought": null,
-      "market_price": 9.36,
-      "price_asof": "2026-12-29T21:00:00+00:00",
+      "market_price": 9.51,
+      "price_asof": "2026-12-30T21:00:00+00:00",
       "price_source": "finnhub",
-      "spread_pct": 0.014957,
-      "capital": 926.64,
+      "spread_pct": -0.001052,
+      "capital": 941.49,
       "days_to_expiry": 50,
-      "annualized": 0.109188,
-      "gross_profit": 13.86,
+      "annualized": -0.007676,
+      "gross_profit": -0.99,
       "avg_volume_30d": null
     },
     {
@@ -3447,21 +3448,85 @@
       "max_shares_sought": null,
       "outcome": "expired 2026-12-18, never cleared the gates",
       "archived_on": "2026-12-29"
+    },
+    {
+      "accession": "0001193125-26-515217",
+      "cik": "0001726445",
+      "company": "Seer, Inc.",
+      "ticker": "SEER",
+      "form": "SC TO-I",
+      "filed": "2026-12-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526515217/d710877dex99a5c.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526515217/0001193125-26-515217-index.htm",
+      "highlights": [],
+      "documents": [
+        {
+          "name": "d710877dex99a5c.htm",
+          "type": "EX-99.(A)(5)(C)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526515217/d710877dex99a5c.htm"
+        }
+      ],
+      "found_by": "\"odd lots\" / SC TO-I",
+      "first_seen": "2026-12-30",
+      "status": "expired",
+      "tier": null,
+      "rejections": [
+        "no 'fewer than 100 shares' odd-lot threshold in the document",
+        "odd lots mentioned but no acceptance-before-proration language",
+        "no cash consideration stated in the document",
+        "offer expired 2026-12-29"
+      ],
+      "risk_flags": [],
+      "last_scored": "2026-12-30",
+      "warnings": [],
+      "documents_read": [
+        "d710877dex99a5c.htm"
+      ],
+      "document": "d710877dex99a5c.htm",
+      "terms": {
+        "has_threshold": false,
+        "has_proration_preference": false,
+        "is_cash_offer": false,
+        "consideration": "unstated",
+        "is_common_equity": true,
+        "subject_security": "common stock",
+        "offer_price": 2.05,
+        "dutch_range": null,
+        "price_basis": "fixed",
+        "expiration_date": "2026-12-29",
+        "withdrawal_deadline": "2026-12-29",
+        "withdrawal_basis": "expiration_date",
+        "max_shares_sought": null,
+        "preference_removed": false,
+        "record_holder_condition": null,
+        "restricted_offer": false,
+        "terminated": false,
+        "risk_flags": []
+      },
+      "odd_lot_paragraph": null,
+      "offer_price": 2.05,
+      "dutch_range": null,
+      "price_basis": "fixed",
+      "expiration_date": "2026-12-29",
+      "withdrawal_deadline": "2026-12-29",
+      "withdrawal_basis": "expiration_date",
+      "max_shares_sought": null,
+      "outcome": "expired 2026-12-29, never cleared the gates",
+      "archived_on": "2026-12-30"
     }
   ],
   "funnel": {
     "queries": 96,
-    "pages": 93,
-    "raw_hits": 108,
-    "filings": 19,
-    "documents": 40,
+    "pages": 94,
+    "raw_hits": 123,
+    "filings": 20,
+    "documents": 45,
     "window": "2026-10-16..2026-12-30",
     "slices": 4,
-    "failed_queries": 3,
+    "failed_queries": 2,
     "failures": [
-      "SC 13E3/A \"odd lot\" 2026-12-05..2026-12-29: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lot%22&forms=SC+13E3%2FA&dateRange=custom&startdt=2026-12-05&enddt=2026-12-29",
-      "SC TO-I \"odd lots\" 2026-12-05..2026-12-29: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lots%22&forms=SC+TO-I&dateRange=custom&startdt=2026-12-05&enddt=2026-12-29",
-      "SC 13E4F/A \"odd-lot\" 2026-12-05..2026-12-29: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd-lot%22&forms=SC+13E4F%2FA&dateRange=custom&startdt=2026-12-05&enddt=2026-12-29"
+      "SC TO-T \"odd lot\" 2026-10-16..2026-11-09: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lot%22&forms=SC+TO-T&dateRange=custom&startdt=2026-10-16&enddt=2026-11-09",
+      "SC TO-I/A \"odd-lot\" 2026-11-10..2026-12-04: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd-lot%22&forms=SC+TO-I%2FA&dateRange=custom&startdt=2026-11-10&enddt=2026-12-04"
     ],
     "rejected_by": {
       "no odd-lot language": 4,
