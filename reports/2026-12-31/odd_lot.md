@@ -1,6 +1,6 @@
 # Odd-lot tender screener — 2026-12-31
 
-Run 2026-12-31 05:33 ET (premarket slot). 6 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
+Run 2026-12-31 18:32 ET (evening slot). 6 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
 
 **No Tier A opportunities today.** That is the ordinary result — an odd-lot tender with a 3%+ spread and a clean condition set is rare, and the thresholds below are not moved to produce one.
 
@@ -23,21 +23,22 @@ _None._
 | — | SC TO-I | 2026-12-23 | no ticker for CIK 0001919369 in the filing or the SEC company list — cannot price the trade |
 | PRIF-PD | SC TO-I | 2026-12-18 | no live price for PRIF-PD (no quote source answered) |
 | BARK | SC TO-I | 2026-12-16 | odd lots mentioned but no acceptance-before-proration language |
-| BARK | SC TO-I | 2026-12-14 | spread -0.11% below the 1.5% floor; no 30-day volume available — exit liquidity unknown |
+| BARK | SC TO-I | 2026-12-14 | no 30-day volume available — exit liquidity unknown |
 | XFLT | SC TO-I | 2026-09-18 | no 'fewer than 100 shares' odd-lot threshold in the document; odd lots mentioned but no acceptance-before-proration language; an exchange offer for other securities, not cash; no expiration date could be read from the document |
 | — | EX-99 | 2026-09-01 | odd lots mentioned but no acceptance-before-proration language; no cash consideration stated in the document; subject security is not common equity (unidentified security); no expiration date could be read from the document |
 
 ## Expired today
 
 - — Ares Private Markets Fund — expired 2026-12-30, never cleared the gates
+- SEER Seer, Inc. — expired 2026-12-29, never cleared the gates
 
 ## Where the universe went
 
 A screener that finds nothing reads exactly like one that is broken. This is the difference.
 
-- **96** full-text queries over `2026-10-17..2026-12-31` returned **123** document hit(s) across **20** filing(s) (**45** exhibits kept as candidates)
+- **96** full-text queries over `2026-10-17..2026-12-31` returned **126** document hit(s) across **21** filing(s) (**46** exhibits kept as candidates)
 - searched as **4** date slice(s), **95** result page(s) read
-- **6** offers open, **45** archived
+- **6** offers open, **46** archived
 
 | Turned away for | Count |
 | --- | --- |
@@ -46,14 +47,13 @@ A screener that finds nothing reads exactly like one that is broken. This is the
 | no consideration stated | 1 |
 | not common equity | 1 |
 | an exchange offer, not cash | 1 |
-| spread too thin | 1 |
 | illiquid | 1 |
 | no price | 1 |
 | no ticker | 1 |
 
 > ⚠ **1 of 96 queries failed**, so this sweep is thinner than it looks. EFTS returns 500s; a failed slice is retried on the next run rather than losing the pass.
 
-> - `SC TO-I/A "odd lot" 2026-11-11..2026-12-05: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lot%22&forms=SC+TO-I%2FA&dateRange=custom&startdt=2026-11-11&enddt=2026-12-05`
+> - `SC TO-I "odd lot" 2026-12-31..2026-12-31: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22odd+lot%22&forms=SC+TO-I&dateRange=custom&startdt=2026-12-31&enddt=2026-12-31`
 
 ## Thresholds in force
 
