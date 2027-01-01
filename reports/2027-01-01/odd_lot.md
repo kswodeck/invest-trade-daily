@@ -1,0 +1,60 @@
+# Odd-lot tender screener — 2027-01-01
+
+Run 2027-01-01 05:33 ET (premarket slot). 5 offers tracked, 0 clear every gate: 0 Tier A, 0 Tier B, 0 Tier C.
+
+**No Tier A opportunities today.** That is the ordinary result — an odd-lot tender with a 3%+ spread and a clean condition set is rare, and the thresholds below are not moved to produce one.
+
+## Tier A — spread ≥3%, ≥7 days, no flags
+
+_None._
+
+## Tier B — spread ≥1.5%, with a tighter timeline or one minor flag
+
+_None._
+
+## Tier C — a material flag, or more than one (informational only)
+
+_None._
+
+## Rejected
+
+| Ticker | Form | Filed | Reason |
+| --- | --- | --- | --- |
+| — | SC TO-I | 2026-12-23 | no ticker for CIK 0001919369 in the filing or the SEC company list — cannot price the trade |
+| PRIF-PD | SC TO-I | 2026-12-18 | no live price for PRIF-PD (no quote source answered) |
+| BARK | SC TO-I | 2026-12-16 | odd lots mentioned but no acceptance-before-proration language |
+| BARK | SC TO-I | 2026-12-14 | no 30-day volume available — exit liquidity unknown |
+| XFLT | SC TO-I | 2026-09-18 | no 'fewer than 100 shares' odd-lot threshold in the document; odd lots mentioned but no acceptance-before-proration language; an exchange offer for other securities, not cash; no expiration date could be read from the document |
+
+## Expired today
+
+- — Highlands REIT, Inc. — aged out after 120 days — no expiration date could ever be read from the document
+
+## Where the universe went
+
+A screener that finds nothing reads exactly like one that is broken. This is the difference.
+
+- **96** full-text queries over `2026-10-18..2027-01-01` returned **126** document hit(s) across **21** filing(s) (**46** exhibits kept as candidates)
+- searched as **4** date slice(s), **96** result page(s) read
+- **5** offers open, **47** archived
+
+| Turned away for | Count |
+| --- | --- |
+| no odd-lot language | 3 |
+| an exchange offer, not cash | 1 |
+| expired or terminated | 1 |
+| illiquid | 1 |
+| no price | 1 |
+| no ticker | 1 |
+
+## Thresholds in force
+
+- Minimum spread **1.5%**, maximum capital **$5,000** for 99 shares
+- Minimum **4 days** to expiry, minimum **50,000** shares 30-day average volume
+- Hard price floor **$1.00** per share
+
+Every threshold and its rationale is in the README's odd-lot section. Changing one to produce content is how a screener stops being one.
+
+---
+
+_Automated research, not investment advice. Odd-lot preferences are a term of each offer and can be amended or removed by the issuer at any time. Verify the quoted paragraph in the linked filing before tendering anything._
