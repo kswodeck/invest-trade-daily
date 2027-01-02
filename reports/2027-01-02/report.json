@@ -1,0 +1,885 @@
+{
+  "date": "2027-01-02",
+  "generated_at_et": "2027-01-02T06:40:46-05:00",
+  "research_minutes": 37,
+  "truncated": false,
+  "market_context": {
+    "summary": "This is a hiking cycle, and every lane in today's report is priced off that single fact. CME FedWatch puts 87% on a 25bp hike to 4.25-4.50% at the 2027-01-26/27 FOMC, with futures pricing three quarter-point raises to 4.75-5.00% by November. The fetched FRED data says the Fed has the cover: core CPI (CPILFESL) is running +3.56% on a 3-month annualized basis against +2.93% year-over-year, and unemployment is at a 4.0% cycle low after falling all year from 4.5%. The headline CPI index did fall month-over-month, but that is energy, not disinflation. The tape agrees across four unrelated markets: TLT fell 1.74% on 12/31 with the 10y at 5.06%, BTC/ETH/SOL are down 4.9-5.8% together on the only live session today, gold sits 23.9% off its six-month high against a roughly +2.3% real 10-year yield, and the S&P 500 printed a death cross on 12/31 after falling in each of September, October, November and December. Two policy shocks landed in the 12/31 session and neither is a matter of opinion: a 15% Section 232 tariff on refined copper imports took effect 2027-01-01 and doubles to 30% on 2028-01-01, and multiple outlets reported the administration weighing renewed strikes on Iran, which took Brent up 7.1% above $90 while the energy and defence equities that would benefit closed flat to lower. Today is Saturday: US equities and futures are closed, the last completed session was Thursday 2026-12-31, and every equity level here is a 12/31 close for the Monday 2027-01-04 open.",
+    "regime": "risk-off",
+    "levels": {
+      "us10y": 5.06,
+      "us2y": 4.83,
+      "t10y2y": 0.23,
+      "fed_funds_effective": 4.14,
+      "unrate": 4.0,
+      "tlt": 77.79,
+      "btc": 47143,
+      "eth": 1525.47,
+      "sol": 57.62,
+      "gld": 326.88,
+      "gold_front_month": 3596.7,
+      "slv": 38.03,
+      "spx": null,
+      "ndx": null,
+      "vix": null,
+      "dxy": null,
+      "wti": null,
+      "note": "spx/ndx/vix/dxy/wti null: Yahoo returned 429 for every index and futures symbol this run. Rates and unemployment from FRED, ETF and equity closes from finnhub (2026-12-31), crypto from CoinGecko (2027-01-02 11:04 UTC), metals from daily bars fetched via browser UA."
+    },
+    "econ_calendar": [
+      {
+        "event": "S&P Global US manufacturing PMI final (Dec)",
+        "datetime_et": "2027-01-04T09:45",
+        "importance": "low",
+        "consensus": null
+      },
+      {
+        "event": "ISM Manufacturing (Dec)",
+        "datetime_et": "2027-01-05T10:00",
+        "importance": "high",
+        "consensus": null
+      },
+      {
+        "event": "JOLTS job openings (Nov)",
+        "datetime_et": "2027-01-05T10:00",
+        "importance": "medium",
+        "consensus": null
+      },
+      {
+        "event": "Initial jobless claims",
+        "datetime_et": "2027-01-07T08:30",
+        "importance": "medium",
+        "consensus": null
+      },
+      {
+        "event": "ISM Services (Dec)",
+        "datetime_et": "2027-01-07T10:00",
+        "importance": "high",
+        "consensus": null
+      },
+      {
+        "event": "December nonfarm payrolls / Employment Situation",
+        "datetime_et": "2027-01-08T08:30",
+        "importance": "high",
+        "consensus": "+80k, unemployment seen rising to 4.1% from 4.0% (FactSet)"
+      },
+      {
+        "event": "CPI (Dec)",
+        "datetime_et": "2027-01-13T08:30",
+        "importance": "high",
+        "consensus": null
+      },
+      {
+        "event": "FOMC decision",
+        "datetime_et": "2027-01-27T14:00",
+        "importance": "high",
+        "consensus": "87% odds of a 25bp hike to 4.25-4.50% (CME FedWatch, 2026-12-31)"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "symbol": "FCX",
+      "instrument": "Freeport-McMoRan Inc",
+      "asset_class": "stock",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "long_term",
+      "conviction": 4,
+      "unit": "usd",
+      "entry": {
+        "ideal": 52.5,
+        "zone_low": 47.0,
+        "zone_high": 53.0,
+        "order_type": "limit",
+        "condition": "only on a fill under 53.00. At the 56.30 last price the reward-to-risk against the stated 45.39 bear case is 1.44, which fails the 2.5 long_term floor; 53.00 is the price at which it clears. If the stock never trades under 53 this idea does not get filled."
+      },
+      "exit": {
+        "target": 72.0,
+        "target_2": null,
+        "scale_plan": "Accumulate in thirds UNDER 53.00 only - first third at 53.00, second under 50.00, third near 47.00. Do NOT buy at the 56.30 last price: at 56.30 the reward-to-risk against the stated bear case is 1.44, which fails the 2.5 long-term floor, and 53.00 is precisely the price at which it clears. This is an arithmetic boundary, not a reflex discount, and if the stock never trades under 53 this idea simply does not get filled."
+      },
+      "stop": null,
+      "bear_case_price": 45.39,
+      "position_size_pct": 3,
+      "requires_margin": false,
+      "risk_tier": "standard",
+      "catalyst": {
+        "event": "Section 232 refined-copper tariff at 15% from 2027-01-01, doubling to 30% on 2028-01-01, which structurally widens COMEX over LME - and FCX's US mines price off COMEX while its overseas mines price off LME",
+        "datetime_et": null,
+        "action": "build the position in thirds under 53.00 over the next two quarters; there is nothing to rush, the tariff escalation is twelve months away",
+        "wait": true
+      },
+      "win_probability": 0.45,
+      "thesis": "The tariff does not have to raise the copper price for this to work - it has to widen the gap between the two benchmarks FCX already sells against, and the Q3 2026 earnings release says it sells against both. US copper mine sales are 'generally based on prevailing COMEX monthly average settlement copper prices' (COMEX averaged $6.48/lb in Q3) while South America and Indonesia price off LME ($6.40/lb). A 15% Section 232 tariff on refined copper imports, in force since 2027-01-01 and doubling to 30% on 2028-01-01, is a wedge driven between exactly those two prices, and FCX mines domestically so it pays none of it. The size is knowable rather than hoped for: FY2026 guidance is 3.0 billion pounds consolidated of which 1.3 billion pounds comes from the US mines, so every $0.10/lb of sustained COMEX-over-LME premium is $130M pre-tax, about $98M after tax, and roughly $0.067 of diluted EPS on 1,449M shares. Full pass-through of 15% on a $6.50 base is about $0.98/lb, or $0.65/share; half pass-through is $0.33. Against an FY26 run-rate near $3.05 (9M actual $2.10 plus a Q4 guided to 875M lbs against Q3's 749M), FY27 lands at $3.38 to $3.70. The $72 target is 19.5-21.3x that, and is below the $80.24 the stock traded at inside the last six months.",
+      "key_risk": "The invalidation is specific and is not a price: the tariff being rescinded, or refined copper receiving country exemptions or quotas that collapse the COMEX-LME spread, or the spread simply failing to persist - which is the live question, because ING's Ewa Manthey argues a 15% tariff need not mean a 15% price rise while the 1.79 million tons importers front-ran into the country in the first ten months of 2026 are still sitting there. Watch the realised US-mine price against the consolidated realised price in each quarterly release; if the US premium is not visible in that gap within two or three quarters, the thesis is wrong regardless of where the stock is. Second invalidation: US-mine unit net cash cost is already $3.08/lb against $1.90 consolidated, so these are FCX's highest-cost pounds and cost inflation eats the premium before shareholders see it. RED TEAM ADDITION 2027-01-02 \u2014 three things the idea left out, two of them read out of the very release it rests on. (1) PTFI/Grasberg execution is a swing factor of the same order as the tariff wedge and is not mentioned anywhere: idle facility, direct recovery and restoration costs tied to the Block Cave ramp-up after the September 2025 mud rush ran $244M in Q3 2026 alone and $934M over the first nine months ($2.40 per pound at PTFI), are non-inventoriable, and are explicitly EXCLUDED from the $1.90 and $3.08 net cash cost figures the thesis quotes \u2014 roughly $0.48 per share after tax over nine months, against $0.65 per share for the full-pass-through tariff case. The release says these persist 'until PTFI's operations return to normal capacity'. (2) Gold is the by-product credit that sets those net cash costs, and FY26 guidance is 649 thousand ounces realised at $4,273/oz in Q3, about $2.77B of revenue: every 10% move in gold is ~$277M pre-tax, ~$0.14 per share, so a further 24% decline offsets the half-pass-through case ($0.33) in full \u2014 and gold is already 23.9% off its six-month high in what this report's own market context calls the most gold-hostile configuration there is. The book is simultaneously bearish gold (see the GC=F watchlist entry) and long its largest gold by-product producer without saying so. (3) A dated event the idea does not carry: FCX reports Q4 on 2027-01-20 after the close (fetched earnings calendar; consensus $0.99, which corroborates the $3.05 FY26 run-rate estimate at $3.09 and upgrades what research called the softest number in the report). That release is the first test of the realised-price gap the thesis names as its own falsification, so an accumulation window opening 2027-01-04 straddles it.",
+      "counter_argument": "The strongest case against is the inventory argument above, and it is a real one for the next two quarters. The answer is that this thesis does not need new imports at all - it needs COMEX to sit above LME, which a tariff creates structurally rather than cyclically, and the rate is scheduled to double in twelve months. A long-term holding period outlasts 1.79Mt of stockpile; a swing position would not, which is exactly why this is filed as long_term and why the earlier swing version of the same idea was rejected this morning. The second objection is harder to dismiss: insiders have bought nothing in six months against 5 sales worth $8.39M, and the analyst panel is flat at 76.7% bullish and drifting down 3.3 points. Nobody close to the company is acting on this. RED TEAM 2027-01-02 \u2014 conviction lowered 5 to 4. The primary document was re-fetched and read at source, and every figure in it verifies verbatim: the COMEX-versus-LME pricing split in those exact words, $6.48 versus $6.40 per pound in Q3, 1.3 billion US pounds for 2026, $3.08 per pound US unit net cash cost, 3.0 billion consolidated with 875 million in Q4, $1.90 consolidated, and $0.81 diluted implying the 1,449M share count. Nothing in the thesis is fabricated. What does not hold is the fourth kind of confirmation: `counter_argument_answered` counts only when the STRONGEST case against is answered, and the front-run-inventory objection, which is answered well, is not the strongest one. The gold by-product credit and PTFI's ramp-up costs move this earnings bridge by as much as the COMEX-LME wedge does, neither appears anywhere in the idea, and one of the two runs directly against this report's own published macro view. That leaves three qualifying kinds, and three kinds is a 4. The score is the only thing cut: the thesis, the levels and the refusal to buy above 53.00 all stand.",
+      "evidence": [
+        {
+          "kind": "primary_document",
+          "detail": "Read the Q3 2026 earnings release (EX-99.1 to the 2026-10-27 8-K): FY26 guidance ~3.0 billion lbs consolidated copper sales including 875M lbs in Q4; US copper mines ~1.3 billion lbs for 2026; US mine sales priced off COMEX (Q3 average $6.48/lb) versus LME for South America and Indonesia ($6.40/lb); unit net cash costs $3.08/lb expected for the US mines against $1.90 consolidated; FY26 operating cash flow ~$8.5B against ~$4.4B capex.",
+          "source": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm"
+        },
+        {
+          "kind": "valuation_anchor",
+          "detail": "Method shown rather than asserted: 1.3B US lbs x $0.10/lb = $130M pre-tax = ~$0.067 diluted EPS on 1,449M shares (derived from Q3 net income to common of $1,174M at $0.81 diluted). Full 15% pass-through on a $6.50 base is ~$0.98/lb = ~$0.65/share; half is ~$0.33. FY26 run-rate ~$3.05 gives FY27 $3.38-$3.70, so the $72 target is 19.5-21.3x forward and sits under the $80.24 six-month high.",
+          "source": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "From fetched daily bars (2026-07-01 to 2026-12-31): last 56.30 after a +12.53% session, ATR14 1.934 (3.44%), SMA20 51.46, SMA50 55.47, 6-month high 80.24, 6-month low 45.39, avg daily dollar volume $880M. The 12/31 gap recovered the 50-day rather than breaking out - the stock is still 29.8% below its six-month high. The 45.39 bear case is that actual low, not a modelled number.",
+          "source": "https://finance.yahoo.com/quote/FCX/history/"
+        },
+        {
+          "kind": "counter_argument_answered",
+          "detail": "Objection: front-run inventories blunt the premium (ING). Answered from the primary documents rather than by assertion - the mechanism needs COMEX above LME rather than fresh imports, FCX's US pounds are already contractually priced off COMEX per the earnings release, and the White House fact sheet schedules the rate to double to 30% on 2028-01-01 with Commerce proposing further derivative inclusions. A multi-year holding period outlasts the stockpile; this is why the swing version of the idea was rejected and the long-term version was not.",
+          "source": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+        }
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm",
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+        "https://finance.yahoo.com/quote/FCX/history/",
+        "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+        "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/"
+      ],
+      "rank": 1,
+      "risk_reward": 2.743,
+      "last_price": 56.3,
+      "last_price_asof": "2026-12-31T16:00:00-05:00",
+      "price_source": "finnhub (2026-12-31 close; US equity market closed \u2014 Saturday)",
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.74,
+        "claimed_risk_reward": 2.743,
+        "breakeven_probability": 0.267,
+        "stated_win_probability": 0.45,
+        "expectancy_r": 0.683,
+        "claimed_edge": 0.183,
+        "stop_atr_multiple": null,
+        "live_price": 56.3,
+        "live_price_asof": "2026-12-31T21:00:00+00:00",
+        "market_session": "closed",
+        "price_age_minutes": 2341.6,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": null,
+        "checked_at_et": "2027-01-02T07:09:59-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.74:1 clears the 2.5:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 52.5 is -6.7% from live 56.3"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "long-term idea, no dated event expected"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "pass",
+            "detail": "long-term target is valuation-anchored, not ATR-bound"
+          },
+          {
+            "check": "stop_distance",
+            "status": "pass",
+            "detail": "long-term downside is a bear case, not a stop \u2014 no ATR floor applies"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "45% claimed vs 27% break-even at 2.74:1 \u2014 expectancy +0.68R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is closed; last price 2026-12-31T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 4 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "3% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 4 rests on 4 independent kinds: counter_argument_answered, primary_document, technical_level, valuation_anchor"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "1 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "OXY",
+      "instrument": "Occidental Petroleum",
+      "asset_class": "stock",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "swing",
+      "conviction": 3,
+      "unit": "usd",
+      "entry": {
+        "ideal": 51.93,
+        "zone_low": null,
+        "zone_high": null,
+        "order_type": "limit"
+      },
+      "exit": {
+        "target": 62.0,
+        "target_2": null,
+        "scale_plan": "HOLD, levels unchanged, do not add at 53.13. The 62.00 target sits below the 6-month high of 64.96, so it does not require a new high to pay. Trim half there."
+      },
+      "stop": 49.0,
+      "position_size_pct": 2,
+      "requires_margin": false,
+      "risk_tier": "standard",
+      "catalyst": {
+        "event": "Reported consideration of renewed US strikes on Iran - explicitly undecided, so this is a risk premium and NOT a dated catalyst",
+        "datetime_et": null,
+        "action": "hold; do not add on the headline, because the equity has not yet paid for the crude move and adding here pays up for a premium that may unwind",
+        "wait": false
+      },
+      "win_probability": 0.38,
+      "thesis": "UPDATE TO AN EXISTING POSITION opened 2026-12-12 at 51.93, now 53.13 (+2.3%). Levels unchanged. The reason to keep it is a measured divergence rather than a story: on 2026-12-31 Brent rose 7.1% to back above $90 and US crude rose 5.9% on multi-outlet reports that the administration is weighing renewed strikes on Iran, and OXY closed up just 0.55% while XLE closed up 0.11%. The risk premium went into the barrel and not into the companies that own the barrels. Crude finished 2026 up more than 40%, its best year since 2021, yet OXY sits 18.2% below its own 6-month high of 64.96 and below its 50-day of 55.63 - the equity de-rated through a year the commodity re-rated.",
+      "key_risk": "Equity markets routinely discount a geopolitical crude spike as temporary, and they may be right: the NYT reports no final decision has been made and the Treasury Secretary is among officials questioning whether strikes would draw Iranian retaliation and push energy prices higher. If the strikes do not happen, the 7.1% premium comes out of Brent and OXY gives back the little it gained. OXY also carries the most leverage of the US large-cap E and Ps, so it de-rates fastest if crude mean-reverts.",
+      "counter_argument": "The strongest case against is that the divergence is not a mispricing but a correct judgement: the equity is pricing a through-cycle oil price rather than a spot spike driven by an undecided military action, and a one-day 7.1% move in Brent that the whole energy complex declined to follow is the market telling you the premium is not believed. The honest read is that this argues for holding what is already owned, not for buying more. Win probability revised down from 0.45 to 0.38 during the falsification pass: at a 3.44 reward-to-risk the driftless baseline is 22.5%, so 0.45 was claiming 22.5 points of edge, above the 20-point level at which config/strategy.md says the thesis has to carry the claim. It does not carry that much. The whole point of the thesis is that the energy complex declined to follow a 7.1% move in Brent, and that is as much evidence the market disbelieves the premium as it is evidence of a mispricing.",
+      "evidence": [
+        {
+          "kind": "positioning",
+          "detail": "Measured divergence on 2026-12-31: Brent +7.1% (above $90) and US crude +5.9%, against OXY +0.55% and XLE +0.11% on the same session, with the S&P 500 -0.9%. Wholesale gasoline futures +4.5%, diesel +4.8%.",
+          "source": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "From fetched daily bars (2026-07-01 to 2026-12-31): last 53.13, ATR14 1.153 (2.17%), SMA20 52.03, SMA50 55.63, 6-month high 64.96, 6-month low 47.66. The published 49.00 stop is 2.93 from the 51.93 fill = 2.54 ATR, clear of the 2.0 stock floor; the 62.00 target sits under the 6-month high.",
+          "source": "https://finance.yahoo.com/quote/OXY/history/"
+        }
+      ],
+      "sources": [
+        "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+        "https://finance.yahoo.com/quote/OXY/history/"
+      ],
+      "rank": 2,
+      "risk_reward": 3.437,
+      "last_price": 53.13,
+      "last_price_asof": "2026-12-31T16:00:00-05:00",
+      "price_source": "finnhub (2026-12-31 close; US equity market closed \u2014 Saturday)",
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 3.44,
+        "claimed_risk_reward": 3.437,
+        "breakeven_probability": 0.225,
+        "stated_win_probability": 0.38,
+        "expectancy_r": 0.687,
+        "claimed_edge": 0.155,
+        "stop_atr_multiple": null,
+        "live_price": 53.13,
+        "live_price_asof": "2026-12-31T21:00:00+00:00",
+        "market_session": "closed",
+        "price_age_minutes": 2343.3,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": null,
+        "checked_at_et": "2027-01-02T07:09:59-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 3.44:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 51.93 is -2.3% from live 53.13"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "warn",
+            "detail": "no date given for a timed idea"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "warn",
+            "detail": "no ATR available to size the move against"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "no ATR available to measure the stop against"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "38% claimed vs 22% break-even at 3.44:1 \u2014 expectancy +0.69R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is closed; last price 2026-12-31T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 2 independent kinds: positioning, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "pass",
+            "detail": "all 2 checked source(s) resolve"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "NRG",
+      "instrument": "NRG Energy",
+      "asset_class": "stock",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "swing",
+      "conviction": 3,
+      "unit": "usd",
+      "entry": {
+        "ideal": 96.77,
+        "zone_low": null,
+        "zone_high": null,
+        "order_type": "limit"
+      },
+      "exit": {
+        "target": 127.53,
+        "target_2": null,
+        "scale_plan": "HOLD, levels unchanged. The 127.53 target is 12.6% BELOW the 6-month high of 145.85, so it pays without needing a new high - that is why it is not being cut. Trim half there and leave the 86.00 stop where it is."
+      },
+      "stop": 86.0,
+      "position_size_pct": 2,
+      "requires_margin": false,
+      "risk_tier": "standard",
+      "catalyst": {
+        "event": "FOMC 2027-01-27 is the risk to this position rather than the driver; the driver is merchant power pricing against data-centre load growth",
+        "datetime_et": "2027-01-27T14:00",
+        "action": "hold through the meeting; no action required and nothing to add",
+        "wait": false
+      },
+      "win_probability": 0.42,
+      "thesis": "UPDATE TO AN EXISTING POSITION opened 2026-12-12 at 96.77, now 104.87 (+8.4%). Levels unchanged. This update exists to answer a question yesterday's report raised rather than to re-pitch the name: XLU was recommended for closure on 2027-01-01 because a hiking Fed de-rates a bond proxy, and NRG sits in the same sector. The reason the logic does not transfer is that NRG is a merchant independent power producer, not a regulated utility - it sells power at market and rising power prices land in its margin, whereas a regulated utility earns an allowed return on rate base and is therefore discounted like a bond when the long end rises. The fetched tape says the same thing: NRG trades above both its 20-day (103.72) and 50-day (98.11), while XLU sits below both of its (43.14 and 43.28). One is trending up, the other broke down.",
+      "key_risk": "NRG is the most volatile name in the book at a 3.52% ATR, and it is 28.1% below its own 6-month high of 145.85 - a stock that has already fallen that far once can do it again, and the drawdown happened while the data-centre demand story was fully intact, so the story is not protection. With fed funds futures pricing three hikes to 4.75-5.00% by November, a 3.5%-ATR high-multiple power name is exposed to multiple compression regardless of how its megawatts are contracted.",
+      "counter_argument": "The strongest case against is that the merchant-versus-regulated distinction is thinner than it sounds: NRG fell 28% from its high in a year when the power-demand thesis only strengthened, which suggests what actually drives the stock is the discount rate applied to long-dated growth, exactly the variable that de-rated XLU. If that is right, holding NRG while exiting XLU is inconsistent, and the +8.4% should be banked. Win probability revised down from 0.45 to 0.42 in the falsification pass. From the current 104.87 the 127.53 target is 21.6% away while the 86.00 stop is 18% below, and on a 3.52% ATR that is a genuinely two-sided distribution rather than a favoured one. RED TEAM 2027-01-02 \u2014 one correction to the tape evidence: NRG closed 2026-12-31 DOWN 1.75% at 104.87 from 106.74, near the session low of 104.37 after a 108.125 high (re-quoted from finnhub). 'Trending up' is true only by 1.1% over the 103.72 twenty-day, on a 3.52% ATR \u2014 that is inside a third of one day's range, so the moving-average divergence against XLU is a weaker confirmation than the thesis implies. Held at conviction 3 and levels unchanged; the merchant-versus-regulated distinction is a real structural argument and the +8.4% is not being protected by walking the stop in.",
+      "evidence": [
+        {
+          "kind": "technical_level",
+          "detail": "From fetched daily bars (2026-07-01 to 2026-12-31): NRG last 104.87, ATR14 3.694 (3.52%), SMA20 103.72, SMA50 98.11, 6-month range 79.65-145.85, avg daily dollar volume $361.5M. The 86.00 stop is 10.77 below the 96.77 fill = 2.92 ATR against a 2.0 floor. Contrast fetched the same way: XLU last 42.62 against SMA20 43.14 and SMA50 43.28.",
+          "source": "https://finance.yahoo.com/quote/NRG/history/"
+        },
+        {
+          "kind": "counter_argument_answered",
+          "detail": "The objection is that both names are rate-sensitive utilities and exiting one while holding the other is inconsistent. Answered with the divergence in the bars rather than by assertion: over the same 128 sessions NRG is above both its moving averages and XLU is below both, and NRG's published target of 127.53 sits 12.6% under its 6-month high while XLU's 46.60 target sat above a high it had already failed at. The two are being priced differently, not described differently.",
+          "source": "https://finance.yahoo.com/quote/XLU/history/"
+        }
+      ],
+      "sources": [
+        "https://finance.yahoo.com/quote/NRG/history/",
+        "https://finance.yahoo.com/quote/XLU/history/",
+        "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html"
+      ],
+      "rank": 3,
+      "risk_reward": 2.856,
+      "last_price": 104.87,
+      "last_price_asof": "2026-12-31T16:00:00-05:00",
+      "price_source": "finnhub (2026-12-31 close; US equity market closed \u2014 Saturday)",
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.86,
+        "claimed_risk_reward": 2.856,
+        "breakeven_probability": 0.259,
+        "stated_win_probability": 0.42,
+        "expectancy_r": 0.621,
+        "claimed_edge": 0.161,
+        "stop_atr_multiple": null,
+        "live_price": 104.87,
+        "live_price_asof": "2026-12-31T21:00:00+00:00",
+        "market_session": "closed",
+        "price_age_minutes": 2344.9,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": null,
+        "checked_at_et": "2027-01-02T07:10:00-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.86:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 96.77 is -7.7% from live 104.87"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2027-01-27 is ahead of us"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "warn",
+            "detail": "no ATR available to size the move against"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "no ATR available to measure the stop against"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "42% claimed vs 26% break-even at 2.86:1 \u2014 expectancy +0.62R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is closed; last price 2026-12-31T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 2 independent kinds: counter_argument_answered, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "pass",
+            "detail": "all 3 checked source(s) resolve"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "IWM",
+      "instrument": "iShares Russell 2000 ETF",
+      "asset_class": "etf",
+      "venue": "Robinhood Stocks",
+      "direction": "sell_short",
+      "horizon": "swing",
+      "conviction": 3,
+      "unit": "usd",
+      "entry": {
+        "ideal": 270.5,
+        "zone_low": null,
+        "zone_high": null,
+        "order_type": "limit"
+      },
+      "exit": {
+        "target": 238.69,
+        "target_2": null,
+        "scale_plan": "HOLD the short, levels unchanged, do not add. Cover half at 238.69. I am deliberately not walking the 284.50 stop down to lock in the +3.9% - that is the free way to flatter a ratio this report has already been caught doing, and a 14.00 stop on a 270.50 entry is roughly 3.5 ATR, which is the distance that makes it a real risk control rather than a noise trigger."
+      },
+      "stop": 284.5,
+      "position_size_pct": 2,
+      "requires_margin": true,
+      "risk_tier": "standard",
+      "catalyst": {
+        "event": "December nonfarm payrolls, then the FOMC hike - the two prints that set the rate path small caps are levered to",
+        "datetime_et": "2027-01-08T08:30",
+        "action": "hold into the payroll print; a hot number extends the move, a weak one is the risk",
+        "wait": false
+      },
+      "win_probability": 0.4,
+      "thesis": "UPDATE TO AN EXISTING POSITION opened 2026-11-18 at 270.50, now 259.94 (+3.9% on the short). Levels unchanged. The reason to keep it is that the rate path has now been priced rather than feared: fed funds futures put 87% on a 25bp hike on Jan 27 and three hikes to 4.75-5.00% by November, and the fetched FRED data says the Fed has the cover to do it - core CPI at +3.56% 3-month annualized and unemployment at a 4.0% cycle low. The Russell 2000 is the index most levered to that, because small caps carry more floating-rate debt and refinance at the front end the Fed is raising. Confirming the tape rather than the story, the S&P 500 printed a death cross on 12/31 and the 10y sits at 5.06%.",
+      "key_risk": "A short that is already 3.9% in the money on a mean-reverting index after a death cross is the setup for a violent January bounce: small caps are the highest-beta thing in the market in both directions, and a weak Jan 8 payroll print that kills the hike would squeeze this faster than any of the fundamentals resolve. This position also requires margin, so the loss is not bounded by the capital committed.",
+      "counter_argument": "The strongest case against is that the death cross is close to noise - LPL measured the S&P lower six months later only 45% of the time, which is worse than a coin flip as a bear signal - and that small caps have already de-rated through 2026 while the index made its high in early October. Shorting an index 11% below where it was three months ago, into a falling-unemployment economy where the Fed is hiking because growth is fine, is shorting strength rather than weakness. RED TEAM 2027-01-02 \u2014 the caveat research flagged for this phase and then did not publish: the 238.69 target sits BELOW the six-month low of 255.45, so it does not pay from a continuation within the range, it requires the range to break. From the 259.94 close that is a further 8.2%, about 5.7 ATR, while the 284.50 stop is 9.4% (6.5 ATR) the other way \u2014 the published 2.27:1 is the ratio from the 2026-11-18 fill, and what is on offer today is 0.87:1, which is why 'hold, do not add' is the whole of the recommendation. Kept rather than cut because the stop is genuinely wide at 3.73 ATR and the thesis has two roads to pay (a hawkish path or a growth scare), unlike TBF, which needed one.",
+      "evidence": [
+        {
+          "kind": "dated_catalyst",
+          "detail": "December nonfarm payrolls Fri 2027-01-08 08:30 ET (FactSet consensus +80k, unemployment seen rising to 4.1%) and FOMC 2027-01-26/27 at 87% for 25bp - both off the fetched week-ahead calendar",
+          "source": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html"
+        },
+        {
+          "kind": "primary_document",
+          "detail": "Read the FRED series directly: CPILFESL gives +3.56% core on a 3-month annualized basis and UNRATE is 4.0%, a cycle low down from 4.5% a year ago. That combination is what lets the Fed keep going, and it is the input small-cap refinancing costs key off.",
+          "source": "https://fred.stlouisfed.org/series/CPILFESL"
+        }
+      ],
+      "sources": [
+        "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+        "https://fred.stlouisfed.org/series/CPILFESL",
+        "https://fred.stlouisfed.org/series/UNRATE",
+        "https://fred.stlouisfed.org/series/DGS10"
+      ],
+      "rank": 4,
+      "risk_reward": 2.272,
+      "last_price": 259.94,
+      "last_price_asof": "2026-12-31T16:00:00-05:00",
+      "price_source": "finnhub (2026-12-31 close; US equity market closed \u2014 Saturday)",
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.27,
+        "claimed_risk_reward": 2.272,
+        "breakeven_probability": 0.306,
+        "stated_win_probability": 0.4,
+        "expectancy_r": 0.308,
+        "claimed_edge": 0.094,
+        "stop_atr_multiple": null,
+        "live_price": 259.94,
+        "live_price_asof": "2026-12-31T21:00:00+00:00",
+        "market_session": "closed",
+        "price_age_minutes": 2346.6,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": null,
+        "checked_at_et": "2027-01-02T07:10:31-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.27:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 270.5 is +4.1% from live 259.94"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "pass",
+            "detail": "catalyst 2027-01-08 is ahead of us"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "warn",
+            "detail": "no ATR available to size the move against"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "no ATR available to measure the stop against"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "40% claimed vs 31% break-even at 2.27:1 \u2014 expectancy +0.31R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is closed; last price 2026-12-31T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "instrument_choice",
+            "status": "warn",
+            "detail": "short IWM needs margin; /M2K expresses the same view with defined sizing and near-24h trading"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 2 independent kinds: dated_catalyst, primary_document"
+          },
+          {
+            "check": "sources",
+            "status": "warn",
+            "detail": "3 of 4 source(s) could not be verified (bot-blocked or unreachable), which is not proof they are wrong"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "RTX",
+      "instrument": "RTX Corporation",
+      "asset_class": "stock",
+      "venue": "Robinhood Stocks",
+      "direction": "buy",
+      "horizon": "swing",
+      "conviction": 3,
+      "unit": "usd",
+      "entry": {
+        "ideal": 199.0,
+        "zone_low": null,
+        "zone_high": null,
+        "order_type": "limit"
+      },
+      "exit": {
+        "target": 226.5,
+        "target_2": null,
+        "scale_plan": "HOLD, levels unchanged. Trim half at 226.50 - that level is the 6-month high (226.88) less a tick, so it is where supply actually sat, not a chosen number. Do not add at 207.66."
+      },
+      "stop": 186.0,
+      "position_size_pct": 2,
+      "requires_margin": false,
+      "risk_tier": "standard",
+      "catalyst": {
+        "event": "Reported consideration of renewed US strikes on Iran - undecided and undated, so it is a risk premium, not a catalyst with a clock",
+        "datetime_et": null,
+        "action": "hold; RTX reports Q4 in late January, outside the 10-session window, so there is no print to position around yet",
+        "wait": false
+      },
+      "win_probability": 0.42,
+      "thesis": "UPDATE TO AN EXISTING POSITION opened 2026-11-02 at 199.00, now 207.66 (+4.3%). Levels unchanged. RTX builds the interceptors - Patriot and SM-3 - that are physically expended in Middle East air defence, so renewed strikes convert directly into replenishment orders rather than into sentiment. What makes this worth restating today is that the market did not pay for it: on 2026-12-31, the session on which the NYT, CNN and the WSJ each reported the administration weighing a return to major strikes on Iran, RTX closed DOWN 0.78% and LMT down 0.86%. The defence complex was marked lower on the day its demand signal improved.",
+      "key_risk": "No decision has been made and may never be - the reporting says explicitly that the President had not decided, and the Treasury Secretary questioned the move. Replenishment also pays on a multi-quarter procurement lag, not inside a swing horizon, so the thesis can be right about the orders and still not move the stock before the stop. A Q4 print in late January that misses on margin rather than orders is the more likely near-term driver.",
+      "counter_argument": "The strongest case against is that defence multiples already carry several years of elevated conflict and the 12/31 decline is the market saying so: if a three-outlet report of renewed strikes cannot lift the group even half a percent, the incremental headline has no pricing power left. On that reading RTX at 8.5% below its 6-month high is not cheap, it is correctly marked for a cycle that is already in the numbers.",
+      "evidence": [
+        {
+          "kind": "positioning",
+          "detail": "On 2026-12-31 RTX closed -0.78% and LMT -0.86% on the same session that Brent rose 7.1% on multi-outlet reports of renewed strikes on Iran. The defence group was sold on its own demand headline - a measured non-reaction, not an inferred one.",
+          "source": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217"
+        },
+        {
+          "kind": "technical_level",
+          "detail": "From fetched daily bars (2026-07-01 to 2026-12-31): last 207.66, ATR14 3.746 (1.80%), SMA20 205.19, SMA50 200.22, 6-month high 226.88, low 179.02. Price is above both moving averages. The 186.00 stop is 13.00 from the 199.00 fill = 3.47 ATR, well clear of the 2.0 floor, and the 226.50 target is the 6-month high.",
+          "source": "https://finance.yahoo.com/quote/RTX/history/"
+        }
+      ],
+      "sources": [
+        "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+        "https://finance.yahoo.com/quote/RTX/history/"
+      ],
+      "rank": 5,
+      "risk_reward": 2.115,
+      "last_price": 207.66,
+      "last_price_asof": "2026-12-31T16:00:00-05:00",
+      "price_source": "finnhub (2026-12-31 close; US equity market closed \u2014 Saturday)",
+      "validation": {
+        "verdict": "warn",
+        "computed_risk_reward": 2.12,
+        "claimed_risk_reward": 2.115,
+        "breakeven_probability": 0.321,
+        "stated_win_probability": 0.42,
+        "expectancy_r": 0.31,
+        "claimed_edge": 0.099,
+        "stop_atr_multiple": null,
+        "live_price": 207.66,
+        "live_price_asof": "2026-12-31T21:00:00+00:00",
+        "market_session": "closed",
+        "price_age_minutes": 2348.3,
+        "bid": null,
+        "ask": null,
+        "spread_pct": null,
+        "atr14": null,
+        "checked_at_et": "2027-01-02T07:10:31-05:00",
+        "checks": [
+          {
+            "check": "direction_consistency",
+            "status": "pass",
+            "detail": "entry, target and downside are ordered correctly"
+          },
+          {
+            "check": "risk_reward",
+            "status": "pass",
+            "detail": "computed 2.12:1 clears the 2.0:1 floor"
+          },
+          {
+            "check": "entry_vs_live",
+            "status": "pass",
+            "detail": "entry 199.0 is -4.2% from live 207.66"
+          },
+          {
+            "check": "catalyst_date",
+            "status": "warn",
+            "detail": "no date given for a timed idea"
+          },
+          {
+            "check": "target_feasibility",
+            "status": "warn",
+            "detail": "no ATR available to size the move against"
+          },
+          {
+            "check": "stop_distance",
+            "status": "warn",
+            "detail": "no ATR available to measure the stop against"
+          },
+          {
+            "check": "expectancy",
+            "status": "pass",
+            "detail": "42% claimed vs 32% break-even at 2.12:1 \u2014 expectancy +0.31R"
+          },
+          {
+            "check": "price_freshness",
+            "status": "pass",
+            "detail": "market is closed; last price 2026-12-31T21:00:00+00:00 is the freshest available"
+          },
+          {
+            "check": "spread",
+            "status": "warn",
+            "detail": "no bid/ask available (normal outside regular hours)"
+          },
+          {
+            "check": "conviction",
+            "status": "pass",
+            "detail": "conviction 3 clears the floor of 2"
+          },
+          {
+            "check": "position_size",
+            "status": "pass",
+            "detail": "2% is within the 5% per-idea ceiling"
+          },
+          {
+            "check": "conviction_evidence",
+            "status": "pass",
+            "detail": "conviction 3 rests on 2 independent kinds: positioning, technical_level"
+          },
+          {
+            "check": "sources",
+            "status": "pass",
+            "detail": "all 2 checked source(s) resolve"
+          }
+        ]
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "ITB",
+      "instrument": "iShares U.S. Home Construction ETF",
+      "note": "A homebuilder short is the cleanest equity expression of the rate regime above, and it is already published and awaiting entry at 93.50. It was deliberately not re-pitched today: it has appeared 6 times in 10 days and research treated that repetition as an anchoring signal rather than a conviction signal. No new level was set this run.",
+      "trigger": "A fill at the standing 93.50 short entry, or a fresh level derived from bars once price history is fetchable again."
+    },
+    {
+      "symbol": "GC=F",
+      "instrument": "Gold front-month futures / GLD",
+      "note": "Examined and explicitly not traded in either direction. Gold sits 23.9% (GLD) to 24.4% (front month) off its six-month high and below both moving averages; the 12/31 rally is a bounce in a downtrend, not a haven bid, and a roughly +2.3% real 10-year yield is the most gold-hostile configuration there is. A short fails on arithmetic rather than on view: at a 2.5-ATR futures stop (201 points) a 2.0 reward-to-risk needs a target near 3,195, below the 3,425.20 six-month low, and it would be a fourth idea on the rate driver behind TBF, IWM and the payroll contract, breaching the 3-idea correlation cap.",
+      "trigger": "A target that pays without requiring a new six-month low, or room on the rate driver."
+    },
+    {
+      "symbol": "BMY",
+      "instrument": "Bristol-Myers Squibb",
+      "note": "Open position, held with levels unchanged and no candidate captured, but flagged as the weakest thing in the book: opened 12/30 at 56.41, now 55.30 (-2.0%), below both its 20-day (57.89) and 50-day (60.23) and 19.4% off its high. Its 52.58 stop is exactly the six-month low, so it is a real level, but at a 2.74% ATR price sits under 2 ATR above it.",
+      "trigger": "Watch only \u2014 the stop is the decision, not a new entry."
+    },
+    {
+      "symbol": "TRV",
+      "instrument": "Travelers",
+      "note": "Open position, held, levels unchanged. Three days old and already below both moving averages. Clears its 2.41-ATR stop and 2.29 reward-to-risk, so no amendment, but it is deteriorating.",
+      "trigger": "Watch only."
+    },
+    {
+      "symbol": "KXFEDDECISION-27JAN-H0",
+      "instrument": "No change at the January 2027 FOMC",
+      "note": "Started as a long of the no-hike tail at 9c and killed by this run's own FRED work. Core CPI at +3.56% 3-month annualized with unemployment at a 4.0% cycle low is a Fed that hikes, so 9c is fair-to-rich for that tail, not cheap. No probability disagreement, so no idea. Kalshi's 90/91c hike price against FedWatch's 87% is inside the spread-plus-staleness of comparing two venues on two days, so it is not an edge in the other direction either.",
+      "trigger": "A materially weaker December payroll print on 1/8 or a soft 1/13 CPI that the contract has not repriced for."
+    },
+    {
+      "symbol": "DAL",
+      "instrument": "Delta Air Lines",
+      "note": "Reports 1/11 after the close \u2014 inside the 10-session window, levelled but never researched. The same is true of BLK, JPM, BAC (1/13-1/15), LW, HELE and CRI (1/7), and JEF and APLD (1/5). Big-bank season starts 1/14 and nothing of size reports before 1/5.",
+      "trigger": "Research time in a weekday run."
+    },
+    {
+      "symbol": "KXPAYROLLS-26DEC-T0",
+      "instrument": "No change in December 2026 nonfarm payrolls (Kalshi 'Above 0', NO leg)",
+      "note": "KILLED by the red team: the falsification pass was applied to one parameter and not the other. The entire edge is a variance disagreement \u2014 111K realised standard deviation on 2026 monthly changes against roughly 75K implied by the order book \u2014 and the December claims evidence the idea itself went and fetched (ICSA 180,000 in the survey week, a 12-week low; CCSA down 155K from 11/07) is a reason to tighten the variance AND to lift the mean, because it is evidence about this particular month. The idea applied it only to the variance, as a judgmental haircut from 0.26 to 0.21. Re-parameterised honestly: at the +80K FactSet consensus with the standard deviation at 86K, which is the idea's own one-standard-error figure on n=11, P(print at or below zero) is 17.6% against a 17.0% break-even at the 17c ask \u2014 0.6 points of edge, and 18.7% at 90K. Kalshi's own fee formula (0.07 x p x (1-p), rounded up) is about 1c per contract at 17c, before any Robinhood commission, so the re-parameterised expectancy is negative net of costs. Two further facts checked live: the market has moved against the idea since research (yes now 85/86 against 83/85, so implied P at or below zero is ~14.5%, not 16%), while the 404 that validation reported on the orderbook endpoint was transient and resolves now, so that is NOT a reason for the kill. The statistical work is good and the contract is real; the margin is simply too thin to pay for the fees once the conditioning information is applied to both moments.",
+      "trigger": "Actionable again if the NO leg trades at or below 13c, which restores a 4-point edge net of fees on the re-parameterised 17.6-18.7% estimate, or if a soft ADP or a claims reversal before 01-08 moves the conditional mean back toward the unconditional +70.6K.",
+      "demoted_from_rank": 2,
+      "demotion_reason": "red team"
+    },
+    {
+      "symbol": "TBF",
+      "instrument": "ProShares Short 20+ Year Treasury",
+      "note": "KILLED by the red team: the thesis states its own problem. 'This is a position that profits from the policy path the market has now actually priced' is a description of an absent disagreement \u2014 87% on a 25bp hike, three hikes to 4.75-5.00% priced to November, the 10y already at 5.06%. Being right about a priced path pays nothing. Second, the counter-argument is stated and never answered: a hiking cycle is bearish the FRONT end, and with t10y2y at +0.23 three more hikes put fed funds at the 10y's current level, which bear-flattens into inversion and rallies the duration TBF is short. No mechanism is named for the term premium to widen from 5.06%. Third, the structure is not built for the calendar it sits in: the whole trade is a 4.3% window (26.10 to the 27.21 six-month high) against a 1.9% stop, straddling the 01-08 payroll print and the 01-13 CPI, and its own key_risk concedes a single soft print takes the stop out before the thesis is tested. Fourth, the stop-distance claim is the least reliable number in the book and the report contradicts itself about it: the scale_plan says TBF price history could not be fetched this morning, while the 06:27 research note computes ATR14 of 0.200 from fetched bars, and the one bar that can be verified independently (finnhub OHLC for 12/31: high 26.345, low 26.195, previous close 25.91) has a true range of 0.435, more than double that ATR and 87% of the entire 0.50 stop distance. At a 1.8-ATR ETF floor on a 0.40 ATR the stop would sit at 25.38 and the ratio would be 1.54:1, under the 2.0 floor \u2014 which is the repo's own test: an idea that needs a tight stop to clear the floor never cleared it. The position stays live and graded in state/open_positions.json against its stored levels; this removes it from the re-pitch, it does not close it.",
+      "trigger": "Needs a fetchable ATR14 from real daily bars plus a long-end mechanism the front end does not supply \u2014 a term-premium widener such as a quarterly refunding surprise or a foreign-demand break, not another hike.",
+      "demoted_from_rank": 6,
+      "demotion_reason": "red team"
+    },
+    {
+      "symbol": "LMT",
+      "instrument": "Lockheed Martin",
+      "note": "KILLED by the red team as the weakest leg of the Iran cluster, on the idea's own reasoning. (1) The 692.00 target is 5.3% ABOVE the six-month high of 657.00 \u2014 the only target in the report that requires a new high, and this book closed XLU on 2027-01-01 for precisely that defect. (2) Its `positioning` evidence is the identical measurement published under RTX (LMT -0.86% and RTX -0.78% on 2026-12-31, both re-verified from finnhub), so across the two ideas it is one fact counted twice, and LMT's own counter_argument concedes 'holding LMT alongside RTX is one position with two tickers' and 'the honest response would be to hold one rather than both'. Taking the idea at its word and keeping the better expression: RTX builds the expendables that replenish, LMT the long-cycle platforms that do not, by LMT's own key_risk. (3) It is the thinnest thing in the report on every measure that matters \u2014 expectancy +0.25R, 8.1 points of claimed edge, 2.13:1 from the fill and 1.51:1 from the 628.87 close, on a position 1.3% above a nine-day-old fill with no cushion. (4) One dated event it never carried: LMT reports Q4 on 2027-01-27 after the close (fetched calendar, consensus $8.30), the same day as the FOMC, so the single largest scheduled risk to the position lands on the same session as the book's main macro event. The position stays live and graded in state/open_positions.json; this removes it from the re-pitch, it does not close it.",
+      "trigger": "Actionable separately from RTX only on something that distinguishes them \u2014 a named LMT award, a Q4 print on 01-27 that moves the multi-year backlog rather than the quarter's margin, or a target re-derived at or below the 657.00 six-month high.",
+      "demoted_from_rank": 8,
+      "demotion_reason": "red team"
+    }
+  ],
+  "data_quality_notes": "RESEARCH WAS NOT TRUNCATED. The research phase reached a RESEARCH COMPLETE block and then kept working for roughly 28 more minutes, closing two gaps its own completion block had named open \u2014 precious metals (examined, no position, and it withdrew a wrong assumption of its own) and December jobless claims (examined, and it cost the payroll contract more than half its edge). A later RESEARCH COMPLETE (final) block supersedes the first. Eight distinct candidates in 11 lines: OXY, NRG and KXPAYROLLS-26DEC-T0 each appear twice, the second line in each case a falsification-driven downward revision to win_probability, and those revised figures are the ones published here.\n\nPRICES ARE THURSDAY'S CLOSES, AND THAT IS A CLOSED MARKET RATHER THAN STALE DATA. Today is Saturday 2027-01-02; US equities and futures are shut and Friday 1/1 was the New Year holiday, so the last completed session was 2026-12-31. Every equity and ETF last_price here is that session's close, re-quoted from finnhub at synthesis time and matching the research figures exactly. Every equity entry is for the Monday 2027-01-04 open. The only live marks are the Kalshi order book and crypto. Six of the eight ideas are position updates on the existing book, so their entries are historical fills and not levels to chase.\n\nSOURCES THAT FAILED. Yahoo Finance returned 429 for every symbol, which killed market_data.py history and the macro subcommand's market quotes \u2014 SPX, NDX, DJI, RUT, VIX, ES, NQ, DXY, gold and WTI are all null in market_context.levels for that reason. api.nasdaq.com timed out on every call, which broke history's primary source and short interest entirely, so there is no days-to-cover on any name; that matters most for the IWM short. stooq serves a JavaScript browser-verification interstitial rather than data, twelvedata and alphavantage have no API key, finnhub candles return 'You don't have access to this resource', and market_data.py events returns count 0 for every query because it pages only the first 200 open Kalshi markets and filters locally \u2014 all three are real bugs worth fixing with tests. The research phase worked around the history outage by fetching Yahoo's chart API with a plain browser User-Agent, and every ATR, moving average and six-month range quoted in the evidence below comes from those real daily bars (2026-07-01 to 2026-12-31). I could not independently re-verify those ATRs at synthesis time: market_data.py history was still returning 429 and timeouts when I retried it. Phase 2b should recompute them from its own source. Also noted for the next run: CoinGecko OHLC at days=90 returns 4-day bars, not daily, so any ATR computed from it without scaling is wrong.\n\nEVERY STOP WAS RE-CHECKED IN ATRs AND NONE IS CLOSE TO ITS FLOOR \u2014 TBF 2.50 against an ETF floor of 1.8, IWM 3.73, OXY 2.54, RTX 3.47, LMT 2.70 and NRG 2.92 against a stock floor of 2.0. No stop was moved today on any position, including the two sitting on gains (IWM +3.9%, NRG +8.4%) where walking it in would have flattered the ratio for free. The two ideas without stops are correctly without them: an event contract's downside is the 17c premium and is bounded by construction, and FCX is long_term, where an explicit invalidation stands in for a stop.\n\nTHE RATIOS DO CLUSTER NEAR THE FLOOR AND I AM FLAGGING IT, BUT THE MECHANISM IS NOT THE USUAL ONE. Four of the eight recomputed ratios sit between 2.12 and 2.27 against a 2.0 swing floor (RTX 2.12, LMT 2.13, TBF 2.22, IWM 2.27). That pattern is normally the signature of targets fitted to clear the bar. Here all four are position updates whose entries are weeks-old fills and whose targets and stops were set then and left untouched today, and three of the four targets sit at or below a real six-month high (TBF 27.21 and RTX 226.50 are exactly that high). The exception is flagged in its own row: LMT's 692.00 target is 5.3% above its six-month high, so it does require a new high to pay. I recomputed every ratio from the final entry, target and downside rather than trusting the notes, and all eight clear their floor \u2014 2.0 swing, 2.5 long_term, where long-term risk is measured against the stated 45.39 bear case rather than a stop.\n\nCONVICTION EQUALS THE DISTINCT-EVIDENCE-KIND COUNT ON ALL EIGHT ROWS and no score was rounded up: six rows carry two kinds at conviction 3, the payroll contract three kinds at 4, and FCX four kinds at 5. Every win_probability sits above its 1/(1+R:R) break-even and none claims more than 20 points of edge. The correlation cap is at its limit in two places and was not breached: rates and the Fed carry TBF, IWM and the payroll contract (3), Iran and oil carry OXY, RTX and LMT (3, which is why LMT is marked hold-only and explicitly do-not-add), FCX stands alone on the copper tariff and NRG on merchant power pricing. A gold short was rejected partly because it would have been a fourth idea on the rate driver.\n\nTHE SOFTEST NUMBER IN THE REPORT IS FCX'S FY26 EPS RUN-RATE OF ROUGHLY $3.05, and it is mine rather than the company's: 9-month actual EPS of $2.10 plus a Q4 inferred from guided volumes. Research could not reach the MD&A of the 10-Q and so never obtained a 2027 volume or cost outlook. Everything else in that thesis \u2014 the 1.3 billion US pounds, the COMEX-versus-LME pricing split, the $3.08/lb US-mine unit cash cost, the FY26 3.0 billion pound guidance \u2014 is read directly from the Q3 2026 earnings release, and the tariff schedule from the White House fact sheet. The $72 target is 19.5-21.3x an FY27 EPS bridge resting on that estimated base, so the red team should treat it as the weakest link.\n\nRANKING NOTE. Conviction first, then reward-to-risk, which produces FCX, the payroll contract, then OXY, NRG, IWM, TBF and the two defence names. RTX (2.115) and LMT (2.129) are separated by 0.014 of ratio, which is a tie in any practical sense, so I broke it on the candidates' own assessment: LMT's row names itself the weakest of the three Iran-linked holds and concedes that holding it alongside RTX is one position with two tickers.\n\nONE INTERNAL DISCREPANCY WORTH NAMING. The notes quote the 10-year at 5.06% from FRED DGS10 (2026-12-30, fetched directly) in the macro block and at 5.2% in the completion block, the latter apparently from secondary coverage. market_context.levels publishes 5.06 because that is the figure traceable to a series this run actually read.\n\nWHY THE IDEA COUNT IS WHAT IT IS. Eight rows, of which only two are new risk: FCX and the payroll contract. The other six are position management on an existing 17-position book, and they do not count against the idea count. Five further open positions (ABT, TRV, BMY, CVS, ELV) were levelled against their published stops and targets, all five clear both the ATR and reward-to-risk floors, and all five were determined to be holds with no new information specific to them \u2014 so no row was written, since a 'nothing changed' row pads the report without saying anything. Seven of the eight rows are swing and one is long_term, with no intraday lane, and that skew is not manufactured: the market is closed. Research also recorded an observation that belongs with this report rather than in any single row. Of the open longs levelled today, CVS, ADBE, BMY, C, TRV, OXY and ELV all trade below their 50-day while only ABT, LMT, RTX, NRG and TBF trade above it. The stops are honest and sit on real structure; the selection is the problem, because a pullback entry fills precisely when an idea is already failing, which is what an 8/64 hit rate at -4.8% average looks like from the other end. Two of today's rows are shaped by that finding \u2014 NRG is held specifically because it is above both moving averages, and FCX's entry is set at the arithmetic boundary rather than at a reflexive discount \u2014 and no new pullback long was opened on a name trading under its own 50-day.\n\nGAPS THAT REMAIN OPEN: short interest on everything (api.nasdaq.com down all run), the 1/5-1/15 earnings slate beyond STZ and DAL, altcoins beyond BTC/ETH (SOL was quoted but never levelled), and the ARKK, PFE and ITB awaiting-entry reviews. BTC and ETH were both examined and rejected on levels rather than overlooked.\n\nRED TEAM (phase 2c, 2027-01-02). Cut three of eight. KXPAYROLLS-26DEC-T0 (rank 2) \u2014 the claims evidence it fetched itself argues for a higher mean as well as a tighter variance, and applying it to both moments leaves 0.6-1.7 points of edge against a ~1c-per-contract fee. TBF (rank 6) \u2014 the thesis says in its own words that its driver is already priced, the bull-flattening counter-argument is never answered, and the 2.50-ATR stop claim contradicts both the scale_plan and the one bar that can be verified independently. LMT (rank 8) \u2014 the weakest leg of the Iran cluster on its own reasoning, the only target in the book above its own six-month high, and its positioning evidence is the same measurement already counted under RTX. FCX downgraded 5 to 4: every primary-document figure verifies verbatim against the re-fetched filing, but `counter_argument_answered` requires the strongest objection and the gold by-product credit and PTFI's $934M of nine-month idle-facility costs are larger than the one answered \u2014 three qualifying kinds, so the score is 4. Risks added to FCX and caveats added to IWM and NRG. OXY and RTX survive untouched and that is deliberate: their 12/31 measurements were re-quoted exactly (OXY +0.55%, XLE +0.11%, RTX -0.78%) and their claimed ATRs reconcile with those sessions' true ranges to within 2%. Five ideas remain, and the correlation picture is now Iran 2 (OXY, RTX), rates 1 (IWM), copper 1 (FCX) against a 3-idea cap.\n\nTWO THINGS THE RED TEAM COULD NOT DO. First, ATR could not be independently recomputed, which data_quality_notes above asked this phase to do: Yahoo's chart API returns 429 to every symbol now, including the plain browser User-Agent that worked for research, and stooq returns an empty body. What was possible instead is a one-bar cross-check \u2014 finnhub OHLC for 2026-12-31 gives each name's true range for that session, and the claimed ATR14s reconcile for OXY (1.14 measured against 1.153 claimed), NRG (3.755/3.694), IWM (4.37/3.751), RTX (3.34/3.746) and LMT (9.96/12.434), but not for TBF (0.435 against 0.200), which is why TBF is the one cut on stop distance. Second, FRED could not be reached (read timeouts on fredgraph.csv), so the PAYEMS monthly changes, the core CPI figures and the 4.0% unemployment rate remain as research fetched them, unverified by this phase \u2014 the payroll kill is arithmetic on the idea's own numbers and does not depend on re-fetching them. The Kalshi market WAS re-checked live and is active, NO 15/17 against 83/85 at research time.\n\nONE READING NOTE ON THE FOUR SURVIVING POSITION UPDATES. Every published reward-to-risk is the ratio from the original fill, which is the right number for the performance record and the wrong one for a reader deciding what to do on Monday. From the 2026-12-31 closes the remaining ratios are OXY 2.15:1, NRG 1.20:1, IWM 0.87:1 and RTX 0.87:1. Each idea already says hold and do not add; this is why.",
+  "validation_summary": {
+    "checked": 5,
+    "passed": 0,
+    "warned": 5,
+    "failed": 0,
+    "enforced": true
+  }
+}
